@@ -1,0 +1,7 @@
+name: reduce_on_plateau
+params:
+  mode: min      # 'min' | 'max'
+  factor: 0.5    # Factor by which lr will be reduced
+  patience: 10   # Number of epochs with no improvement to wait
+  threshold: 1e-4  # Threshold for measuring improvement
+  cooldown: 0    # Number of epochs to wait before resuming

@@ -1,0 +1,6 @@
+max_epochs: 30
+amp: true
+early_stop_metric: val/auroc
+early_stop_patience: 10
+# lr, weight_decay moved to optimizer config
+# scheduler moved to separate scheduler config

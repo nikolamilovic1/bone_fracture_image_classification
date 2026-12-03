@@ -1,0 +1,70 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch
+*.pth
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and outputs
+*.log
+logs/
+outputs/
+wandb/
+mlruns/
+
+# Data: dataset images are downloaded from Kaggle (see data/README.dataset.txt)
+data/Bone_Fracture_Binary_Classification/
+# *.csv
+# *.h5
+# *.hdf5
+
+# Model checkpoints and training logs
+checkpoints/
+*.ckpt
+lightning_logs/
+
+# Local Claude Code settings
+.claude/settings.local.json

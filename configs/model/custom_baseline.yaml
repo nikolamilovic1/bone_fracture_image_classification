@@ -1,0 +1,4 @@
+name: custom_baseline
+pretrained: false
+width: 32
+num_classes: 1  # Binary classification (fracture/no fracture)

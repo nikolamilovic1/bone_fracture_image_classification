@@ -1,0 +1,4 @@
+name: steplr
+params:
+  step_size: 30  # Period of lr decay
+  gamma: 0.1     # Multiplicative factor of lr decay

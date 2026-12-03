@@ -1,0 +1,6 @@
+name: bce_with_logits
+params: {}
+  # Uncomment and modify as needed:
+  # weight: null  # Class weights for imbalanced datasets
+  # reduction: mean  # 'none' | 'mean' | 'sum'
+  # pos_weight: null  # Weight for positive class

@@ -1,0 +1,19 @@
+relative_path,error,split,class
+train/not fractured/IMG0004143.jpg,image file is truncated (10 bytes not processed),train,not fractured
+train/not fractured/IMG0004148.jpg,image file is truncated (14 bytes not processed),train,not fractured
+train/not fractured/IMG0004134.jpg,image file is truncated (1 bytes not processed),train,not fractured
+train/not fractured/IMG0004347.jpg,image file is truncated (40 bytes not processed),train,not fractured
+train/not fractured/IMG0004308.jpg,image file is truncated (40 bytes not processed),train,not fractured
+train/not fractured/IMG0004149.jpg,image file is truncated (33 bytes not processed),train,not fractured
+val/not fractured/IMG0004143.jpg,image file is truncated (10 bytes not processed),val,not fractured
+val/not fractured/IMG0004148.jpg,image file is truncated (14 bytes not processed),val,not fractured
+val/not fractured/IMG0004134.jpg,image file is truncated (1 bytes not processed),val,not fractured
+val/not fractured/IMG0004347.jpg,image file is truncated (40 bytes not processed),val,not fractured
+val/not fractured/IMG0004308.jpg,image file is truncated (40 bytes not processed),val,not fractured
+val/not fractured/IMG0004149.jpg,image file is truncated (33 bytes not processed),val,not fractured
+test/not fractured/IMG0004143.jpg,image file is truncated (10 bytes not processed),test,not fractured
+test/not fractured/IMG0004148.jpg,image file is truncated (14 bytes not processed),test,not fractured
+test/not fractured/IMG0004134.jpg,image file is truncated (1 bytes not processed),test,not fractured
+test/not fractured/IMG0004347.jpg,image file is truncated (40 bytes not processed),test,not fractured
+test/not fractured/IMG0004308.jpg,image file is truncated (40 bytes not processed),test,not fractured
+test/not fractured/IMG0004149.jpg,image file is truncated (33 bytes not processed),test,not fractured

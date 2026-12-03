@@ -1,0 +1,5 @@
+wandb: true
+project: fracture-xray
+entity: null
+offline: false
+run_name: ${now:%Y%m%d_%H%M%S}_${model.name}

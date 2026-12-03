@@ -1,0 +1,7 @@
+data_dir: data/Bone_Fracture_Binary_Classification/Bone_Fracture_Binary_Classification # point to your Kaggle dataset root
+use_fake: false # set true for smoke runs
+img_size: 224 # Fallback - models will use their specific input sizes automatically
+batch_size: 8
+num_workers: 4
+sample_limit: null # e.g., 256 for quick runs
+binary_labels: true # fracture vs no-fracture for baseline

@@ -1,0 +1,3 @@
+name: resnet50
+pretrained: true
+num_classes: 1  # Binary classification (fracture/no fracture)

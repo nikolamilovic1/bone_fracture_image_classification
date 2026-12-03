@@ -1,0 +1,12 @@
+defaults:
+  - data: xray
+  - model: resnet50
+  - train: default
+  - loss: bce_with_logits
+  - optimizer: adamw
+  - scheduler: onecycle
+  - logger: wandb
+  - _self_
+
+project_name: fracture-xray
+seed: 42

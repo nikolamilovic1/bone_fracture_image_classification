@@ -1,0 +1,5 @@
+name: focal
+params:
+  alpha: 1.0    # Weighting factor for hard examples
+  gamma: 2.0    # Focusing parameter (higher = focus more on hard examples)
+  reduction: mean

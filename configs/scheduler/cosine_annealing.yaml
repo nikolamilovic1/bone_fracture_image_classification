@@ -1,0 +1,4 @@
+name: cosine_annealing
+params:
+  T_max: 100     # Maximum number of iterations
+  eta_min: 1e-6  # Minimum learning rate

@@ -1,0 +1,7 @@
+name: onecycle
+params:
+  max_lr: 3e-4  # Will be overridden by optimizer lr if not specified
+  # pct_start: 0.3  # Percentage of cycle spent increasing lr
+  # anneal_strategy: cos  # 'cos' or 'linear'
+  # div_factor: 25.0  # Initial lr = max_lr/div_factor
+  # final_div_factor: 1e4  # Final lr = max_lr/final_div_factor
