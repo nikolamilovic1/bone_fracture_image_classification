@@ -54,6 +54,7 @@ logs/
 outputs/
 wandb/
 mlruns/
+evaluation_results/
 
 # Data: dataset images are downloaded from Kaggle (see data/README.dataset.txt)
 data/Bone_Fracture_Binary_Classification/

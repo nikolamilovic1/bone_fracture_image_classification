@@ -1,2 +1,0 @@
-test/loss,test/accuracy,test/auprc,test/auroc,test/f1,test/mcc,test/precision,test/recall,test/specificity
-0.6929787397384644,0.5,0.6298153400421143,0.53125,0.0,0.0,0.0,0.0,1.0
