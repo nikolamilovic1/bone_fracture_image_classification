@@ -1,109 +1,104 @@
+"""Train a fracture classifier.
+
+    python scripts/train.py                                  # ResNet50 with the default config
+    python scripts/train.py model=vit_s16 train.max_epochs=50
+    python scripts/train.py data.use_fake=true train.max_epochs=1   # smoke test, no dataset needed
+"""
+import logging
 import os
-import torch
-import lightning as L
-from omegaconf import DictConfig
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # makes `src` importable without installing
+
 import hydra
-from hydra.utils import to_absolute_path
-from lightning.pytorch.callbacks import EarlyStopping, ModelCheckpoint, Callback
+import lightning as L
+import torch
+from lightning.pytorch.callbacks import Callback, EarlyStopping, ModelCheckpoint
+from omegaconf import DictConfig
+
 from src.data.datamodule import XrayDataModule
 from src.models.factory import make_model
 from src.systems.module import ClassifierModule
 
+log = logging.getLogger(__name__)
+
+
+def use_wandb(cfg) -> bool:
+    return bool(cfg.logger.get("wandb", False) and os.getenv("WANDB_API_KEY"))
+
+
 def make_logger(cfg):
-    from lightning.pytorch.loggers import WandbLogger, CSVLogger
-    use_wandb = cfg.logger.get("wandb", False) and bool(os.getenv("WANDB_API_KEY"))
-    return WandbLogger(project=cfg.logger.project, name=cfg.logger.run_name) if use_wandb else CSVLogger("logs","run")
+    from lightning.pytorch.loggers import CSVLogger, WandbLogger
+
+    if use_wandb(cfg):
+        return WandbLogger(project=cfg.logger.project, name=cfg.logger.run_name)
+    return CSVLogger("logs", name="run")
+
 
 class WandbCheckpointUploader(Callback):
-    """Custom callback to upload best checkpoints to W&B"""
-    
+    """Uploads the best checkpoint to W&B whenever it changes."""
+
     def __init__(self):
         super().__init__()
-        self.best_checkpoint_path = None
-    
+        self.uploaded = None
+
+    def _upload(self, trainer):
+        best = getattr(trainer.checkpoint_callback, "best_model_path", "")
+        if not best or best == self.uploaded:
+            return
+        try:
+            trainer.logger.experiment.save(best, base_path=os.getcwd())
+            self.uploaded = best
+            log.info("Uploaded %s to W&B", os.path.basename(best))
+        except Exception as exc:  # a failed upload shouldn't stop training
+            log.warning("Could not upload checkpoint to W&B: %s", exc)
+
     def on_validation_epoch_end(self, trainer, pl_module):
-        """Called when validation epoch ends"""
-        if trainer.checkpoint_callback and hasattr(trainer.checkpoint_callback, 'best_model_path'):
-            current_best = trainer.checkpoint_callback.best_model_path
-            
-            # If we have a new best checkpoint and we're using W&B
-            if (current_best and current_best != self.best_checkpoint_path and 
-                hasattr(trainer.logger, 'experiment')):
-                
-                try:
-                    import wandb
-                    if isinstance(trainer.logger.experiment, wandb.sdk.wandb_run.Run):
-                        print(f"📤 Uploading best checkpoint to W&B: {current_best}")
-                        trainer.logger.experiment.save(current_best, base_path="./")
-                        self.best_checkpoint_path = current_best
-                        print(f"✅ Successfully uploaded {os.path.basename(current_best)} to W&B")
-                except Exception as e:
-                    print(f"⚠️ Failed to upload checkpoint to W&B: {e}")
-    
+        self._upload(trainer)
+
     def on_train_end(self, trainer, pl_module):
-        """Called when training ends - ensure final best checkpoint is uploaded"""
-        if trainer.checkpoint_callback and hasattr(trainer.checkpoint_callback, 'best_model_path'):
-            final_best = trainer.checkpoint_callback.best_model_path
-            
-            if final_best and hasattr(trainer.logger, 'experiment'):
-                try:
-                    import wandb
-                    if isinstance(trainer.logger.experiment, wandb.sdk.wandb_run.Run):
-                        print(f"📤 Uploading final best checkpoint to W&B: {final_best}")
-                        trainer.logger.experiment.save(final_best, base_path="./")
-                        print(f"✅ Training complete - best checkpoint saved to W&B: {os.path.basename(final_best)}")
-                except Exception as e:
-                    print(f"⚠️ Failed to upload final checkpoint to W&B: {e}")
+        self._upload(trainer)
+
+
+def train(cfg: DictConfig) -> L.Trainer:
+    torch.set_float32_matmul_precision("medium")
+    L.seed_everything(cfg.seed, workers=True)
+
+    monitor = cfg.train.early_stop_metric
+    mode = "max" if "auc" in monitor else "min"
+    callbacks = [
+        EarlyStopping(monitor=monitor, mode=mode, patience=cfg.train.get("early_stop_patience", 10)),
+        ModelCheckpoint(
+            dirpath=cfg.train.get("checkpoint_dir", "checkpoints"),
+            # e.g. resnet50-epoch=07-val_auroc=0.952.ckpt. The metric name contains "/", which would
+            # create sub-folders if Lightning inserted it, hence auto_insert_metric_name=False.
+            filename=f"{cfg.model.name}-" + "epoch={epoch:02d}-val_auroc={val/auroc:.3f}",
+            auto_insert_metric_name=False,
+            monitor=monitor,
+            mode=mode,
+            save_top_k=1,
+        ),
+    ]
+    if use_wandb(cfg):
+        callbacks.append(WandbCheckpointUploader())
+
+    trainer = L.Trainer(
+        max_epochs=cfg.train.max_epochs,
+        precision="16-mixed" if cfg.train.amp and torch.cuda.is_available() else "32-true",
+        logger=make_logger(cfg),
+        callbacks=callbacks,
+        log_every_n_steps=10,
+    )
+    trainer.fit(ClassifierModule(make_model(cfg), cfg), XrayDataModule(cfg))
+    log.info("Best checkpoint: %s", trainer.checkpoint_callback.best_model_path)
+    return trainer
+
 
 @hydra.main(version_base=None, config_path="../configs", config_name="config")
 def main(cfg: DictConfig):
-    # Optimize tensor operations for better performance
-    torch.set_float32_matmul_precision('medium')
-    
-    L.seed_everything(cfg.seed, workers=True)
-    dm = XrayDataModule(cfg)
-    backbone = make_model(cfg)
-    lit = ClassifierModule(backbone, cfg)
-    logger = make_logger(cfg)
-    
-    # Setup callbacks
-    callbacks = []
-    
-    # Early stopping callback
-    early_stop_callback = EarlyStopping(
-        monitor=cfg.train.early_stop_metric,
-        patience=getattr(cfg.train, 'early_stop_patience', 10),
-        mode='max' if 'auc' in cfg.train.early_stop_metric else 'min',
-        verbose=True
-    )
-    callbacks.append(early_stop_callback)
-    
-    # Model checkpoint callback
-    checkpoint_callback = ModelCheckpoint(
-        dirpath='checkpoints/',
-        filename='{epoch}-{val/auroc:.3f}',
-        monitor=cfg.train.early_stop_metric,
-        mode='max' if 'auc' in cfg.train.early_stop_metric else 'min',
-        save_top_k=1,
-        verbose=True
-    )
-    callbacks.append(checkpoint_callback)
-    
-    # W&B checkpoint uploader (only if using W&B)
-    use_wandb = cfg.logger.get("wandb", False) and bool(os.getenv("WANDB_API_KEY"))
-    if use_wandb:
-        wandb_uploader = WandbCheckpointUploader()
-        callbacks.append(wandb_uploader)
-        print("✅ W&B checkpoint uploading enabled")
-    
-    trainer = L.Trainer(
-        max_epochs=cfg.train.max_epochs,
-        precision="16-mixed" if cfg.train.amp else 32,
-        logger=logger, 
-        callbacks=callbacks, 
-        log_every_n_steps=10
-    )
-    trainer.fit(lit, dm)
+    train(cfg)
+
 
 if __name__ == "__main__":
     main()

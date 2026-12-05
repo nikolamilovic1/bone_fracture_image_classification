@@ -1,192 +1,109 @@
-import os
+"""Evaluate a trained checkpoint on the test split.
+
+    python scripts/evaluate.py                                     # best checkpoint in checkpoints/
+    python scripts/evaluate.py checkpoint_path=checkpoints/x.ckpt
+    python scripts/evaluate.py checkpoint_path=old.ckpt model=vit_s16   # old checkpoints without a stored config
+    python scripts/evaluate.py log_to_wandb=false
+"""
 import json
+import logging
+import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # makes `src` importable without installing
+
+import hydra
+import lightning as L
 import pandas as pd
 import torch
-import lightning as L
-from pathlib import Path
-from omegaconf import DictConfig
-import hydra
 from hydra.utils import to_absolute_path
+from omegaconf import DictConfig, open_dict
+
 from src.data.datamodule import XrayDataModule
-from src.models.factory import make_model
-from src.systems.module import ClassifierModule
+from src.systems.checkpoint import find_best_checkpoint, load_classifier
 
-def find_best_checkpoint(checkpoint_dir: str = "checkpoints/") -> str:
-    """Find the best checkpoint based on validation AUROC."""
-    checkpoint_path = Path(checkpoint_dir)
-    if not checkpoint_path.exists():
-        raise FileNotFoundError(f"Checkpoint directory {checkpoint_dir} not found")
-    
-    # Look for .ckpt files recursively
-    checkpoints = list(checkpoint_path.rglob("*.ckpt"))
-    if not checkpoints:
-        raise FileNotFoundError(f"No checkpoint files found in {checkpoint_dir}")
-    
-    # Sort by modification time, return the latest
-    best_checkpoint = max(checkpoints, key=lambda p: p.stat().st_mtime)
-    return str(best_checkpoint)
+log = logging.getLogger(__name__)
 
-def make_test_logger(cfg, checkpoint_path: str, enable_wandb: bool = True):
-    """Create logger for test evaluation with metadata about the training run."""
-    if not enable_wandb:
+KEY_METRICS = ["loss", "accuracy", "precision", "recall", "specificity", "f1", "auroc", "auprc", "mcc"]
+
+
+def make_test_logger(cfg, checkpoint_path, enabled=True):
+    """A separate W&B run for the test evaluation, or None."""
+    if not enabled:
         return None
-        
+    if not (cfg.logger.get("wandb", False) and os.getenv("WANDB_API_KEY")):
+        log.info("W&B logging is off (no WANDB_API_KEY); results are saved locally only")
+        return None
     from lightning.pytorch.loggers import WandbLogger
-    
-    # Check if WandB is available
-    if not (cfg.logger.get("wandb", False) and bool(os.getenv("WANDB_API_KEY"))):
-        print("⚠️  WandB logging disabled - no API key found")
-        return None
-    
-    # Create test evaluation run name
-    checkpoint_name = Path(checkpoint_path).stem
-    test_run_name = f"{cfg.logger.run_name}_test_eval_{checkpoint_name}"
-    
-    # Create WandB logger for test evaluation
+
+    name = Path(checkpoint_path).stem
     logger = WandbLogger(
         project=cfg.logger.project,
-        name=test_run_name,
+        name=f"{cfg.logger.run_name}_test_eval_{name}",
         tags=["test_evaluation", "final_metrics"],
-        notes=f"Test set evaluation of checkpoint: {checkpoint_name}"
+        notes=f"Test set evaluation of checkpoint: {name}",
     )
-    
-    # Log evaluation metadata
     logger.experiment.config.update({
-        "evaluation_checkpoint": checkpoint_path,
+        "evaluation_checkpoint": str(checkpoint_path),
         "evaluation_type": "test_set",
-        "original_run_name": cfg.logger.run_name
+        "original_run_name": cfg.logger.run_name,
     })
-    
     return logger
 
-def save_results(results: dict, output_dir: str = "evaluation_results"):
-    """Save evaluation results to JSON and CSV formats."""
-    os.makedirs(output_dir, exist_ok=True)
-    
-    # Save as JSON
-    json_path = Path(output_dir) / "test_results.json"
-    with open(json_path, 'w') as f:
-        json.dump(results, f, indent=2)
-    
-    # Save as CSV for easy viewing
-    csv_path = Path(output_dir) / "test_metrics.csv"
-    metrics_df = pd.DataFrame([results])
-    metrics_df.to_csv(csv_path, index=False)
-    
-    print(f"✅ Results saved to {json_path} and {csv_path}")
+
+def save_results(results: dict, output_dir="evaluation_results"):
+    out = Path(output_dir)
+    out.mkdir(exist_ok=True)
+    (out / "test_results.json").write_text(json.dumps(results, indent=2))
+    pd.DataFrame([results]).to_csv(out / "test_metrics.csv", index=False)
+    log.info("Results saved to %s", out)
+
 
 @hydra.main(version_base=None, config_path="../configs", config_name="config")
 def main(cfg: DictConfig):
-    """
-    Evaluate the best trained model on the test set.
-    
-    Usage:
-        python scripts/evaluate.py
-        python scripts/evaluate.py checkpoint_path=/path/to/specific.ckpt
-        python scripts/evaluate.py +log_to_wandb=false  # Disable WandB logging
-    """
-    # Set precision for reproducibility
-    torch.set_float32_matmul_precision('medium')
+    torch.set_float32_matmul_precision("medium")
     L.seed_everything(cfg.seed, workers=True)
-    
-    # Configuration options
-    enable_wandb = getattr(cfg, 'log_to_wandb', True)
-    
-    # Get checkpoint path
-    checkpoint_path = getattr(cfg, 'checkpoint_path', None)
-    if checkpoint_path:
-        checkpoint_path = to_absolute_path(checkpoint_path)
+
+    if cfg.get("checkpoint_path"):
+        checkpoint_path = Path(to_absolute_path(cfg.checkpoint_path))
     else:
-        checkpoint_path = find_best_checkpoint()
-    
-    print(f"📂 Loading checkpoint: {checkpoint_path}")
-    
-    # Setup data
+        checkpoint_path = find_best_checkpoint(to_absolute_path("checkpoints"))
+    module, model_cfg = load_classifier(checkpoint_path, fallback_model_name=cfg.model.name)
+    log.info("Loaded %s (%s)", checkpoint_path, model_cfg.name)
+
+    # Evaluate with the checkpoint's model config, so test images get that model's input size
+    with open_dict(cfg):
+        cfg.model = model_cfg
     dm = XrayDataModule(cfg)
-    dm.setup()
-    
-    # Check if test set exists
+    dm.setup("test")
     if dm.test is None:
-        print("❌ No test set found. Please ensure your data directory contains a 'test' folder.")
+        log.error("No test split found in %s", cfg.data.data_dir)
         return
-    
-    print(f"📊 Test set size: {len(dm.test)} samples")
-    
-    # Recreate model architecture (same as training)
-    backbone = make_model(cfg)
-    lit_module = ClassifierModule(backbone, cfg)
-    
-    # Load checkpoint weights
-    try:
-        checkpoint = torch.load(checkpoint_path, map_location='cpu')
-        lit_module.load_state_dict(checkpoint['state_dict'])
-        print(f"✅ Model loaded successfully from {checkpoint_path}")
-    except Exception as e:
-        print(f"❌ Failed to load checkpoint: {e}")
-        return
-    
-    # Setup logger for test evaluation
-    test_logger = make_test_logger(cfg, checkpoint_path, enable_wandb)
+    log.info("Test set: %d images", len(dm.test))
+
+    test_logger = make_test_logger(cfg, checkpoint_path, cfg.get("log_to_wandb", True))
+    trainer = L.Trainer(devices=1, accelerator="auto", logger=test_logger or False, enable_model_summary=False)
+    results = trainer.test(module, dm.test_dataloader(), verbose=False)[0]
+
+    for name in KEY_METRICS:
+        if f"test/{name}" in results:
+            log.info("%-12s %.4f", name, results[f"test/{name}"])
+    save_results(results)
+
     if test_logger:
-        print(f"📊 WandB logging enabled - Test run: {test_logger.name}")
-    else:
-        print("📊 WandB logging disabled - metrics will be saved locally only")
-    
-    # Setup trainer for testing
-    trainer = L.Trainer(
-        devices=1,
-        accelerator='auto',
-        logger=test_logger,
-        enable_progress_bar=True,
-        enable_model_summary=False
-    )
-    
-    print("🚀 Running evaluation on test set...")
-    
-    # Run test
-    test_results = trainer.test(lit_module, dm.test_dataloader(), verbose=True)
-    
-    if test_results and len(test_results) > 0:
-        results = test_results[0]  # Get the first (and only) result dict
-        
-        print("\n" + "="*50)
-        print("📈 TEST SET EVALUATION RESULTS")
-        print("="*50)
-        
-        # Display key metrics
-        key_metrics = ['test/loss', 'test/accuracy', 'test/precision', 'test/recall', 
-                      'test/f1', 'test/auroc', 'test/auprc', 'test/mcc', 'test/specificity']
-        
-        for metric in key_metrics:
-            if metric in results:
-                value = results[metric]
-                if isinstance(value, torch.Tensor):
-                    value = value.item()
-                print(f"{metric.replace('test/', '').upper():<12}: {value:.4f}")
-        
-        # Save results locally
-        save_results(results)
-        
-        # Log additional metadata to WandB if enabled
-        if test_logger:
-            # Log test set size and model info
-            test_logger.experiment.summary.update({
-                "test_set_size": len(dm.test),
-                "model_checkpoint": Path(checkpoint_path).name,
-                "evaluation_completed": True
-            })
-            
-            # Log key metrics as summary for easy access
-            key_metrics = ['test/auroc', 'test/accuracy', 'test/f1', 'test/precision', 'test/recall']
-            summary_metrics = {k.replace('test/', 'final_'): v.item() if isinstance(v, torch.Tensor) else v 
-                             for k, v in results.items() if k in key_metrics}
-            test_logger.experiment.summary.update(summary_metrics)
-            
-            print(f"📊 Results logged to WandB: {test_logger.experiment.url}")
-        
-        print("\n✅ Evaluation completed successfully!")
-    else:
-        print("❌ No test results returned")
+        summary = {
+            f"final_{k}": results[f"test/{k}"]
+            for k in ("auroc", "accuracy", "f1", "precision", "recall")
+            if f"test/{k}" in results
+        }
+        test_logger.experiment.summary.update({
+            "test_set_size": len(dm.test),
+            "model_checkpoint": checkpoint_path.name,
+            **summary,
+        })
+        log.info("Results logged to W&B: %s", test_logger.experiment.url)
+
 
 if __name__ == "__main__":
     main()

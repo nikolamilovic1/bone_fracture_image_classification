@@ -1,6 +1,7 @@
 max_epochs: 30
-amp: true
+amp: true # mixed precision, used only on a GPU
 early_stop_metric: val/auroc
 early_stop_patience: 10
+checkpoint_dir: checkpoints
 # lr, weight_decay moved to optimizer config
 # scheduler moved to separate scheduler config

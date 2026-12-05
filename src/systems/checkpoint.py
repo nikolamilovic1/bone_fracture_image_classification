@@ -1,0 +1,55 @@
+"""Find trained checkpoints and load them with the architecture they were trained with."""
+import logging
+import re
+from pathlib import Path
+
+import torch
+from omegaconf import OmegaConf
+
+from ..models.factory import make_model
+from .module import ClassifierModule
+
+log = logging.getLogger(__name__)
+
+_VAL_AUROC = re.compile(r"val_auroc=(\d+(?:\.\d+)?)")
+
+
+def checkpoint_score(path):
+    """Validation AUROC written into the file name by scripts/train.py, or None."""
+    match = _VAL_AUROC.search(Path(path).name)
+    return float(match.group(1)) if match else None
+
+
+def find_best_checkpoint(checkpoint_dir="checkpoints") -> Path:
+    """The checkpoint with the highest validation AUROC. Falls back to the newest file."""
+    paths = sorted(Path(checkpoint_dir).rglob("*.ckpt"))
+    if not paths:
+        raise FileNotFoundError(f"No checkpoints in {checkpoint_dir}. Train a model first: python scripts/train.py")
+    scored = [(checkpoint_score(path), path) for path in paths]
+    scored = [(score, path) for score, path in scored if score is not None]
+    if scored:
+        return max(scored, key=lambda item: item[0])[1]
+    newest = max(paths, key=lambda path: path.stat().st_mtime)
+    log.warning("No val_auroc in checkpoint file names; using the newest one: %s", newest)
+    return newest
+
+
+def load_classifier(path, fallback_model_name=None, map_location="cpu"):
+    """Rebuild the model a checkpoint was trained with and load its weights.
+
+    Checkpoints from scripts/train.py store their config. Older ones don't, so for those
+    the model name has to be given. Returns the ClassifierModule in eval mode and the model config.
+    """
+    ckpt = torch.load(path, map_location=map_location, weights_only=True)
+    saved_cfg = (ckpt.get("hyper_parameters") or {}).get("cfg") or {}
+    model_cfg = dict(saved_cfg.get("model") or {})
+    if not model_cfg:
+        if not fallback_model_name:
+            raise ValueError(f"{path} does not record its model; pass the model name, e.g. resnet50")
+        log.warning("%s does not record its model; assuming %s", path, fallback_model_name)
+        model_cfg = {"name": fallback_model_name}
+    model_cfg["pretrained"] = False  # the weights come from the checkpoint
+    cfg = OmegaConf.create({"model": model_cfg, "loss": {"name": "bce_with_logits"}})
+    module = ClassifierModule(make_model(cfg), cfg)
+    module.load_state_dict(ckpt["state_dict"])
+    return module.eval(), cfg.model

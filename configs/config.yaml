@@ -10,3 +10,7 @@ defaults:
 
 project_name: fracture-xray
 seed: 42
+
+# Used by scripts/evaluate.py
+checkpoint_path: null # default: the best checkpoint in checkpoints/
+log_to_wandb: true

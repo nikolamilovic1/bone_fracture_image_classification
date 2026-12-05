@@ -3,9 +3,18 @@ import torch.nn as nn
 import torch.nn.functional as F
 import lightning as L
 import torchmetrics as tm
+from omegaconf import OmegaConf
 from typing import Dict, Any
 
 # --------------------------- Helpers ---------------------------
+
+def to_plain_dict(cfg) -> dict:
+    """Config as plain Python types, so checkpoints load with torch.load(weights_only=True)."""
+    try:
+        return OmegaConf.to_container(cfg, resolve=True)
+    except Exception:  # e.g. Hydra's ${now:} resolver is missing outside a Hydra run
+        return OmegaConf.to_container(cfg, resolve=False)
+
 
 class BinaryFocalLoss(nn.Module):
     def __init__(self, alpha: float = 1.0, gamma: float = 2.0, reduction: str = "mean"):
@@ -78,6 +87,8 @@ class ClassifierModule(L.LightningModule):
     def __init__(self, model: nn.Module, cfg):
         super().__init__()
         self.model, self.cfg = model, cfg
+        # Stored in the checkpoint, so evaluation and the demo can rebuild the same architecture
+        self.save_hyperparameters({"cfg": to_plain_dict(cfg)})
 
         # Loss
         loss_cfg = getattr(cfg, "loss", {"name": "bce_with_logits"})
