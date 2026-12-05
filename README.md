@@ -6,6 +6,20 @@ A binary classifier (fracture / no fracture) for X-rays of several body regions.
 
 > Research project, not a medical device. Not for clinical use.
 
+```mermaid
+flowchart LR
+    D["Kaggle X-rays<br/>train / val / test"] --> B["Skip 18 corrupted<br/>images"]
+    B --> A["Resize and light<br/>augmentation"]
+    A --> M{"Model<br/>(Hydra config)"}
+    M --> M1["Custom CNN"]
+    M --> M2["ResNet50<br/>EfficientNet-B0"]
+    M --> M3["ViT-S/16<br/>DINOv2"]
+    M1 & M2 & M3 --> T["Lightning training<br/>early stopping on val AUROC"]
+    T --> C["Best checkpoint<br/>with its config"]
+    C --> E["Test metrics<br/>AUROC, AUPRC, recall,<br/>specificity, MCC"]
+    C --> G["Grad-CAM++ heatmaps<br/>and Gradio demo"]
+```
+
 ## What's inside
 
 - **Five models behind one config switch:** a custom depthwise-separable CNN, ResNet50, EfficientNet-B0, ViT-S/16 and DINOv2 ViT-B/14 (via timm).
