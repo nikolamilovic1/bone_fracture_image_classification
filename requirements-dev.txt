@@ -1,2 +1,5 @@
 -r requirements.txt
 pytest==9.2.0
+
+# Only for scripts/make_figures.py
+matplotlib==3.11.2
