@@ -1,6 +1,6 @@
 name: reduce_on_plateau
 params:
-  mode: min      # 'min' | 'max'
+  mode: max      # the monitored metric, val/auroc, should go up
   factor: 0.5    # Factor by which lr will be reduced
   patience: 10   # Number of epochs with no improvement to wait
   threshold: 1e-4  # Threshold for measuring improvement
