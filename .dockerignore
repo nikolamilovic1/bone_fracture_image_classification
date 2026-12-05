@@ -1,0 +1,13 @@
+# Keep the build context small: data, runs and checkpoints are mounted at runtime (see Makefile)
+.git
+.venv
+__pycache__
+.pytest_cache
+wandb
+wandb_models
+outputs
+logs
+lightning_logs
+checkpoints
+evaluation_results
+data/Bone_Fracture_Binary_Classification
