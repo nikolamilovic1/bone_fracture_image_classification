@@ -54,4 +54,4 @@ evaluate-fake:
 # Demo app (Gradio) on localhost:PORT
 demo:
 	$(DOCKER) run $(RUN_BASE) -p $(PORT):$(PORT) $(WANDB_FLAG) -e PYTHONPATH=/workspace -e GRADIO_SERVER_NAME=0.0.0.0 $(IMAGE) \
-		python demo/app.py --host 0.0.0.0 --port $(PORT) --share
+		python demo/app.py --host 0.0.0.0 --port $(PORT)
