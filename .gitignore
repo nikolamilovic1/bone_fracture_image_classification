@@ -69,3 +69,10 @@ lightning_logs/
 
 # Local Claude Code settings
 .claude/settings.local.json
+
+# Local virtual environment and test cache
+.venv/
+.pytest_cache/
+
+# Checkpoints the demo downloads from W&B
+wandb_models/
