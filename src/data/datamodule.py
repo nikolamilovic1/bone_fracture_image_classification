@@ -1,72 +1,83 @@
+import logging
+from pathlib import Path
+
 import lightning as L
-from torch.utils.data import DataLoader
+import torch
+from hydra.utils import to_absolute_path
+from torch.utils.data import DataLoader, Subset, TensorDataset
+
+from ..models.timm_backbones import get_model_input_size
 from .dataset import FolderBinaryDataset
 from .transforms import build_transforms
-from hydra.utils import to_absolute_path
-import os
-from pathlib import Path
-from ..models.timm_backbones import get_model_input_size
+
+log = logging.getLogger(__name__)
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+BLACKLIST_CSV = REPO_ROOT / "data" / "corrupted_images_blacklist.csv"
+
+
+def fake_split(n, size):
+    return TensorDataset(torch.randn(n, 3, size, size), torch.randint(0, 2, (n,)).float())
+
+
+def limit(dataset, n, seed):
+    """Random subset for quick runs. Images are listed class by class, so the first n would be one class."""
+    if not n or n >= len(dataset):
+        return dataset
+    idx = torch.randperm(len(dataset), generator=torch.Generator().manual_seed(seed))[:n]
+    return Subset(dataset, idx.tolist())
+
 
 class XrayDataModule(L.LightningDataModule):
     def __init__(self, cfg):
         super().__init__()
         self.cfg = cfg
+        self.train = self.val = self.test = None
+
+    def input_size(self) -> int:
+        model = self.cfg.get("model")
+        if model is not None and model.get("name"):
+            return get_model_input_size(model.name)
+        return self.cfg.data.img_size
+
     def setup(self, stage=None):
-        # Get model-specific input size, fallback to config if needed
-        if hasattr(self.cfg, 'model') and hasattr(self.cfg.model, 'name'):
-            size = get_model_input_size(self.cfg.model.name)
-            print(f"📏 Using model-specific input size: {size}x{size} for {self.cfg.model.name}")
-        else:
-            size = self.cfg.data.img_size
-            print(f"📏 Using config input size: {size}x{size}")
+        size = self.input_size()
+        log.info("Input size: %dx%d", size, size)
+        data = self.cfg.data
+
+        if data.use_fake:
+            n = data.sample_limit or 128
+            self.train, self.val, self.test = fake_split(n, size), fake_split(n // 4, size), fake_split(n // 8, size)
+            return
+
         t_train, t_val = build_transforms(size)
-        root = to_absolute_path(self.cfg.data.data_dir)
-        
-        if self.cfg.data.use_fake:
-            import torch
-            n = self.cfg.data.sample_limit or 128
-            self.train = torch.utils.data.TensorDataset(
-                torch.randn(n,3,size,size), torch.randint(0,2,(n,)).float()
-            )
-            self.val = torch.utils.data.TensorDataset(
-                torch.randn(n//4,3,size,size), torch.randint(0,2,(n//4,)).float()
-            )
-            self.test = torch.utils.data.TensorDataset(
-                torch.randn(n//8,3,size,size), torch.randint(0,2,(n//8,)).float()
-            )
-        else:
-            # Check for corrupted images blacklist
-            blacklist_csv = Path("data/corrupted_images_blacklist.csv")
-            
-            if blacklist_csv.exists():
-                print("🚫 Using blacklist to exclude corrupted images")
-                self.train = FolderBinaryDataset(os.path.join(root,"train"), t_train, blacklist_csv)
-                self.val = FolderBinaryDataset(os.path.join(root,"val"), t_val, blacklist_csv)
-                # Test set uses same transforms as validation
-                test_path = os.path.join(root, "test")
-                if os.path.exists(test_path):
-                    self.test = FolderBinaryDataset(test_path, t_val, blacklist_csv)
-                else:
-                    self.test = None
-            else:
-                print("⚠️  No blacklist found - create one with: python scripts/find_corrupted_images.py")
-                self.train = FolderBinaryDataset(os.path.join(root,"train"), t_train)
-                self.val = FolderBinaryDataset(os.path.join(root,"val"), t_val)
-                # Test set uses same transforms as validation
-                test_path = os.path.join(root, "test")
-                if os.path.exists(test_path):
-                    self.test = FolderBinaryDataset(test_path, t_val)
-                else:
-                    self.test = None
+        root = Path(to_absolute_path(data.data_dir))
+        blacklist = BLACKLIST_CSV if BLACKLIST_CSV.exists() else None
+        if blacklist is None:
+            log.warning("No corrupted-image blacklist; create one with: python scripts/find_corrupted_images.py")
+        seed = self.cfg.get("seed", 42)
+        self.train = limit(FolderBinaryDataset(root / "train", t_train, blacklist), data.sample_limit, seed)
+        self.val = limit(FolderBinaryDataset(root / "val", t_val, blacklist), data.sample_limit, seed)
+        test_dir = root / "test"
+        if test_dir.is_dir():
+            self.test = limit(FolderBinaryDataset(test_dir, t_val, blacklist), data.sample_limit, seed)
+
+    def _loader(self, dataset, shuffle):
+        workers = self.cfg.data.num_workers
+        return DataLoader(
+            dataset,
+            batch_size=self.cfg.data.batch_size,
+            shuffle=shuffle,
+            num_workers=workers,
+            pin_memory=torch.cuda.is_available(),
+            persistent_workers=workers > 0,
+        )
+
     def train_dataloader(self):
-        return DataLoader(self.train, batch_size=self.cfg.data.batch_size, shuffle=True,
-                          num_workers=self.cfg.data.num_workers, pin_memory=True)
+        return self._loader(self.train, shuffle=True)
+
     def val_dataloader(self):
-        return DataLoader(self.val, batch_size=self.cfg.data.batch_size, shuffle=False,
-                          num_workers=self.cfg.data.num_workers, pin_memory=True)
-    
+        return self._loader(self.val, shuffle=False)
+
     def test_dataloader(self):
-        if hasattr(self, 'test') and self.test is not None:
-            return DataLoader(self.test, batch_size=self.cfg.data.batch_size, shuffle=False,
-                              num_workers=self.cfg.data.num_workers, pin_memory=True)
-        return None
+        return self._loader(self.test, shuffle=False) if self.test is not None else None
