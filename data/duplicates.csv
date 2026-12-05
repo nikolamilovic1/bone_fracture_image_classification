@@ -1,0 +1,1531 @@
+split,path,match_split,match_path,distance,exact,same_label
+val,val/not fractured/0.png,train,train/not fractured/0.png,0,True,True
+val,val/not fractured/001.png,train,train/not fractured/001.png,0,True,True
+val,val/not fractured/0013.png,train,train/not fractured/0013.png,0,True,True
+val,val/not fractured/004.png,train,train/not fractured/001.png,0,True,True
+val,val/not fractured/0047.png,train,train/not fractured/0047.png,0,True,True
+val,val/not fractured/00755.png,train,train/not fractured/00755.png,0,True,True
+val,val/not fractured/1-rotated1-rotated1-rotated1-rotated1.jpg,train,train/not fractured/1-rotated1-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/1-rotated1-rotated1-rotated1.jpg,train,train/not fractured/1-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/1-rotated1-rotated2-rotated2-rotated1.jpg,train,train/not fractured/1-rotated1-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/1-rotated1-rotated2-rotated3-rotated1.jpg,train,train/not fractured/1-rotated1-rotated2-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/1-rotated1-rotated2-rotated3.jpg,train,train/not fractured/1-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/1-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/1-rotated2-rotated1.jpg,train,train/not fractured/1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/1-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/1-rotated2-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/1-rotated2-rotated2-rotated2-rotated1.jpg,train,train/not fractured/1-rotated2-rotated2-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/1-rotated2-rotated2-rotated2.jpg,train,train/not fractured/1-rotated2-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/1-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/1-rotated2-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/1-rotated2-rotated3-rotated3.jpg,train,train/not fractured/1-rotated2-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/1-rotated2.jpg,train,train/not fractured/1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/1-rotated3-rotated2-rotated1-rotated1.jpg,train,train/not fractured/1-rotated3-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/1-rotated3-rotated2-rotated1.jpg,train,train/not fractured/1-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/1-rotated3-rotated2.jpg,train,train/not fractured/1-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/1-rotated3-rotated3-rotated2-rotated1.jpg,train,train/not fractured/1-rotated3-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/1-rotated3-rotated3-rotated2.jpg,train,train/not fractured/1-rotated3-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/1-rotated3-rotated3-rotated3.jpg,train,train/not fractured/1-rotated3-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/1-rotated3.jpg,train,train/not fractured/1-rotated3.jpg,0,True,True
+val,val/not fractured/1.png,train,train/not fractured/1.png,0,True,True
+val,val/not fractured/10-rotated1-rotated2-rotated2.jpg,train,train/not fractured/10-rotated1-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/10-rotated1-rotated3-rotated2-rotated1.jpg,train,train/not fractured/10-rotated1-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/10-rotated2-rotated2.jpg,train,train/not fractured/10-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/10-rotated2.jpg,train,train/not fractured/10-rotated2 (1).jpg,0,True,True
+val,val/not fractured/10-rotated3-rotated1-rotated1-rotated1.jpg,train,train/not fractured/10-rotated3-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/10-rotated3-rotated3-rotated1.jpg,train,train/not fractured/10-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/10-rotated3.jpg,train,train/not fractured/10-rotated3.jpg,0,True,True
+val,val/not fractured/10.png,train,train/not fractured/1.png,0,True,True
+val,val/not fractured/11.png,train,train/not fractured/1.png,0,True,True
+val,val/not fractured/113.png,train,train/not fractured/001.png,0,True,True
+val,val/not fractured/12-rotated1-rotated1-rotated1.jpg,train,train/not fractured/12-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/12-rotated1-rotated1-rotated3.jpg,train,train/not fractured/12-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/12-rotated1-rotated2-rotated1.jpg,train,train/not fractured/12-rotated1-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/12-rotated2-rotated1-rotated3-rotated1.jpg,train,train/not fractured/12-rotated2-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/12-rotated2-rotated1-rotated3.jpg,train,train/not fractured/12-rotated2-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/12-rotated3-rotated1-rotated3-rotated1.jpg,train,train/not fractured/12-rotated3-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/12-rotated3-rotated2.jpg,train,train/not fractured/12-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/12-rotated3-rotated3-rotated2-rotated1.jpg,train,train/not fractured/12-rotated3-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/12-rotated3.jpg,train,train/not fractured/12-rotated3.jpg,0,True,True
+val,val/not fractured/13-rotated1-rotated1-rotated2.jpg,train,train/not fractured/13-rotated1-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/13-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/13-rotated1-rotated1-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/13-rotated1-rotated2-rotated3.jpg,train,train/not fractured/13-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/13-rotated2-rotated1-rotated2.jpg,train,train/not fractured/13-rotated2-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/13-rotated2-rotated2-rotated3.jpg,train,train/not fractured/13-rotated2-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/13-rotated2-rotated3-rotated1.jpg,train,train/not fractured/13-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/13-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/13-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/13-rotated3-rotated3-rotated1-rotated1.jpg,train,train/not fractured/13-rotated3-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/13-rotated3-rotated3-rotated1.jpg,train,train/not fractured/13-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/14-rotated1-rotated2-rotated1.jpg,train,train/not fractured/14-rotated1-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/14-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/14-rotated1-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/14-rotated1-rotated3-rotated2.jpg,train,train/not fractured/14-rotated1-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/14-rotated2-rotated1-rotated1-rotated1.jpg,train,train/not fractured/14-rotated2-rotated1-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/14-rotated2-rotated3-rotated2.jpg,train,train/not fractured/14-rotated2-rotated3-rotated2.jpg,0,True,True
+val,val/not fractured/14-rotated2-rotated3.jpg,train,train/not fractured/14-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/14-rotated3-rotated1.jpg,train,train/not fractured/14-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/14-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/14-rotated3-rotated2-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/15-rotated1-rotated1-rotated2.jpg,train,train/not fractured/15-rotated1-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/15-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/15-rotated1-rotated1-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/15-rotated1-rotated1.jpg,train,train/not fractured/15-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/15-rotated2-rotated1-rotated2-rotated1.jpg,train,train/not fractured/15-rotated2-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/15-rotated2-rotated1-rotated2.jpg,train,train/not fractured/15-rotated2-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/15-rotated2-rotated3-rotated3.jpg,train,train/not fractured/15-rotated2-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/15-rotated3-rotated1-rotated1.jpg,train,train/not fractured/15-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/15-rotated3-rotated1-rotated3.jpg,train,train/not fractured/15-rotated3-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/15-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/15-rotated3-rotated2-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/16-rotated1-rotated1-rotated1-rotated1.jpg,train,train/not fractured/16-rotated1-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/16-rotated1-rotated1-rotated3.jpg,train,train/not fractured/16-rotated1-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/16-rotated1-rotated2-rotated2.jpg,train,train/not fractured/16-rotated1-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/16-rotated2-rotated1-rotated1.jpg,train,train/not fractured/16-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/16-rotated2-rotated2-rotated2-rotated1.jpg,train,train/not fractured/16-rotated2-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/16-rotated2-rotated2-rotated2.jpg,train,train/not fractured/16-rotated2-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/16-rotated2-rotated3-rotated2.jpg,train,train/not fractured/16-rotated2-rotated3-rotated2.jpg,0,True,True
+val,val/not fractured/16-rotated3-rotated2-rotated1.jpg,train,train/not fractured/16-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/16-rotated3-rotated2-rotated2-rotated1.jpg,train,train/not fractured/16-rotated3-rotated2-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/16-rotated3-rotated3-rotated1.jpg,train,train/not fractured/16-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/17-rotated1-rotated2-rotated2-rotated1.jpg,train,train/not fractured/17-rotated1-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/17-rotated1-rotated2.jpg,train,train/not fractured/17-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/17-rotated1-rotated3-rotated1.jpg,train,train/not fractured/17-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/17-rotated2-rotated1.jpg,train,train/not fractured/17-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/17-rotated2-rotated2-rotated3.jpg,train,train/not fractured/17-rotated2-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/17-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/17-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/17-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/17-rotated2-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/17-rotated3-rotated2-rotated2-rotated1.jpg,train,train/not fractured/17-rotated3-rotated2-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/18-rotated1-rotated1-rotated2-rotated1.jpg,train,train/not fractured/18-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/18-rotated1-rotated3-rotated2-rotated1.jpg,train,train/not fractured/18-rotated1-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/18-rotated1.jpg,train,train/not fractured/18-rotated1 (1).jpg,0,True,True
+val,val/not fractured/18-rotated2-rotated1-rotated1-rotated1.jpg,train,train/not fractured/18-rotated2-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/18-rotated2-rotated3-rotated2.jpg,train,train/not fractured/18-rotated2-rotated3-rotated2.jpg,0,True,True
+val,val/not fractured/18-rotated2.jpg,train,train/not fractured/18-rotated2.jpg,0,True,True
+val,val/not fractured/18-rotated3-rotated1.jpg,train,train/not fractured/18-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/18-rotated3-rotated2-rotated2-rotated1.jpg,train,train/not fractured/18-rotated3-rotated2-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/18-rotated3.jpg,train,train/not fractured/18-rotated3 (1).jpg,0,True,True
+val,val/not fractured/18.jpg,train,train/not fractured/18 (1).jpg,0,True,True
+val,val/not fractured/19-rotated1-rotated1-rotated2-rotated1.jpg,train,train/not fractured/19-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/19-rotated1-rotated1.jpg,train,train/not fractured/19-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/19-rotated1-rotated2-rotated1.jpg,train,train/not fractured/19-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/19-rotated2-rotated1-rotated3.jpg,train,train/not fractured/19-rotated2-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/19-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/19-rotated2-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/19-rotated2-rotated3-rotated1.jpg,train,train/not fractured/19-rotated2-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/19-rotated2.jpg,train,train/not fractured/19-rotated2.jpg,0,True,True
+val,val/not fractured/19-rotated3-rotated2-rotated2.jpg,train,train/not fractured/19-rotated3-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/19-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/19-rotated3-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/19-rotated3-rotated2.jpg,train,train/not fractured/19-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/2-rotated1-rotated1-rotated2-rotated1.jpg,train,train/not fractured/2-rotated1-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/2-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/2-rotated1-rotated1-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/2-rotated1-rotated1-rotated3.jpg,train,train/not fractured/2-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/2-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/2-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/2-rotated1-rotated3-rotated1.jpg,train,train/not fractured/2-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/2-rotated1-rotated3.jpg,train,train/not fractured/2-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/2-rotated2-rotated1-rotated1-rotated1.jpg,train,train/not fractured/2-rotated2-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/2-rotated2-rotated1-rotated2-rotated1.jpg,train,train/not fractured/2-rotated2-rotated1-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/2-rotated2-rotated1-rotated2.jpg,train,train/not fractured/2-rotated2-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/2-rotated2-rotated2-rotated3-rotated1.jpg,train,train/not fractured/2-rotated2-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/2-rotated2-rotated2-rotated3.jpg,train,train/not fractured/2-rotated2-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/2-rotated2-rotated3.jpg,train,train/not fractured/2-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/2-rotated3-rotated1-rotated1-rotated1.jpg,train,train/not fractured/2-rotated3-rotated1-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/2-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/2-rotated3-rotated1.jpg,train,train/not fractured/2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/2-rotated3-rotated2-rotated2-rotated1.jpg,train,train/not fractured/2-rotated3-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/2-rotated3-rotated2-rotated2.jpg,train,train/not fractured/2-rotated3-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/2-rotated3-rotated2-rotated3.jpg,train,train/not fractured/2-rotated3-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/2-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/2-rotated3-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/2.png,train,train/not fractured/0.png,0,True,True
+val,val/not fractured/20-rotated1-rotated1-rotated3.jpg,train,train/not fractured/20-rotated1-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/20-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/20-rotated1-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/20-rotated1-rotated2-rotated2.jpg,train,train/not fractured/20-rotated1-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/20-rotated2-rotated2-rotated2.jpg,train,train/not fractured/20-rotated2-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/20-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/20-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/20-rotated2-rotated3-rotated3.jpg,train,train/not fractured/20-rotated2-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/20-rotated2.jpg,train,train/not fractured/20-rotated2.jpg,0,True,True
+val,val/not fractured/20-rotated3-rotated3-rotated1-rotated1.jpg,train,train/not fractured/20-rotated3-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/20-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/20-rotated3-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/21-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/21-rotated1-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/21-rotated1-rotated3-rotated2.jpg,train,train/not fractured/21-rotated1-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/21-rotated2-rotated1-rotated1.jpg,train,train/not fractured/21-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/21-rotated2-rotated3-rotated3.jpg,train,train/not fractured/21-rotated2-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/21-rotated3-rotated1-rotated2.jpg,train,train/not fractured/21-rotated3-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/21-rotated3.jpg,train,train/not fractured/21-rotated3 (1).jpg,0,True,True
+val,val/not fractured/21.jpg,train,train/not fractured/21.jpg,0,True,True
+val,val/not fractured/22-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/22-rotated1-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/22-rotated1-rotated2.jpg,train,train/not fractured/22-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/22-rotated2-rotated1-rotated2-rotated1.jpg,train,train/not fractured/22-rotated2-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/22-rotated2-rotated1-rotated2.jpg,train,train/not fractured/22-rotated2-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/22-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/22-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/22-rotated3-rotated1-rotated3-rotated1.jpg,train,train/not fractured/22-rotated3-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/22-rotated3-rotated1-rotated3.jpg,train,train/not fractured/22-rotated3-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/22-rotated3-rotated2-rotated3.jpg,train,train/not fractured/22-rotated3-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/22.jpg,train,train/not fractured/22 (1).jpg,0,True,True
+val,val/not fractured/23-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/23-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/23-rotated1-rotated2-rotated1.jpg,train,train/not fractured/23-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/23-rotated1-rotated2.jpg,train,train/not fractured/23-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/23-rotated2-rotated2-rotated1.jpg,train,train/not fractured/23-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/23-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/23-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/23-rotated2-rotated3-rotated2.jpg,train,train/not fractured/23-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/23-rotated3-rotated3-rotated1.jpg,train,train/not fractured/23-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/23-rotated3-rotated3-rotated3.jpg,train,train/not fractured/23-rotated3-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/23-rotated3-rotated3.jpg,train,train/not fractured/23-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/24-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/24-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/24-rotated1-rotated3-rotated1.jpg,train,train/not fractured/24-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/24-rotated1-rotated3.jpg,train,train/not fractured/24-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/24-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/24-rotated2-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/24-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/24-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/24-rotated2-rotated3-rotated3.jpg,train,train/not fractured/24-rotated2-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/24-rotated3-rotated3-rotated3.jpg,train,train/not fractured/24-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/25-rotated1-rotated1-rotated3.jpg,train,train/not fractured/25-rotated1-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/25-rotated1.jpg,train,train/not fractured/25-rotated1 (1).jpg,0,True,True
+val,val/not fractured/25-rotated2-rotated1-rotated1.jpg,train,train/not fractured/25-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/25-rotated2-rotated1-rotated2.jpg,train,train/not fractured/25-rotated2-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/25-rotated2-rotated2.jpg,train,train/not fractured/25-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/25-rotated3-rotated1-rotated2-rotated1.jpg,train,train/not fractured/25-rotated3-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/25-rotated3-rotated1-rotated2.jpg,train,train/not fractured/25-rotated3-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/25-rotated3-rotated1-rotated3.jpg,train,train/not fractured/25-rotated3-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/26-rotated1-rotated1-rotated2.jpg,train,train/not fractured/26-rotated1-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/26-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/26-rotated1-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/26-rotated1-rotated2.jpg,train,train/not fractured/26-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/26-rotated2-rotated1-rotated3-rotated1.jpg,train,train/not fractured/26-rotated2-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/26-rotated2-rotated2-rotated2.jpg,train,train/not fractured/26-rotated2-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/26-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/26-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/26-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/26-rotated3-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/26-rotated3-rotated2-rotated3.jpg,train,train/not fractured/26-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/26-rotated3-rotated3.jpg,train,train/not fractured/26-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/27-rotated1-rotated2-rotated3-rotated1.jpg,train,train/not fractured/27-rotated1-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/27-rotated1-rotated2-rotated3.jpg,train,train/not fractured/27-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/27-rotated1-rotated3-rotated1.jpg,train,train/not fractured/27-rotated1-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/27-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/27-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/27-rotated2-rotated3-rotated2.jpg,train,train/not fractured/27-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/27-rotated2-rotated3.jpg,train,train/not fractured/27-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/27-rotated3-rotated3-rotated2.jpg,train,train/not fractured/27-rotated3-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/27-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/27-rotated3-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/28-rotated2-rotated1-rotated1-rotated1.jpg,train,train/not fractured/28-rotated2-rotated1-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/28-rotated2-rotated1-rotated1.jpg,train,train/not fractured/28-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/28-rotated2-rotated1.jpg,train,train/not fractured/28-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/28-rotated3-rotated1-rotated1-rotated1.jpg,train,train/not fractured/28-rotated3-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/28-rotated3-rotated1-rotated1.jpg,train,train/not fractured/28-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/28-rotated3-rotated1-rotated2.jpg,train,train/not fractured/28-rotated3-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/28.jpg,train,train/not fractured/28.jpg,0,True,True
+val,val/not fractured/29-rotated1-rotated1-rotated1-rotated1.jpg,train,train/not fractured/29-rotated1-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/29-rotated1-rotated1-rotated1.jpg,train,train/not fractured/29-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/29-rotated1-rotated1-rotated3.jpg,train,train/not fractured/29-rotated1-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/29-rotated2-rotated1-rotated3.jpg,train,train/not fractured/29-rotated2-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/29-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/29-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/29-rotated2-rotated2-rotated1.jpg,train,train/not fractured/29-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/29-rotated3-rotated2-rotated1.jpg,train,train/not fractured/29-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/29-rotated3-rotated2-rotated2-rotated1.jpg,train,train/not fractured/29-rotated3-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/29-rotated3-rotated2-rotated3.jpg,train,train/not fractured/29-rotated3-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/3-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/3-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/3-rotated1-rotated2-rotated1.jpg,train,train/not fractured/3-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/3-rotated1-rotated2.jpg,train,train/not fractured/3-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/3-rotated1-rotated3-rotated2-rotated1.jpg,train,train/not fractured/3-rotated1-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/3-rotated1-rotated3-rotated2.jpg,train,train/not fractured/3-rotated1-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/3-rotated1-rotated3-rotated3.jpg,train,train/not fractured/3-rotated1-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/3-rotated1.jpg,train,train/not fractured/3-rotated1.jpg,0,True,True
+val,val/not fractured/3-rotated2-rotated1-rotated3-rotated1.jpg,train,train/not fractured/3-rotated2-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/3-rotated2-rotated1-rotated3.jpg,train,train/not fractured/3-rotated2-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/3-rotated2-rotated2.jpg,train,train/not fractured/3-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/3-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/3-rotated2-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/3-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/3-rotated2-rotated3-rotated2.jpg,train,train/not fractured/3-rotated2-rotated3-rotated2.jpg,0,True,True
+val,val/not fractured/3-rotated3-rotated1-rotated2-rotated1.jpg,train,train/not fractured/3-rotated3-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/3-rotated3-rotated1-rotated2.jpg,train,train/not fractured/3-rotated3-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/3-rotated3-rotated1-rotated3.jpg,train,train/not fractured/3-rotated3-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/3-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/3-rotated3-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/3-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/3-rotated3-rotated3.jpg,train,train/not fractured/3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/3.jpg,train,train/not fractured/3 (1).jpg,0,True,True
+val,val/not fractured/3.png,train,train/not fractured/3.png,0,True,True
+val,val/not fractured/30-rotated1-rotated2-rotated2.jpg,train,train/not fractured/30-rotated1-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/30-rotated1-rotated2-rotated3-rotated1.jpg,train,train/not fractured/30-rotated1-rotated2-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/30-rotated1-rotated2-rotated3.jpg,train,train/not fractured/30-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/30-rotated2-rotated2-rotated3-rotated1.jpg,train,train/not fractured/30-rotated2-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/30-rotated2-rotated2-rotated3.jpg,train,train/not fractured/30-rotated2-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/30-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/30-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/30-rotated3-rotated3-rotated1.jpg,train,train/not fractured/30-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/30-rotated3-rotated3-rotated2-rotated1.jpg,train,train/not fractured/30-rotated3-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/30-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/30-rotated3-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/31-rotated1-rotated3-rotated2-rotated1.jpg,train,train/not fractured/31-rotated1-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/31-rotated2-rotated1.jpg,train,train/not fractured/31-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/31-rotated2.jpg,train,train/not fractured/31-rotated2 (1).jpg,0,True,True
+val,val/not fractured/31-rotated3-rotated1-rotated1.jpg,train,train/not fractured/31-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/31-rotated3-rotated1.jpg,train,train/not fractured/31-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/31-rotated3.jpg,train,train/not fractured/31-rotated3 (1).jpg,0,True,True
+val,val/not fractured/32-rotated1-rotated1-rotated2-rotated1.jpg,train,train/not fractured/32-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/32-rotated1-rotated1.jpg,train,train/not fractured/32-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/32-rotated1.jpg,train,train/not fractured/32-rotated1 (1).jpg,0,True,True
+val,val/not fractured/32-rotated2-rotated1-rotated2.jpg,train,train/not fractured/32-rotated2-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/32-rotated2-rotated1-rotated3-rotated1.jpg,train,train/not fractured/32-rotated2-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/32-rotated2-rotated2.jpg,train,train/not fractured/32-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/32-rotated3-rotated1-rotated3-rotated1.jpg,train,train/not fractured/32-rotated3-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/32-rotated3-rotated2-rotated2.jpg,train,train/not fractured/32-rotated3-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/32-rotated3-rotated2.jpg,train,train/not fractured/32-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/33-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/33-rotated1-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/33-rotated1-rotated2-rotated2-rotated1.jpg,train,train/not fractured/33-rotated1-rotated2-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/33-rotated1-rotated2-rotated2.jpg,train,train/not fractured/33-rotated1-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/33-rotated2-rotated2-rotated2-rotated1.jpg,train,train/not fractured/33-rotated2-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/33-rotated2-rotated2-rotated2.jpg,train,train/not fractured/33-rotated2-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/33-rotated2-rotated2-rotated3.jpg,train,train/not fractured/33-rotated2-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/33-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/33-rotated3-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/33-rotated3-rotated3-rotated2-rotated1.jpg,train,train/not fractured/33-rotated3-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/33-rotated3-rotated3-rotated2.jpg,train,train/not fractured/33-rotated3-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/34-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/34-rotated1-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/34-rotated1-rotated3-rotated2.jpg,train,train/not fractured/34-rotated1-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/34-rotated1-rotated3-rotated3-rotated1.jpg,train,train/not fractured/34-rotated1-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/34-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/34-rotated2-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/34-rotated2-rotated3-rotated3.jpg,train,train/not fractured/34-rotated2-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/34-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/34-rotated3-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/34-rotated3.jpg,train,train/not fractured/34-rotated3.jpg,0,True,True
+val,val/not fractured/35-rotated1-rotated1.jpg,train,train/not fractured/35-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/35-rotated1.jpg,train,train/not fractured/35-rotated1 (1).jpg,0,True,True
+val,val/not fractured/35-rotated2-rotated1-rotated1.jpg,train,train/not fractured/35-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/35-rotated2-rotated1-rotated2-rotated1.jpg,train,train/not fractured/35-rotated2-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/35-rotated2-rotated1-rotated3.jpg,train,train/not fractured/35-rotated2-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/35-rotated3-rotated1-rotated2-rotated1.jpg,train,train/not fractured/35-rotated3-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/35-rotated3-rotated1-rotated3.jpg,train,train/not fractured/35-rotated3-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/35-rotated3-rotated2-rotated1-rotated1.jpg,train,train/not fractured/35-rotated3-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/36-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/36-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/36-rotated1-rotated2-rotated1.jpg,train,train/not fractured/36-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/36-rotated1-rotated2.jpg,train,train/not fractured/36-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/36-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/36-rotated2-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/36-rotated2-rotated2-rotated1.jpg,train,train/not fractured/36-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/36-rotated2-rotated2-rotated2.jpg,train,train/not fractured/36-rotated2-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/36-rotated3-rotated1-rotated3-rotated1.jpg,train,train/not fractured/36-rotated3-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/36-rotated3-rotated3-rotated1-rotated1.jpg,train,train/not fractured/36-rotated3-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/36-rotated3-rotated3-rotated1.jpg,train,train/not fractured/36-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/37-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/37-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/37-rotated1-rotated3-rotated1.jpg,train,train/not fractured/37-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/37-rotated1-rotated3.jpg,train,train/not fractured/37-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/37-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/37-rotated2-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/37-rotated2-rotated3-rotated2.jpg,train,train/not fractured/37-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/37-rotated2-rotated3-rotated3.jpg,train,train/not fractured/37-rotated2-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/37-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/37-rotated3-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/37-rotated3-rotated3-rotated3.jpg,train,train/not fractured/37-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/38-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/38-rotated1-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/38-rotated2-rotated1-rotated1-rotated1.jpg,train,train/not fractured/38-rotated2-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/38-rotated2-rotated1-rotated2.jpg,train,train/not fractured/38-rotated2-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/38-rotated3-rotated1-rotated1-rotated1.jpg,train,train/not fractured/38-rotated3-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/38-rotated3-rotated1-rotated2-rotated1.jpg,train,train/not fractured/38-rotated3-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/38-rotated3-rotated1-rotated3.jpg,train,train/not fractured/38-rotated3-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/38.jpg,train,train/not fractured/38.jpg,0,True,True
+val,val/not fractured/39-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/39-rotated1-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/39-rotated1-rotated1-rotated3.jpg,train,train/not fractured/39-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/39-rotated1-rotated2.jpg,train,train/not fractured/39-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/39-rotated2-rotated1-rotated2.jpg,train,train/not fractured/39-rotated2-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/39-rotated2-rotated2-rotated1.jpg,train,train/not fractured/39-rotated2-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/39-rotated2-rotated2.jpg,train,train/not fractured/39-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/39-rotated3-rotated1-rotated2-rotated1.jpg,train,train/not fractured/39-rotated3-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/39-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/39-rotated3-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/39-rotated3-rotated3.jpg,train,train/not fractured/39-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/4-rotated1-rotated1-rotated1-rotated1.jpg,train,train/not fractured/4-rotated1-rotated1-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/4-rotated1-rotated1-rotated1.jpg,train,train/not fractured/4-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/4-rotated1-rotated1.jpg,train,train/not fractured/4-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/4-rotated1-rotated2-rotated2-rotated1.jpg,train,train/not fractured/4-rotated1-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/4-rotated1-rotated2-rotated2.jpg,train,train/not fractured/4-rotated1-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/4-rotated1-rotated2-rotated3.jpg,train,train/not fractured/4-rotated1-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/4-rotated1-rotated3-rotated3-rotated1.jpg,train,train/not fractured/4-rotated1-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/4-rotated2-rotated1.jpg,train,train/not fractured/4-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/4-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/4-rotated2-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/4-rotated2-rotated2-rotated1.jpg,train,train/not fractured/4-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/4-rotated2-rotated2-rotated2.jpg,train,train/not fractured/4-rotated2-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/4-rotated2.jpg,train,train/not fractured/4-rotated2 (1).jpg,0,True,True
+val,val/not fractured/4-rotated3-rotated1-rotated1-rotated1.jpg,train,train/not fractured/4-rotated3-rotated1-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/4-rotated3-rotated1-rotated3.jpg,train,train/not fractured/4-rotated3-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/4-rotated3-rotated3-rotated2-rotated1.jpg,train,train/not fractured/4-rotated3-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/4.png,train,train/not fractured/0.png,0,True,True
+val,val/not fractured/40-rotated1-rotated2-rotated3-rotated1.jpg,train,train/not fractured/40-rotated1-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/40-rotated1-rotated2-rotated3.jpg,train,train/not fractured/40-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/40-rotated1-rotated3.jpg,train,train/not fractured/40-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/40-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/40-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/40-rotated3-rotated3-rotated3.jpg,train,train/not fractured/40-rotated3-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/41-rotated2-rotated1-rotated1.jpg,train,train/not fractured/41-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/41-rotated3-rotated1-rotated2.jpg,train,train/not fractured/41-rotated3-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/42-rotated1-rotated1-rotated3.jpg,train,train/not fractured/42-rotated1-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/42-rotated2-rotated1-rotated3-rotated1.jpg,train,train/not fractured/42-rotated2-rotated1-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/42-rotated3-rotated2-rotated3.jpg,train,train/not fractured/42-rotated3-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/43-rotated1-rotated2-rotated3.jpg,train,train/not fractured/43-rotated1-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/43-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/43-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/43-rotated3-rotated3-rotated2.jpg,train,train/not fractured/43-rotated3-rotated3-rotated2.jpg,0,True,True
+val,val/not fractured/44-rotated2-rotated1.jpg,train,train/not fractured/44-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/44-rotated3-rotated1-rotated1.jpg,train,train/not fractured/44-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/45-rotated1-rotated1-rotated2.jpg,train,train/not fractured/45-rotated1-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/45-rotated2-rotated1-rotated3.jpg,train,train/not fractured/45-rotated2-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/45-rotated3-rotated2-rotated2.jpg,train,train/not fractured/45-rotated3-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/46-rotated1-rotated2-rotated2.jpg,train,train/not fractured/46-rotated1-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/46-rotated2-rotated3.jpg,train,train/not fractured/46-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/46-rotated3-rotated2-rotated3.jpg,train,train/not fractured/46-rotated3-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/47-rotated1-rotated3-rotated3-rotated1.jpg,train,train/not fractured/47-rotated1-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/47-rotated3-rotated3-rotated3.jpg,train,train/not fractured/47-rotated3-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/47-rotated3.jpg,train,train/not fractured/47-rotated3.jpg,0,True,True
+val,val/not fractured/48-rotated2-rotated1.jpg,train,train/not fractured/48-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/48-rotated3-rotated2-rotated1.jpg,train,train/not fractured/48-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/49-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/49-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/49-rotated2-rotated2.jpg,train,train/not fractured/49-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/49-rotated3-rotated2-rotated1.jpg,train,train/not fractured/49-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/5-rotated1-rotated2-rotated1.jpg,train,train/not fractured/5-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/5-rotated1-rotated2.jpg,train,train/not fractured/5-rotated1-rotated2 (1).jpg,0,True,True
+val,val/not fractured/5-rotated1-rotated3-rotated1.jpg,train,train/not fractured/5-rotated1-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/5-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/5-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/5-rotated2-rotated2-rotated2.jpg,train,train/not fractured/5-rotated2-rotated2-rotated2 (1).jpg,0,True,True
+val,val/not fractured/5-rotated3-rotated1-rotated1-rotated1.jpg,train,train/not fractured/5-rotated3-rotated1-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/5-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/5-rotated3-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/5-rotated3-rotated2-rotated3.jpg,train,train/not fractured/5-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+val,val/not fractured/5.png,train,train/not fractured/1.png,0,True,True
+val,val/not fractured/50-rotated1-rotated3-rotated2-rotated1.jpg,train,train/not fractured/50-rotated1-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/50-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/50-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/50-rotated3-rotated3-rotated2.jpg,train,train/not fractured/50-rotated3-rotated3-rotated2.jpg,0,True,True
+val,val/not fractured/51-rotated1-rotated3-rotated2-rotated1.jpg,train,train/not fractured/51-rotated1-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/51-rotated3-rotated1-rotated1.jpg,train,train/not fractured/51-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/52-rotated1-rotated1-rotated2-rotated1.jpg,train,train/not fractured/52-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/52-rotated2-rotated1-rotated3.jpg,train,train/not fractured/52-rotated2-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/52-rotated3-rotated1-rotated3-rotated1.jpg,train,train/not fractured/52-rotated3-rotated1-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/53-rotated1-rotated2-rotated2-rotated1.jpg,train,train/not fractured/53-rotated1-rotated2-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/53-rotated2-rotated2-rotated3.jpg,train,train/not fractured/53-rotated2-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/53-rotated3-rotated3-rotated1-rotated1.jpg,train,train/not fractured/53-rotated3-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/54-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/54-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/54-rotated3.jpg,train,train/not fractured/54-rotated3.jpg,0,True,True
+val,val/not fractured/55-rotated1-rotated1.jpg,train,train/not fractured/55-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/55-rotated2-rotated1-rotated2.jpg,train,train/not fractured/55-rotated2-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/55-rotated3-rotated1-rotated2-rotated1.jpg,train,train/not fractured/55-rotated3-rotated1-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/56-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/56-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/56-rotated2-rotated2-rotated2.jpg,train,train/not fractured/56-rotated2-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/56-rotated3-rotated3.jpg,train,train/not fractured/56-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/57-rotated1-rotated3.jpg,train,train/not fractured/57-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/57-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/57-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/58-rotated2-rotated1-rotated1.jpg,train,train/not fractured/58-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/58-rotated3-rotated1-rotated2.jpg,train,train/not fractured/58-rotated3-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/58.jpg,train,train/not fractured/58.jpg,0,True,True
+val,val/not fractured/59-rotated1-rotated2.jpg,train,train/not fractured/59-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/59-rotated2-rotated2-rotated1.jpg,train,train/not fractured/59-rotated2-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/59-rotated3-rotated2-rotated3.jpg,train,train/not fractured/59-rotated3-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/6-rotated1-rotated2-rotated3.jpg,train,train/not fractured/6-rotated1-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/6-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/6-rotated1-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/6-rotated2-rotated1-rotated3-rotated1.jpg,train,train/not fractured/6-rotated2-rotated1-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/6-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/6-rotated2-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/6-rotated2-rotated3-rotated3.jpg,train,train/not fractured/6-rotated2-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/6-rotated3-rotated1-rotated2.jpg,train,train/not fractured/6-rotated3-rotated1-rotated2.jpg,0,True,True
+val,val/not fractured/6-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/6-rotated3-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/6-rotated3-rotated3-rotated3.jpg,train,train/not fractured/6-rotated3-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/6.jpg,train,train/not fractured/6.jpg,0,True,True
+val,val/not fractured/6.png,train,train/not fractured/3.png,0,True,True
+val,val/not fractured/60-rotated1-rotated2-rotated3.jpg,train,train/not fractured/60-rotated1-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/60-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/60-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/60-rotated3-rotated3-rotated3.jpg,train,train/not fractured/60-rotated3-rotated3-rotated3.jpg,0,True,True
+val,val/not fractured/61-rotated2.jpg,train,train/not fractured/61-rotated2.jpg,0,True,True
+val,val/not fractured/61-rotated3-rotated1-rotated1.jpg,train,train/not fractured/61-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/62-rotated1-rotated1-rotated3.jpg,train,train/not fractured/62-rotated1-rotated1-rotated3.jpg,0,True,True
+val,val/not fractured/62-rotated2-rotated2.jpg,train,train/not fractured/62-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/62-rotated3-rotated2-rotated2.jpg,train,train/not fractured/62-rotated3-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/63-rotated1-rotated2-rotated2.jpg,train,train/not fractured/63-rotated1-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/63-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/63-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/7-rotated1-rotated2-rotated3.jpg,train,train/not fractured/7-rotated1-rotated2-rotated3.jpg,0,True,True
+val,val/not fractured/7-rotated1-rotated3-rotated3.jpg,train,train/not fractured/7-rotated1-rotated3-rotated3 (1).jpg,0,True,True
+val,val/not fractured/7-rotated2-rotated1-rotated1.jpg,train,train/not fractured/7-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/7-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/7-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/7-rotated3-rotated1-rotated1.jpg,train,train/not fractured/7-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/7-rotated3-rotated1-rotated2-rotated1.jpg,train,train/not fractured/7-rotated3-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/7-rotated3-rotated3-rotated2.jpg,train,train/not fractured/7-rotated3-rotated3-rotated2.jpg,0,True,True
+val,val/not fractured/7.png,train,train/not fractured/0.png,0,True,True
+val,val/not fractured/8-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/8-rotated1-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/not fractured/8-rotated1-rotated1-rotated3.jpg,train,train/not fractured/8-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/8-rotated1-rotated2-rotated3-rotated1.jpg,train,train/not fractured/8-rotated1-rotated2-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/8-rotated2-rotated2-rotated1.jpg,train,train/not fractured/8-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/8-rotated2-rotated2.jpg,train,train/not fractured/8-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/8-rotated3-rotated1-rotated1.jpg,train,train/not fractured/8-rotated3-rotated1-rotated1.jpg,0,True,True
+val,val/not fractured/8-rotated3-rotated2-rotated1.jpg,train,train/not fractured/8-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/8-rotated3-rotated2-rotated2-rotated1.jpg,train,train/not fractured/8-rotated3-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/8-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/8-rotated3-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/8.png,train,train/not fractured/3.png,0,True,True
+val,val/not fractured/9-rotated1-rotated2-rotated2.jpg,train,train/not fractured/9-rotated1-rotated2-rotated2.jpg,0,True,True
+val,val/not fractured/9-rotated1-rotated3.jpg,train,train/not fractured/9-rotated1-rotated3 (1).jpg,0,True,True
+val,val/not fractured/9-rotated2-rotated1-rotated2-rotated1.jpg,train,train/not fractured/9-rotated2-rotated1-rotated2-rotated1.jpg,0,True,True
+val,val/not fractured/9-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/9-rotated2-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/not fractured/9-rotated2-rotated3-rotated2.jpg,train,train/not fractured/9-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/not fractured/9-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/9-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+val,val/not fractured/9-rotated3-rotated3-rotated2-rotated1.jpg,train,train/not fractured/9-rotated3-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/not fractured/9-rotated3-rotated3-rotated2.jpg,train,train/not fractured/9-rotated3-rotated3-rotated2.jpg,0,True,True
+val,val/not fractured/9.png,train,train/not fractured/3.png,0,True,True
+val,val/not fractured/IMG0000013.jpg,train,train/not fractured/IMG0000013.jpg,0,True,True
+val,val/not fractured/IMG0000014.jpg,train,train/not fractured/IMG0000014.jpg,0,True,True
+val,val/not fractured/IMG0000181.jpg,train,train/not fractured/IMG0000181.jpg,0,True,True
+val,val/not fractured/IMG0000182.jpg,train,train/not fractured/IMG0000182.jpg,0,True,True
+val,val/not fractured/IMG0000183.jpg,train,train/not fractured/IMG0000183.jpg,0,True,True
+val,val/not fractured/IMG0000184.jpg,train,train/not fractured/IMG0000184.jpg,0,True,True
+val,val/not fractured/IMG0000185.jpg,train,train/not fractured/IMG0000185.jpg,0,True,True
+val,val/not fractured/IMG0000186.jpg,train,train/not fractured/IMG0000186.jpg,0,True,True
+val,val/not fractured/IMG0000187.jpg,train,train/not fractured/IMG0000187.jpg,0,True,True
+val,val/not fractured/IMG0000191.jpg,train,train/not fractured/IMG0000191.jpg,0,True,True
+val,val/not fractured/IMG0000192.jpg,train,train/not fractured/IMG0000192.jpg,0,True,True
+val,val/not fractured/IMG0000193.jpg,train,train/not fractured/IMG0000193.jpg,0,True,True
+val,val/not fractured/IMG0000194.jpg,train,train/not fractured/IMG0000194.jpg,0,True,True
+val,val/not fractured/IMG0000195.jpg,train,train/not fractured/IMG0000195.jpg,0,True,True
+val,val/not fractured/IMG0000196.jpg,train,train/not fractured/IMG0000196.jpg,0,True,True
+val,val/not fractured/IMG0000208.jpg,train,train/not fractured/IMG0000208.jpg,0,True,True
+val,val/not fractured/IMG0000209.jpg,train,train/not fractured/IMG0000209.jpg,0,True,True
+val,val/not fractured/IMG0000210.jpg,train,train/not fractured/IMG0000210.jpg,0,True,True
+val,val/not fractured/IMG0000244.jpg,train,train/not fractured/IMG0000244.jpg,0,True,True
+val,val/not fractured/IMG0000245.jpg,train,train/not fractured/IMG0000245.jpg,0,True,True
+val,val/not fractured/IMG0000246.jpg,train,train/not fractured/IMG0000246.jpg,0,True,True
+val,val/not fractured/IMG0000247.jpg,train,train/not fractured/IMG0000247.jpg,0,True,True
+val,val/not fractured/IMG0000248.jpg,train,train/not fractured/IMG0000248.jpg,0,True,True
+val,val/not fractured/IMG0000249.jpg,train,train/not fractured/IMG0000249.jpg,0,True,True
+val,val/not fractured/IMG0000505.jpg,train,train/not fractured/IMG0000505.jpg,0,True,True
+val,val/not fractured/IMG0000507.jpg,train,train/not fractured/IMG0000507.jpg,0,True,True
+val,val/not fractured/IMG0000508.jpg,train,train/not fractured/IMG0000508.jpg,0,True,True
+val,val/not fractured/IMG0000517.jpg,train,train/not fractured/IMG0000517.jpg,0,True,True
+val,val/not fractured/IMG0000518.jpg,train,train/not fractured/IMG0000518.jpg,0,True,True
+val,val/not fractured/IMG0003889.jpg,train,train/not fractured/IMG0003889.jpg,0,True,True
+val,val/not fractured/IMG0003895.jpg,train,train/not fractured/IMG0003895.jpg,0,True,True
+val,val/not fractured/IMG0003941.jpg,train,train/not fractured/IMG0003941.jpg,0,True,True
+val,val/not fractured/IMG0004178.jpg,train,train/not fractured/IMG0004178.jpg,0,True,True
+val,val/not fractured/IMG0004179.jpg,train,train/not fractured/IMG0004179.jpg,0,True,True
+val,val/not fractured/IMG0004307.jpg,train,train/not fractured/IMG0004307.jpg,0,True,True
+val,val/not fractured/IMG0004310.jpg,train,train/not fractured/IMG0004310.jpg,0,True,True
+val,val/not fractured/IMG0004314.jpg,train,train/not fractured/IMG0004314.jpg,0,True,True
+val,val/not fractured/IMG0004341.jpg,train,train/not fractured/IMG0004314.jpg,0,True,True
+val,val/not fractured/IMG0004346.jpg,train,train/not fractured/IMG0004310.jpg,0,True,True
+val,val/not fractured/IMG0004371.jpg,train,train/not fractured/IMG0004371.jpg,0,True,True
+val,val/not fractured/IMG0004372.jpg,train,train/not fractured/IMG0004372.jpg,0,True,True
+val,val/not fractured/IMG0004383.jpg,train,train/not fractured/IMG0004383.jpg,0,True,True
+val,val/not fractured/IMG0004388.jpg,train,train/not fractured/IMG0004388.jpg,0,True,True
+val,val/not fractured/IMG0004389.jpg,train,train/not fractured/IMG0004389.jpg,0,True,True
+val,val/fractured/0.png,train,train/fractured/0.png,0,True,True
+val,val/fractured/00004541.png,train,train/fractured/00004541.png,0,True,True
+val,val/fractured/000151.png,train,train/fractured/00004541.png,0,True,True
+val,val/fractured/000151594.png,train,train/fractured/000151594.png,0,True,True
+val,val/fractured/0001517989.png,train,train/fractured/00004541.png,0,True,True
+val,val/fractured/000151898.png,train,train/fractured/000151594.png,0,True,True
+val,val/fractured/000151899789.png,train,train/fractured/000151594.png,0,True,True
+val,val/fractured/0005156.png,train,train/fractured/000151594.png,0,True,True
+val,val/fractured/0010.png,train,train/fractured/0010.png,0,True,True
+val,val/fractured/0012.png,train,train/fractured/0010.png,0,True,True
+val,val/fractured/0013.png,train,train/fractured/0013.png,0,True,True
+val,val/fractured/0014.png,train,train/fractured/0014.png,0,True,True
+val,val/fractured/0015.png,train,train/fractured/0014.png,0,True,True
+val,val/fractured/00156.png,train,train/fractured/0013.png,0,True,True
+val,val/fractured/00233.png,train,train/fractured/0014.png,0,True,True
+val,val/fractured/002555.png,train,train/fractured/0010.png,0,True,True
+val,val/fractured/0045.png,train,train/fractured/0014.png,0,True,True
+val,val/fractured/00655154.png,train,train/fractured/00004541.png,0,True,True
+val,val/fractured/007.png,train,train/fractured/0013.png,0,True,True
+val,val/fractured/0085.png,train,train/fractured/0010.png,0,True,True
+val,val/fractured/0089.png,train,train/fractured/0013.png,0,True,True
+val,val/fractured/0c70d9cb6ae7fcf9faae2dc812af08_gallery.jpg,train,train/fractured/0c70d9cb6ae7fcf9faae2dc812af08_gallery.jpg,0,True,True
+val,val/fractured/1-rotated1-rotated1-rotated2.jpg,train,train/fractured/1-rotated1-rotated1-rotated2 (1).jpg,0,True,True
+val,val/fractured/1-rotated1-rotated1-rotated3.jpg,train,train/fractured/1-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/1-rotated2-rotated1-rotated1.jpg,train,train/fractured/1-rotated2-rotated1-rotated1 - Copy (1).jpg,0,True,True
+val,val/fractured/1-rotated2-rotated1.jpg,train,train/fractured/1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/1-rotated3-rotated2-rotated3.jpg,train,train/fractured/1-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/1-rotated3-rotated3-rotated2.jpg,train,train/fractured/1-rotated3-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/1-rotated3.jpg,train,train/fractured/1-rotated3 (1).jpg,0,True,True
+val,val/fractured/1.png,train,train/fractured/1.png,0,True,True
+val,val/fractured/1b.jpg,train,train/fractured/1b.jpg,0,True,True
+val,val/fractured/1b62e6fbfbc5a2f70c6af413189cfc82.jpg,train,train/fractured/1b62e6fbfbc5a2f70c6af413189cfc82.jpg,0,True,True
+val,val/fractured/2-rotated1-rotated1-rotated3.jpg,train,train/fractured/2-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/2-rotated1-rotated2-rotated3.jpg,train,train/fractured/2-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/2-rotated2-rotated1.jpg,train,train/fractured/2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/2-rotated2-rotated2-rotated1.jpg,train,train/fractured/2-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/2-rotated2-rotated3-rotated2.jpg,train,train/fractured/2-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/2-rotated3-rotated1-rotated3.jpg,train,train/fractured/2-rotated3-rotated1-rotated3 - Copy (1).jpg,0,True,True
+val,val/fractured/2.png,train,train/fractured/1.png,0,True,True
+val,val/fractured/3-rotated1-rotated1-rotated3.jpg,train,train/fractured/3-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/3-rotated1-rotated1.jpg,train,train/fractured/3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/3-rotated1-rotated3-rotated3.jpg,train,train/fractured/3-rotated1-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/3-rotated2-rotated1.jpg,train,train/fractured/3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/3-rotated2-rotated3-rotated1.jpg,train,train/fractured/3-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/fractured/3-rotated2-rotated3-rotated2.jpg,train,train/fractured/3-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/3-rotated3-rotated2-rotated3.jpg,train,train/fractured/3-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/3-rotated3-rotated3.jpg,train,train/fractured/3-rotated3-rotated3 - Copy (1).jpg,0,True,True
+val,val/fractured/3.png,train,train/fractured/3.png,0,True,True
+val,val/fractured/348px-T9-T10_change_fracture_from_MVA.png,train,train/fractured/348px-T9-T10_change_fracture_from_MVA (1).png,0,True,True
+val,val/fractured/4-rotated1-rotated1-rotated3.jpg,train,train/fractured/4-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/4-rotated2-rotated1-rotated3.jpg,train,train/fractured/4-rotated2-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/4-rotated2-rotated1.jpg,train,train/fractured/4-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/4-rotated2-rotated3-rotated2.jpg,train,train/fractured/4-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/fractured/4-rotated3-rotated1-rotated1.jpg,train,train/fractured/4-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/4-rotated3-rotated2-rotated3.jpg,train,train/fractured/4-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/4.png,train,train/fractured/3.png,0,True,True
+val,val/fractured/5-rotated1-rotated1-rotated3.jpg,train,train/fractured/5-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/5-rotated1-rotated3-rotated1.jpg,train,train/fractured/5-rotated1-rotated3-rotated1 - Copy (1).jpg,0,True,True
+val,val/fractured/5-rotated2-rotated1.jpg,train,train/fractured/5-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/5-rotated2-rotated3-rotated2.jpg,train,train/fractured/5-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/fractured/5-rotated3-rotated2-rotated1.jpg,train,train/fractured/5-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/5-rotated3-rotated2-rotated3.jpg,train,train/fractured/5-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/5.jpg,train,train/fractured/5 (2).jpg,0,True,True
+val,val/fractured/5.png,train,train/fractured/0.png,0,True,True
+val,val/fractured/52be687c7d580b045476c49dc80b9f_jumbo.jpeg,train,train/fractured/52be687c7d580b045476c49dc80b9f_jumbo.jpeg,0,True,True
+val,val/fractured/54d38979da5d67c85b1df0919c12d4_jumbo.jpeg,train,train/fractured/54d38979da5d67c85b1df0919c12d4_jumbo.jpeg,0,True,True
+val,val/fractured/6-rotated1-rotated1-rotated2.jpg,train,train/fractured/6-rotated1-rotated1-rotated2 (1).jpg,0,True,True
+val,val/fractured/6-rotated1-rotated1-rotated3.jpg,train,train/fractured/6-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/6-rotated2-rotated1-rotated1.jpg,train,train/fractured/6-rotated2-rotated1-rotated1 - Copy (1).jpg,0,True,True
+val,val/fractured/6-rotated2-rotated1.jpg,train,train/fractured/6-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/6-rotated2-rotated3-rotated2.jpg,train,train/fractured/6-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/6-rotated3-rotated3-rotated2.jpg,train,train/fractured/6-rotated3-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/6-rotated3.jpg,train,train/fractured/6-rotated3 (1).jpg,0,True,True
+val,val/fractured/7-rotated1-rotated1-rotated3.jpg,train,train/fractured/7-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/7-rotated1-rotated2-rotated3.jpg,train,train/fractured/7-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/7-rotated2-rotated1.jpg,train,train/fractured/7-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/7-rotated2-rotated2-rotated1.jpg,train,train/fractured/7-rotated2-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/7-rotated2-rotated3-rotated2.jpg,train,train/fractured/7-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/7-rotated3-rotated1-rotated3.jpg,train,train/fractured/7-rotated3-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/7-rotated3-rotated2-rotated3.jpg,train,train/fractured/7-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/72c9b4c7b122501e57f63da52f0e1e_gallery.jpeg,train,train/fractured/72c9b4c7b122501e57f63da52f0e1e_gallery (1).jpeg,0,True,True
+val,val/fractured/79-rotated2-rotated2.jpg,train,train/fractured/79-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/79-rotated2-rotated3-rotated2.jpg,train,train/fractured/79-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/79-rotated3-rotated1-rotated1.jpg,train,train/fractured/79-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/79-rotated3-rotated3-rotated3.jpg,train,train/fractured/79-rotated3-rotated3-rotated3 - Copy (1).jpg,0,True,True
+val,val/fractured/79-rotated3-rotated3.jpg,train,train/fractured/79-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/79.jpg,train,train/fractured/79 (1).jpg,0,True,True
+val,val/fractured/8-rotated1-rotated1.jpg,train,train/fractured/8-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/8-rotated1-rotated3-rotated3.jpg,train,train/fractured/8-rotated1-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/8-rotated2-rotated1.jpg,train,train/fractured/8-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/8-rotated2-rotated3-rotated1.jpg,train,train/fractured/8-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+val,val/fractured/8-rotated2-rotated3-rotated2.jpg,train,train/fractured/8-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/8-rotated3-rotated2-rotated3.jpg,train,train/fractured/8-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/8-rotated3-rotated3.jpg,train,train/fractured/8-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/80-rotated1-rotated2-rotated3.jpg,train,train/fractured/80-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/80-rotated2-rotated1-rotated3.jpg,train,train/fractured/80-rotated2-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/80-rotated2-rotated2.jpg,train,train/fractured/80-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/80-rotated3-rotated1-rotated1.jpg,train,train/fractured/80-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/80-rotated3-rotated1-rotated2.jpg,train,train/fractured/80-rotated3-rotated1-rotated2 (1).jpg,0,True,True
+val,val/fractured/80-rotated3-rotated3-rotated3.jpg,train,train/fractured/80-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/81-rotated1-rotated2-rotated3.jpg,train,train/fractured/81-rotated1-rotated2-rotated3 - Copy (1).jpg,0,True,True
+val,val/fractured/81-rotated1-rotated3-rotated2.jpg,train,train/fractured/81-rotated1-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/81-rotated1.jpg,train,train/fractured/81-rotated1 (1).jpg,0,True,True
+val,val/fractured/81-rotated2-rotated3.jpg,train,train/fractured/81-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/81-rotated3-rotated1-rotated1.jpg,train,train/fractured/81-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/81-rotated3-rotated2-rotated2.jpg,train,train/fractured/81-rotated3-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/81-rotated3-rotated3-rotated3.jpg,train,train/fractured/81-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/82-rotated1-rotated1-rotated3.jpg,train,train/fractured/82-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/82-rotated1-rotated2-rotated3.jpg,train,train/fractured/82-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/82-rotated2-rotated1-rotated1.jpg,train,train/fractured/82-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/82-rotated2-rotated2.jpg,train,train/fractured/82-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/82-rotated3-rotated3-rotated2.jpg,train,train/fractured/82-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+val,val/fractured/82-rotated3-rotated3-rotated3.jpg,train,train/fractured/82-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+val,val/fractured/82-rotated3.jpg,train,train/fractured/82-rotated3 (1).jpg,0,True,True
+val,val/fractured/83-rotated1-rotated2-rotated3.jpg,train,train/fractured/83-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/83-rotated1-rotated3.jpg,train,train/fractured/83-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/83-rotated2-rotated2-rotated2.jpg,train,train/fractured/83-rotated2-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/83-rotated2-rotated2.jpg,train,train/fractured/83-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/83-rotated3-rotated1-rotated1.jpg,train,train/fractured/83-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/83-rotated3-rotated2.jpg,train,train/fractured/83-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/83-rotated3-rotated3-rotated3.jpg,train,train/fractured/83-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/84-rotated1-rotated2-rotated3.jpg,train,train/fractured/84-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/84-rotated2-rotated2.jpg,train,train/fractured/84-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/84-rotated2-rotated3-rotated2.jpg,train,train/fractured/84-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/84-rotated2.jpg,train,train/fractured/84-rotated2 (1).jpg,0,True,True
+val,val/fractured/84-rotated3-rotated1-rotated1.jpg,train,train/fractured/84-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/84-rotated3-rotated3-rotated3.jpg,train,train/fractured/84-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/84-rotated3-rotated3.jpg,train,train/fractured/84-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/85-rotated1-rotated2-rotated1.jpg,train,train/fractured/85-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/85-rotated1-rotated2-rotated3.jpg,train,train/fractured/85-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/85-rotated2-rotated2.jpg,train,train/fractured/85-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/85-rotated3-rotated1-rotated1.jpg,train,train/fractured/85-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/85-rotated3-rotated1-rotated2.jpg,train,train/fractured/85-rotated3-rotated1-rotated2 (1).jpg,0,True,True
+val,val/fractured/85-rotated3-rotated3-rotated3.jpg,train,train/fractured/85-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/86-rotated1-rotated2-rotated3.jpg,train,train/fractured/86-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/86-rotated1-rotated3-rotated2.jpg,train,train/fractured/86-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+val,val/fractured/86-rotated1.jpg,train,train/fractured/86-rotated1 (1).jpg,0,True,True
+val,val/fractured/86-rotated2-rotated2.jpg,train,train/fractured/86-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/86-rotated2-rotated3.jpg,train,train/fractured/86-rotated2-rotated3 - Copy (1).jpg,0,True,True
+val,val/fractured/86-rotated3-rotated2-rotated2.jpg,train,train/fractured/86-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+val,val/fractured/86-rotated3-rotated3-rotated3.jpg,train,train/fractured/86-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/87-rotated1-rotated1-rotated3.jpg,train,train/fractured/87-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/87-rotated1-rotated2-rotated3.jpg,train,train/fractured/87-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/87-rotated2-rotated1-rotated1.jpg,train,train/fractured/87-rotated2-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/87-rotated2-rotated2.jpg,train,train/fractured/87-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/87-rotated3-rotated1-rotated1.jpg,train,train/fractured/87-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/87-rotated3-rotated3-rotated2.jpg,train,train/fractured/87-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+val,val/fractured/87-rotated3.jpg,train,train/fractured/87-rotated3 (1).jpg,0,True,True
+val,val/fractured/88-rotated1-rotated2-rotated3.jpg,train,train/fractured/88-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/88-rotated1-rotated3.jpg,train,train/fractured/88-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/88-rotated2-rotated2-rotated2.jpg,train,train/fractured/88-rotated2-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/88-rotated2-rotated2.jpg,train,train/fractured/88-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/88-rotated3-rotated1-rotated1.jpg,train,train/fractured/88-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/88-rotated3-rotated2.jpg,train,train/fractured/88-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/88-rotated3-rotated3-rotated3.jpg,train,train/fractured/88-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/89-rotated1-rotated1-rotated1.jpg,train,train/fractured/89-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+val,val/fractured/89-rotated1-rotated2-rotated3.jpg,train,train/fractured/89-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/89-rotated3-rotated1-rotated1.jpg,train,train/fractured/89-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/89-rotated3-rotated3-rotated3.jpg,train,train/fractured/89-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/9-rotated1-rotated1-rotated3.jpg,train,train/fractured/9-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+val,val/fractured/9-rotated1-rotated2-rotated1.jpg,train,train/fractured/9-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+val,val/fractured/9-rotated2-rotated1.jpg,train,train/fractured/9-rotated2-rotated1 - Copy (1).jpg,0,True,True
+val,val/fractured/9-rotated2-rotated3-rotated2.jpg,train,train/fractured/9-rotated2-rotated3-rotated2 (1).jpg,0,True,True
+val,val/fractured/9-rotated3-rotated1-rotated1.jpg,train,train/fractured/9-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/9-rotated3-rotated2-rotated3.jpg,train,train/fractured/9-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/90-rotated1-rotated2-rotated3.jpg,train,train/fractured/90-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/90-rotated2-rotated2.jpg,train,train/fractured/90-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/90-rotated3-rotated1-rotated1.jpg,train,train/fractured/90-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/90-rotated3-rotated3-rotated3.jpg,train,train/fractured/90-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/91-rotated1-rotated2-rotated3.jpg,train,train/fractured/91-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/91-rotated2-rotated2.jpg,train,train/fractured/91-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/91-rotated3-rotated1-rotated1.jpg,train,train/fractured/91-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/92-rotated1-rotated2-rotated3.jpg,train,train/fractured/92-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/92-rotated2-rotated2.jpg,train,train/fractured/92-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/92-rotated3-rotated1-rotated1.jpg,train,train/fractured/92-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/92-rotated3-rotated3-rotated3.jpg,train,train/fractured/92-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+val,val/fractured/93-rotated1-rotated2-rotated3.jpg,train,train/fractured/93-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/93-rotated2-rotated2.jpg,train,train/fractured/93-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/93-rotated3-rotated1-rotated1.jpg,train,train/fractured/93-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/93-rotated3-rotated3-rotated3.jpg,train,train/fractured/93-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/94-rotated1-rotated2-rotated3.jpg,train,train/fractured/94-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/94-rotated3-rotated1-rotated1.jpg,train,train/fractured/94-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/94-rotated3-rotated3-rotated3.jpg,train,train/fractured/94-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/95-rotated1-rotated2-rotated3.jpg,train,train/fractured/95-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/95-rotated2-rotated2.jpg,train,train/fractured/95-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/95-rotated3-rotated1-rotated1.jpg,train,train/fractured/95-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/95-rotated3-rotated3-rotated3.jpg,train,train/fractured/95-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/96-rotated1-rotated2-rotated3.jpg,train,train/fractured/96-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/96-rotated2-rotated2.jpg,train,train/fractured/96-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/96-rotated3-rotated1-rotated1.jpg,train,train/fractured/96-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/97-rotated1-rotated2-rotated3.jpg,train,train/fractured/97-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/97-rotated2-rotated2.jpg,train,train/fractured/97-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/97-rotated3-rotated1-rotated1.jpg,train,train/fractured/97-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/97-rotated3-rotated3-rotated3.jpg,train,train/fractured/97-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/98-rotated1-rotated2-rotated3.jpg,train,train/fractured/98-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/98-rotated2-rotated2.jpg,train,train/fractured/98-rotated2-rotated2 (1).jpg,0,True,True
+val,val/fractured/98-rotated3-rotated1-rotated1.jpg,train,train/fractured/98-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/98-rotated3-rotated3-rotated3.jpg,train,train/fractured/98-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+val,val/fractured/99-rotated1-rotated2-rotated3.jpg,train,train/fractured/99-rotated1-rotated2-rotated3 (1).jpg,0,True,True
+val,val/fractured/99-rotated3-rotated1-rotated1.jpg,train,train/fractured/99-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+val,val/fractured/99-rotated3-rotated3-rotated3.jpg,train,train/fractured/99-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+val,val/fractured/IMG0002347.jpg,train,train/fractured/IMG0002347.jpg,0,True,True
+val,val/fractured/IMG0002368.jpg,train,train/fractured/IMG0002368.jpg,0,True,True
+val,val/fractured/IMG0002369.jpg,train,train/fractured/IMG0002369.jpg,0,True,True
+val,val/fractured/IMG0002370.jpg,train,train/fractured/IMG0002370.jpg,0,True,True
+val,val/fractured/IMG0002371.jpg,train,train/fractured/IMG0002371.jpg,0,True,True
+val,val/fractured/IMG0002372.jpg,train,train/fractured/IMG0002372.jpg,0,True,True
+val,val/fractured/IMG0002373.jpg,train,train/fractured/IMG0002373.jpg,0,True,True
+val,val/fractured/IMG0002400.jpg,train,train/fractured/IMG0002400.jpg,0,True,True
+val,val/fractured/IMG0002401.jpg,train,train/fractured/IMG0002401.jpg,0,True,True
+val,val/fractured/IMG0002436.jpg,train,train/fractured/IMG0002436.jpg,0,True,True
+val,val/fractured/IMG0002439.jpg,train,train/fractured/IMG0002439.jpg,0,True,True
+val,val/fractured/IMG0002440.jpg,train,train/fractured/IMG0002440.jpg,0,True,True
+val,val/fractured/IMG0002441.jpg,train,train/fractured/IMG0002441.jpg,0,True,True
+val,val/fractured/IMG0002442.jpg,train,train/fractured/IMG0002442.jpg,0,True,True
+val,val/fractured/IMG0002443.jpg,train,train/fractured/IMG0002443.jpg,0,True,True
+val,val/fractured/IMG0002444.jpg,train,train/fractured/IMG0002444.jpg,0,True,True
+val,val/fractured/IMG0002445.jpg,train,train/fractured/IMG0002445.jpg,0,True,True
+val,val/fractured/IMG0002446.jpg,train,train/fractured/IMG0002446.jpg,0,True,True
+val,val/fractured/IMG0002447.jpg,train,train/fractured/IMG0002447.jpg,0,True,True
+val,val/fractured/IMG0002472.jpg,train,train/fractured/IMG0002472.jpg,0,True,True
+val,val/fractured/IMG0002475.jpg,train,train/fractured/IMG0002475.jpg,0,True,True
+val,val/fractured/IMG0002476.jpg,train,train/fractured/IMG0002476.jpg,0,True,True
+val,val/fractured/IMG0002489.jpg,train,train/fractured/IMG0002489.jpg,0,True,True
+val,val/fractured/IMG0002490.jpg,train,train/fractured/IMG0002490.jpg,0,True,True
+val,val/fractured/IMG0002510.jpg,train,train/fractured/IMG0002510.jpg,0,True,True
+val,val/fractured/IMG0002511.jpg,train,train/fractured/IMG0002511.jpg,0,True,True
+val,val/fractured/IMG0002514.jpg,train,train/fractured/IMG0002514.jpg,0,True,True
+val,val/fractured/IMG0002515.jpg,train,train/fractured/IMG0002515.jpg,0,True,True
+val,val/fractured/IMG0003892.jpg,train,train/fractured/IMG0003892.jpg,0,True,True
+val,val/fractured/IMG0003893.jpg,train,train/fractured/IMG0003893.jpg,0,True,True
+val,val/fractured/image8.jpeg,train,train/fractured/image8 (1).jpeg,0,True,True
+val,val/fractured/ol-11-01-0439-g00.jpg,train,train/fractured/ol-11-01-0439-g00.jpg,0,True,True
+val,val/fractured/pathfx-R3.jpg,train,train/fractured/pathfx-R3.jpg,0,True,True
+val,val/fractured/pathological.jpg,train,train/fractured/pathological.jpg,0,True,True
+val,val/fractured/tibia20path20fx.jpg,train,train/fractured/tibia20path20fx.jpg,0,True,True
+test,test/not fractured/0.png,train,train/not fractured/0.png,0,True,True
+test,test/not fractured/001.png,train,train/not fractured/001.png,0,True,True
+test,test/not fractured/0013.png,train,train/not fractured/0013.png,0,True,True
+test,test/not fractured/004.png,train,train/not fractured/001.png,0,True,True
+test,test/not fractured/0047.png,train,train/not fractured/0047.png,0,True,True
+test,test/not fractured/00755.png,train,train/not fractured/00755.png,0,True,True
+test,test/not fractured/1-rotated1-rotated2-rotated3-rotated1.jpg,train,train/not fractured/1-rotated1-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/1-rotated2-rotated2-rotated2-rotated1.jpg,train,train/not fractured/1-rotated2-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/1-rotated3-rotated2-rotated1-rotated1.jpg,train,train/not fractured/1-rotated3-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/1-rotated3-rotated3-rotated3.jpg,train,train/not fractured/1-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/1-rotated3.jpg,train,train/not fractured/1-rotated3.jpg,0,True,True
+test,test/not fractured/1.png,train,train/not fractured/1.png,0,True,True
+test,test/not fractured/10-rotated1-rotated2-rotated2.jpg,train,train/not fractured/10-rotated1-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/10-rotated2-rotated2.jpg,train,train/not fractured/10-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/10-rotated3-rotated3-rotated1.jpg,train,train/not fractured/10-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/10-rotated3.jpg,train,train/not fractured/10-rotated3.jpg,0,True,True
+test,test/not fractured/10.png,train,train/not fractured/1.png,0,True,True
+test,test/not fractured/11.png,train,train/not fractured/1.png,0,True,True
+test,test/not fractured/113.png,train,train/not fractured/001.png,0,True,True
+test,test/not fractured/12-rotated1-rotated2-rotated1.jpg,train,train/not fractured/12-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/12-rotated2-rotated1-rotated3.jpg,train,train/not fractured/12-rotated2-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/12-rotated3-rotated3-rotated2-rotated1.jpg,train,train/not fractured/12-rotated3-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/12-rotated3.jpg,train,train/not fractured/12-rotated3.jpg,0,True,True
+test,test/not fractured/13-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/13-rotated1-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/13-rotated2-rotated1-rotated2.jpg,train,train/not fractured/13-rotated2-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/13-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/13-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/13-rotated3-rotated3-rotated1.jpg,train,train/not fractured/13-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/14-rotated1-rotated2-rotated1.jpg,train,train/not fractured/14-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/14-rotated2-rotated1-rotated1-rotated1.jpg,train,train/not fractured/14-rotated2-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/14-rotated2-rotated3-rotated2.jpg,train,train/not fractured/14-rotated2-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/14-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/14-rotated3-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/15-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/15-rotated1-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/15-rotated2-rotated1-rotated2.jpg,train,train/not fractured/15-rotated2-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/15-rotated2-rotated3-rotated3.jpg,train,train/not fractured/15-rotated2-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/15-rotated3-rotated2-rotated3-rotated1.jpg,train,train/not fractured/15-rotated3-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/16-rotated1-rotated1-rotated3.jpg,train,train/not fractured/16-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/16-rotated2-rotated1-rotated1.jpg,train,train/not fractured/16-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/16-rotated2-rotated3-rotated2.jpg,train,train/not fractured/16-rotated2-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/16-rotated3-rotated2-rotated2-rotated1.jpg,train,train/not fractured/16-rotated3-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/17-rotated1-rotated2.jpg,train,train/not fractured/17-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/17-rotated2-rotated1.jpg,train,train/not fractured/17-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/17-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/17-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/17-rotated3-rotated2-rotated2-rotated1.jpg,train,train/not fractured/17-rotated3-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/18-rotated1-rotated1-rotated2-rotated1.jpg,train,train/not fractured/18-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/18-rotated2-rotated3-rotated2.jpg,train,train/not fractured/18-rotated2-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/18-rotated2.jpg,train,train/not fractured/18-rotated2.jpg,0,True,True
+test,test/not fractured/18-rotated3-rotated2-rotated2-rotated1.jpg,train,train/not fractured/18-rotated3-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/19-rotated1-rotated1-rotated2-rotated1.jpg,train,train/not fractured/19-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/19-rotated2-rotated3-rotated1.jpg,train,train/not fractured/19-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/19-rotated2.jpg,train,train/not fractured/19-rotated2.jpg,0,True,True
+test,test/not fractured/19-rotated3-rotated2-rotated2.jpg,train,train/not fractured/19-rotated3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/2-rotated1-rotated1-rotated3-rotated1.jpg,train,train/not fractured/2-rotated1-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/2-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/2-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/2-rotated2-rotated1-rotated2-rotated1.jpg,train,train/not fractured/2-rotated2-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/2-rotated2-rotated3.jpg,train,train/not fractured/2-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/2-rotated3-rotated1-rotated1-rotated1.jpg,train,train/not fractured/2-rotated3-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/2-rotated3-rotated2-rotated3.jpg,train,train/not fractured/2-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/2.png,train,train/not fractured/0.png,0,True,True
+test,test/not fractured/20-rotated1-rotated1-rotated3.jpg,train,train/not fractured/20-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/20-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/20-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/20-rotated2.jpg,train,train/not fractured/20-rotated2.jpg,0,True,True
+test,test/not fractured/21-rotated2-rotated1-rotated1.jpg,train,train/not fractured/21-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/21-rotated3-rotated1-rotated2.jpg,train,train/not fractured/21-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/21.jpg,train,train/not fractured/21.jpg,0,True,True
+test,test/not fractured/22-rotated1-rotated2.jpg,train,train/not fractured/22-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/22-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/22-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/22-rotated3-rotated2-rotated3.jpg,train,train/not fractured/22-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/23-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/23-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/23-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/23-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/23-rotated3-rotated3-rotated3.jpg,train,train/not fractured/23-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/24-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/24-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/24-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/24-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/25-rotated1-rotated1-rotated3.jpg,train,train/not fractured/25-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/25-rotated2-rotated2.jpg,train,train/not fractured/25-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/25-rotated3-rotated1-rotated3.jpg,train,train/not fractured/25-rotated3-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/26-rotated1-rotated2.jpg,train,train/not fractured/26-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/26-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/26-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/26-rotated3-rotated3.jpg,train,train/not fractured/26-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/27-rotated1-rotated3-rotated1.jpg,train,train/not fractured/27-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/27-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/27-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/28-rotated2-rotated1-rotated1-rotated1.jpg,train,train/not fractured/28-rotated2-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/28-rotated3-rotated1-rotated2.jpg,train,train/not fractured/28-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/28.jpg,train,train/not fractured/28.jpg,0,True,True
+test,test/not fractured/29-rotated1-rotated1-rotated3.jpg,train,train/not fractured/29-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/29-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/29-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/29-rotated3-rotated2-rotated3.jpg,train,train/not fractured/29-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/3-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/3-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/3-rotated1-rotated3-rotated3.jpg,train,train/not fractured/3-rotated1-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/3-rotated1.jpg,train,train/not fractured/3-rotated1.jpg,0,True,True
+test,test/not fractured/3-rotated2-rotated2.jpg,train,train/not fractured/3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/3-rotated2-rotated3-rotated2.jpg,train,train/not fractured/3-rotated2-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/3-rotated3-rotated1-rotated3.jpg,train,train/not fractured/3-rotated3-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/3-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/3.png,train,train/not fractured/3.png,0,True,True
+test,test/not fractured/30-rotated1-rotated2-rotated3-rotated1.jpg,train,train/not fractured/30-rotated1-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/30-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/30-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/30-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/30-rotated3-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/31-rotated2-rotated1.jpg,train,train/not fractured/31-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/31-rotated3-rotated1-rotated1.jpg,train,train/not fractured/31-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/32-rotated1-rotated1-rotated2-rotated1.jpg,train,train/not fractured/32-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/32-rotated2-rotated2.jpg,train,train/not fractured/32-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/32-rotated3-rotated2-rotated2.jpg,train,train/not fractured/32-rotated3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/33-rotated1-rotated2-rotated2-rotated1.jpg,train,train/not fractured/33-rotated1-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/33-rotated2-rotated2-rotated3.jpg,train,train/not fractured/33-rotated2-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/33-rotated3-rotated3-rotated2-rotated1.jpg,train,train/not fractured/33-rotated3-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/34-rotated1-rotated3-rotated3-rotated1.jpg,train,train/not fractured/34-rotated1-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/34-rotated3.jpg,train,train/not fractured/34-rotated3.jpg,0,True,True
+test,test/not fractured/35-rotated1-rotated1.jpg,train,train/not fractured/35-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/35-rotated2-rotated1-rotated3.jpg,train,train/not fractured/35-rotated2-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/35-rotated3-rotated2-rotated1-rotated1.jpg,train,train/not fractured/35-rotated3-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/36-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/36-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/36-rotated2-rotated2-rotated2.jpg,train,train/not fractured/36-rotated2-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/36-rotated3-rotated3-rotated1-rotated1.jpg,train,train/not fractured/36-rotated3-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/37-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/37-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/37-rotated2-rotated3-rotated3.jpg,train,train/not fractured/37-rotated2-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/38-rotated2-rotated1-rotated2.jpg,train,train/not fractured/38-rotated2-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/38-rotated3-rotated1-rotated3.jpg,train,train/not fractured/38-rotated3-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/38.jpg,train,train/not fractured/38.jpg,0,True,True
+test,test/not fractured/39-rotated1-rotated2.jpg,train,train/not fractured/39-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/39-rotated2-rotated2-rotated1.jpg,train,train/not fractured/39-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/39-rotated3-rotated3.jpg,train,train/not fractured/39-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/4-rotated1-rotated1-rotated1-rotated1.jpg,train,train/not fractured/4-rotated1-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/4-rotated1-rotated2-rotated3.jpg,train,train/not fractured/4-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/4-rotated2-rotated1.jpg,train,train/not fractured/4-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/4-rotated2-rotated2-rotated2.jpg,train,train/not fractured/4-rotated2-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/4-rotated3-rotated1-rotated1-rotated1.jpg,train,train/not fractured/4-rotated3-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/4-rotated3-rotated3-rotated2-rotated1.jpg,train,train/not fractured/4-rotated3-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/4.png,train,train/not fractured/0.png,0,True,True
+test,test/not fractured/40-rotated1-rotated3.jpg,train,train/not fractured/40-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/40-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/40-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/40-rotated3-rotated3-rotated3.jpg,train,train/not fractured/40-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/41-rotated2-rotated1-rotated1.jpg,train,train/not fractured/41-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/41-rotated3-rotated1-rotated2.jpg,train,train/not fractured/41-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/42-rotated1-rotated1-rotated3.jpg,train,train/not fractured/42-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/42-rotated2-rotated1-rotated3-rotated1.jpg,train,train/not fractured/42-rotated2-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/42-rotated3-rotated2-rotated3.jpg,train,train/not fractured/42-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/43-rotated1-rotated2-rotated3.jpg,train,train/not fractured/43-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/43-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/43-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/43-rotated3-rotated3-rotated2.jpg,train,train/not fractured/43-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/44-rotated2-rotated1.jpg,train,train/not fractured/44-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/44-rotated3-rotated1-rotated1.jpg,train,train/not fractured/44-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/45-rotated1-rotated1-rotated2.jpg,train,train/not fractured/45-rotated1-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/45-rotated2-rotated1-rotated3.jpg,train,train/not fractured/45-rotated2-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/45-rotated3-rotated2-rotated2.jpg,train,train/not fractured/45-rotated3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/46-rotated1-rotated2-rotated2.jpg,train,train/not fractured/46-rotated1-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/46-rotated2-rotated3.jpg,train,train/not fractured/46-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/46-rotated3-rotated2-rotated3.jpg,train,train/not fractured/46-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/47-rotated1-rotated3-rotated3-rotated1.jpg,train,train/not fractured/47-rotated1-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/47-rotated3-rotated3-rotated3.jpg,train,train/not fractured/47-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/47-rotated3.jpg,train,train/not fractured/47-rotated3.jpg,0,True,True
+test,test/not fractured/48-rotated2-rotated1.jpg,train,train/not fractured/48-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/48-rotated3-rotated2-rotated1.jpg,train,train/not fractured/48-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/49-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/49-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/49-rotated2-rotated2.jpg,train,train/not fractured/49-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/49-rotated3-rotated2-rotated1.jpg,train,train/not fractured/49-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/5-rotated1-rotated3-rotated1.jpg,train,train/not fractured/5-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/5-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/5-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/5-rotated3-rotated1-rotated1-rotated1.jpg,train,train/not fractured/5-rotated3-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/5.png,train,train/not fractured/1.png,0,True,True
+test,test/not fractured/50-rotated1-rotated3-rotated2-rotated1.jpg,train,train/not fractured/50-rotated1-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/50-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/50-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/50-rotated3-rotated3-rotated2.jpg,train,train/not fractured/50-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/51-rotated1-rotated3-rotated2-rotated1.jpg,train,train/not fractured/51-rotated1-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/51-rotated3-rotated1-rotated1.jpg,train,train/not fractured/51-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/52-rotated1-rotated1-rotated2-rotated1.jpg,train,train/not fractured/52-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/52-rotated2-rotated1-rotated3.jpg,train,train/not fractured/52-rotated2-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/52-rotated3-rotated1-rotated3-rotated1.jpg,train,train/not fractured/52-rotated3-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/53-rotated1-rotated2-rotated2-rotated1.jpg,train,train/not fractured/53-rotated1-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/53-rotated2-rotated2-rotated3.jpg,train,train/not fractured/53-rotated2-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/53-rotated3-rotated3-rotated1-rotated1.jpg,train,train/not fractured/53-rotated3-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/54-rotated1-rotated3-rotated1-rotated1.jpg,train,train/not fractured/54-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/54-rotated3.jpg,train,train/not fractured/54-rotated3.jpg,0,True,True
+test,test/not fractured/55-rotated1-rotated1.jpg,train,train/not fractured/55-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/55-rotated2-rotated1-rotated2.jpg,train,train/not fractured/55-rotated2-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/55-rotated3-rotated1-rotated2-rotated1.jpg,train,train/not fractured/55-rotated3-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/56-rotated1-rotated2-rotated1-rotated1.jpg,train,train/not fractured/56-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/56-rotated2-rotated2-rotated2.jpg,train,train/not fractured/56-rotated2-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/56-rotated3-rotated3.jpg,train,train/not fractured/56-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/57-rotated1-rotated3.jpg,train,train/not fractured/57-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/57-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/57-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/58-rotated2-rotated1-rotated1.jpg,train,train/not fractured/58-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/58-rotated3-rotated1-rotated2.jpg,train,train/not fractured/58-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/58.jpg,train,train/not fractured/58.jpg,0,True,True
+test,test/not fractured/59-rotated1-rotated2.jpg,train,train/not fractured/59-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/59-rotated2-rotated2-rotated1.jpg,train,train/not fractured/59-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/59-rotated3-rotated2-rotated3.jpg,train,train/not fractured/59-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/6-rotated1-rotated2-rotated3.jpg,train,train/not fractured/6-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/6-rotated2-rotated1-rotated3-rotated1.jpg,train,train/not fractured/6-rotated2-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/6-rotated3-rotated1-rotated2.jpg,train,train/not fractured/6-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/6-rotated3-rotated3-rotated3.jpg,train,train/not fractured/6-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/6.jpg,train,train/not fractured/6.jpg,0,True,True
+test,test/not fractured/6.png,train,train/not fractured/3.png,0,True,True
+test,test/not fractured/60-rotated1-rotated2-rotated3.jpg,train,train/not fractured/60-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/60-rotated2-rotated3-rotated2-rotated1.jpg,train,train/not fractured/60-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/60-rotated3-rotated3-rotated3.jpg,train,train/not fractured/60-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/61-rotated2.jpg,train,train/not fractured/61-rotated2.jpg,0,True,True
+test,test/not fractured/61-rotated3-rotated1-rotated1.jpg,train,train/not fractured/61-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/62-rotated1-rotated1-rotated3.jpg,train,train/not fractured/62-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/62-rotated2-rotated2.jpg,train,train/not fractured/62-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/62-rotated3-rotated2-rotated2.jpg,train,train/not fractured/62-rotated3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/63-rotated1-rotated2-rotated2.jpg,train,train/not fractured/63-rotated1-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/63-rotated2-rotated3-rotated1-rotated1.jpg,train,train/not fractured/63-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/7-rotated1-rotated2-rotated3.jpg,train,train/not fractured/7-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/7-rotated2-rotated2-rotated1-rotated1.jpg,train,train/not fractured/7-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/7-rotated3-rotated1-rotated1.jpg,train,train/not fractured/7-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/7-rotated3-rotated3-rotated2.jpg,train,train/not fractured/7-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/7.png,train,train/not fractured/0.png,0,True,True
+test,test/not fractured/8-rotated1-rotated2-rotated3-rotated1.jpg,train,train/not fractured/8-rotated1-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/8-rotated2-rotated2.jpg,train,train/not fractured/8-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/8-rotated3-rotated1-rotated1.jpg,train,train/not fractured/8-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/8-rotated3-rotated3-rotated3-rotated1.jpg,train,train/not fractured/8-rotated3-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/8.png,train,train/not fractured/3.png,0,True,True
+test,test/not fractured/9-rotated1-rotated2-rotated2.jpg,train,train/not fractured/9-rotated1-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/9-rotated2-rotated1-rotated2-rotated1.jpg,train,train/not fractured/9-rotated2-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/9-rotated2-rotated3-rotated3-rotated1.jpg,train,train/not fractured/9-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/9-rotated3-rotated3-rotated2.jpg,train,train/not fractured/9-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/9.png,train,train/not fractured/3.png,0,True,True
+test,test/not fractured/IMG0000013.jpg,train,train/not fractured/IMG0000013.jpg,0,True,True
+test,test/not fractured/IMG0000014.jpg,train,train/not fractured/IMG0000014.jpg,0,True,True
+test,test/not fractured/IMG0000181.jpg,train,train/not fractured/IMG0000181.jpg,0,True,True
+test,test/not fractured/IMG0000182.jpg,train,train/not fractured/IMG0000182.jpg,0,True,True
+test,test/not fractured/IMG0000183.jpg,train,train/not fractured/IMG0000183.jpg,0,True,True
+test,test/not fractured/IMG0000184.jpg,train,train/not fractured/IMG0000184.jpg,0,True,True
+test,test/not fractured/IMG0000185.jpg,train,train/not fractured/IMG0000185.jpg,0,True,True
+test,test/not fractured/IMG0000186.jpg,train,train/not fractured/IMG0000186.jpg,0,True,True
+test,test/not fractured/IMG0000187.jpg,train,train/not fractured/IMG0000187.jpg,0,True,True
+test,test/not fractured/IMG0000191.jpg,train,train/not fractured/IMG0000191.jpg,0,True,True
+test,test/not fractured/IMG0000192.jpg,train,train/not fractured/IMG0000192.jpg,0,True,True
+test,test/not fractured/IMG0000193.jpg,train,train/not fractured/IMG0000193.jpg,0,True,True
+test,test/not fractured/IMG0000194.jpg,train,train/not fractured/IMG0000194.jpg,0,True,True
+test,test/not fractured/IMG0000195.jpg,train,train/not fractured/IMG0000195.jpg,0,True,True
+test,test/not fractured/IMG0000196.jpg,train,train/not fractured/IMG0000196.jpg,0,True,True
+test,test/not fractured/IMG0000208.jpg,train,train/not fractured/IMG0000208.jpg,0,True,True
+test,test/not fractured/IMG0000209.jpg,train,train/not fractured/IMG0000209.jpg,0,True,True
+test,test/not fractured/IMG0000210.jpg,train,train/not fractured/IMG0000210.jpg,0,True,True
+test,test/not fractured/IMG0000244.jpg,train,train/not fractured/IMG0000244.jpg,0,True,True
+test,test/not fractured/IMG0000245.jpg,train,train/not fractured/IMG0000245.jpg,0,True,True
+test,test/not fractured/IMG0000246.jpg,train,train/not fractured/IMG0000246.jpg,0,True,True
+test,test/not fractured/IMG0000247.jpg,train,train/not fractured/IMG0000247.jpg,0,True,True
+test,test/not fractured/IMG0000248.jpg,train,train/not fractured/IMG0000248.jpg,0,True,True
+test,test/not fractured/IMG0000249.jpg,train,train/not fractured/IMG0000249.jpg,0,True,True
+test,test/not fractured/IMG0000505.jpg,train,train/not fractured/IMG0000505.jpg,0,True,True
+test,test/not fractured/IMG0000507.jpg,train,train/not fractured/IMG0000507.jpg,0,True,True
+test,test/not fractured/IMG0000508.jpg,train,train/not fractured/IMG0000508.jpg,0,True,True
+test,test/not fractured/IMG0000517.jpg,train,train/not fractured/IMG0000517.jpg,0,True,True
+test,test/not fractured/IMG0000518.jpg,train,train/not fractured/IMG0000518.jpg,0,True,True
+test,test/not fractured/IMG0003889.jpg,train,train/not fractured/IMG0003889.jpg,0,True,True
+test,test/not fractured/IMG0003895.jpg,train,train/not fractured/IMG0003895.jpg,0,True,True
+test,test/not fractured/IMG0003941.jpg,train,train/not fractured/IMG0003941.jpg,0,True,True
+test,test/not fractured/IMG0004178.jpg,train,train/not fractured/IMG0004178.jpg,0,True,True
+test,test/not fractured/IMG0004179.jpg,train,train/not fractured/IMG0004179.jpg,0,True,True
+test,test/not fractured/IMG0004307.jpg,train,train/not fractured/IMG0004307.jpg,0,True,True
+test,test/not fractured/IMG0004310.jpg,train,train/not fractured/IMG0004310.jpg,0,True,True
+test,test/not fractured/IMG0004314.jpg,train,train/not fractured/IMG0004314.jpg,0,True,True
+test,test/not fractured/IMG0004341.jpg,train,train/not fractured/IMG0004314.jpg,0,True,True
+test,test/not fractured/IMG0004346.jpg,train,train/not fractured/IMG0004310.jpg,0,True,True
+test,test/not fractured/IMG0004371.jpg,train,train/not fractured/IMG0004371.jpg,0,True,True
+test,test/not fractured/IMG0004372.jpg,train,train/not fractured/IMG0004372.jpg,0,True,True
+test,test/not fractured/IMG0004383.jpg,train,train/not fractured/IMG0004383.jpg,0,True,True
+test,test/not fractured/IMG0004388.jpg,train,train/not fractured/IMG0004388.jpg,0,True,True
+test,test/not fractured/IMG0004389.jpg,train,train/not fractured/IMG0004389.jpg,0,True,True
+test,test/fractured/0.png,train,train/fractured/0.png,0,True,True
+test,test/fractured/00004541.png,train,train/fractured/00004541.png,0,True,True
+test,test/fractured/000151.png,train,train/fractured/00004541.png,0,True,True
+test,test/fractured/000151594.png,train,train/fractured/000151594.png,0,True,True
+test,test/fractured/0001517989.png,train,train/fractured/00004541.png,0,True,True
+test,test/fractured/000151898.png,train,train/fractured/000151594.png,0,True,True
+test,test/fractured/000151899789.png,train,train/fractured/000151594.png,0,True,True
+test,test/fractured/0005156.png,train,train/fractured/000151594.png,0,True,True
+test,test/fractured/0010.png,train,train/fractured/0010.png,0,True,True
+test,test/fractured/0012.png,train,train/fractured/0010.png,0,True,True
+test,test/fractured/0013.png,train,train/fractured/0013.png,0,True,True
+test,test/fractured/0014.png,train,train/fractured/0014.png,0,True,True
+test,test/fractured/0015.png,train,train/fractured/0014.png,0,True,True
+test,test/fractured/00156.png,train,train/fractured/0013.png,0,True,True
+test,test/fractured/00233.png,train,train/fractured/0014.png,0,True,True
+test,test/fractured/002555.png,train,train/fractured/0010.png,0,True,True
+test,test/fractured/0045.png,train,train/fractured/0014.png,0,True,True
+test,test/fractured/00655154.png,train,train/fractured/00004541.png,0,True,True
+test,test/fractured/007.png,train,train/fractured/0013.png,0,True,True
+test,test/fractured/0085.png,train,train/fractured/0010.png,0,True,True
+test,test/fractured/0089.png,train,train/fractured/0013.png,0,True,True
+test,test/fractured/1-rotated1-rotated2-rotated1.jpg,train,train/fractured/1-rotated1-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/1-rotated1-rotated3-rotated3 - Copy.jpg,train,train/fractured/1-rotated1-rotated3-rotated3 (1).jpg,0,True,True
+test,test/fractured/1-rotated2-rotated1-rotated3.jpg,train,train/fractured/1-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/1-rotated2-rotated3-rotated1 - Copy.jpg,train,train/fractured/1-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+test,test/fractured/1-rotated3-rotated1-rotated1.jpg,train,train/fractured/1-rotated3-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/1-rotated3-rotated2-rotated3 - Copy.jpg,train,train/fractured/1-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+test,test/fractured/1.png,train,train/fractured/1.png,0,True,True
+test,test/fractured/10.png,train,train/fractured/0010.png,0,True,True
+test,test/fractured/11.png,train,train/fractured/0013.png,0,True,True
+test,test/fractured/2-rotated1-rotated2 - Copy.jpg,train,train/fractured/2-rotated1-rotated3 (1).jpg,11,False,True
+test,test/fractured/2-rotated1-rotated3-rotated2 - Copy.jpg,train,train/fractured/2-rotated1-rotated3-rotated2 (1).jpg,0,True,True
+test,test/fractured/2-rotated2-rotated1-rotated2.jpg,train,train/fractured/2-rotated2-rotated1-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/2-rotated2-rotated3 - Copy.jpg,train,train/fractured/2-rotated2-rotated3 (1).jpg,0,True,True
+test,test/fractured/2-rotated3-rotated1.jpg,train,train/fractured/2-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/2-rotated3-rotated2-rotated2 - Copy.jpg,train,train/fractured/2-rotated3-rotated2-rotated2 (1).jpg,0,True,True
+test,test/fractured/2-rotated3-rotated3-rotated3.jpg,train,train/fractured/2-rotated3-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/2.jpg,train,train/fractured/2 - Copy (1).jpg,0,True,True
+test,test/fractured/2.png,train,train/fractured/1.png,0,True,True
+test,test/fractured/3-rotated1-rotated1-rotated3 - Copy.jpg,train,train/fractured/3-rotated1-rotated1-rotated3 (1).jpg,0,True,True
+test,test/fractured/3-rotated1-rotated3.jpg,train,train/fractured/3-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/3-rotated2-rotated1-rotated1 - Copy.jpg,train,train/fractured/3-rotated1 - Copy (1).jpg,5,False,True
+test,test/fractured/3-rotated2-rotated2-rotated3 - Copy.jpg,train,train/fractured/3-rotated2-rotated2-rotated3 (1).jpg,0,True,True
+test,test/fractured/3-rotated3-rotated2-rotated1 - Copy.jpg,train,train/fractured/3-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+test,test/fractured/3-rotated3-rotated3-rotated2.jpg,train,train/fractured/3-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/3-rotated3.jpg,train,train/fractured/3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/3.png,train,train/fractured/3.png,0,True,True
+test,test/fractured/4-rotated1-rotated1-rotated2 - Copy.jpg,train,train/fractured/4-rotated1-rotated1-rotated2 (1).jpg,0,True,True
+test,test/fractured/4-rotated1-rotated2-rotated3.jpg,train,train/fractured/4-rotated1-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/4-rotated2-rotated1 - Copy.jpg,train,train/fractured/4-rotated2-rotated1 (1).jpg,0,True,True
+test,test/fractured/4-rotated2-rotated2-rotated1.jpg,train,train/fractured/4-rotated2-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/4-rotated2-rotated3-rotated3 - Copy.jpg,train,train/fractured/4-rotated3-rotated2-rotated1 (1).jpg,8,False,True
+test,test/fractured/4-rotated3-rotated2 - Copy.jpg,train,train/fractured/4-rotated3-rotated2 (1).jpg,0,True,True
+test,test/fractured/4-rotated3-rotated3-rotated1.jpg,train,train/fractured/4-rotated3-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/4.png,train,train/fractured/3.png,0,True,True
+test,test/fractured/5-rotated1-rotated1-rotated1 - Copy.jpg,train,train/fractured/5-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+test,test/fractured/5-rotated1-rotated2-rotated2.jpg,train,train/fractured/5-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/5-rotated2 - Copy.jpg,train,train/fractured/5-rotated2 (1).jpg,0,True,True
+test,test/fractured/5-rotated2-rotated2.jpg,train,train/fractured/5-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/5-rotated2-rotated3-rotated2 - Copy.jpg,train,train/fractured/5-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+test,test/fractured/5-rotated3-rotated1-rotated2.jpg,train,train/fractured/5-rotated3-rotated1-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/5.png,train,train/fractured/0.png,0,True,True
+test,test/fractured/6-rotated1-rotated1 - Copy.jpg,train,train/fractured/6-rotated1-rotated1 (1).jpg,0,True,True
+test,test/fractured/6-rotated1-rotated2-rotated1.jpg,train,train/fractured/6-rotated1-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/6-rotated1-rotated3-rotated3 - Copy.jpg,train,train/fractured/6-rotated1-rotated3-rotated3 (1).jpg,0,True,True
+test,test/fractured/6-rotated2-rotated1-rotated3.jpg,train,train/fractured/6-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/6-rotated2-rotated3-rotated1 - Copy.jpg,train,train/fractured/6-rotated2-rotated3-rotated1 (1).jpg,0,True,True
+test,test/fractured/6-rotated3-rotated1-rotated1.jpg,train,train/fractured/6-rotated3-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/6-rotated3-rotated2-rotated3 - Copy.jpg,train,train/fractured/6-rotated3-rotated2-rotated3 (1).jpg,0,True,True
+test,test/fractured/6.png,train,train/fractured/0014.png,0,True,True
+test,test/fractured/7-rotated1-rotated1 - Copy.jpg,train,train/fractured/7-rotated1-rotated1 (1).jpg,0,True,True
+test,test/fractured/7-rotated1-rotated2-rotated1 - Copy.jpg,train,train/fractured/7-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+test,test/fractured/7-rotated1-rotated3-rotated2.jpg,train,train/fractured/7-rotated1-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/7-rotated2-rotated1-rotated3 - Copy.jpg,train,train/fractured/7-rotated2-rotated1-rotated3 (1).jpg,0,True,True
+test,test/fractured/7-rotated2-rotated3.jpg,train,train/fractured/7-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/7-rotated3-rotated1-rotated1 - Copy.jpg,train,train/fractured/7-rotated3-rotated1-rotated1 (1).jpg,0,True,True
+test,test/fractured/7-rotated3-rotated2-rotated2.jpg,train,train/fractured/7-rotated3-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/7.png,train,train/fractured/0013.png,0,True,True
+test,test/fractured/79-rotated2-rotated1-rotated2.jpg,train,train/fractured/79-rotated2-rotated1-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/79-rotated2-rotated3 - Copy.jpg,train,train/fractured/79-rotated2-rotated3 (1).jpg,0,True,True
+test,test/fractured/79-rotated3-rotated1.jpg,train,train/fractured/79-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/79-rotated3-rotated2-rotated2 - Copy.jpg,train,train/fractured/79-rotated3-rotated2-rotated2 (1).jpg,0,True,True
+test,test/fractured/79-rotated3-rotated3-rotated3.jpg,train,train/fractured/79-rotated3-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/8 - Copy.jpg,train,train/fractured/8 (2).jpg,0,True,True
+test,test/fractured/8-rotated1-rotated1-rotated3.jpg,train,train/fractured/8-rotated1-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/8-rotated2-rotated1-rotated2 - Copy.jpg,train,train/fractured/8-rotated2-rotated1-rotated2 (1).jpg,0,True,True
+test,test/fractured/8-rotated2-rotated2-rotated3.jpg,train,train/fractured/8-rotated2-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/8-rotated3-rotated1 - Copy.jpg,train,train/fractured/8-rotated3-rotated1 (1).jpg,0,True,True
+test,test/fractured/8-rotated3-rotated2-rotated1.jpg,train,train/fractured/8-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/8-rotated3-rotated3-rotated3 - Copy.jpg,train,train/fractured/8-rotated3-rotated3-rotated3 (1).jpg,0,True,True
+test,test/fractured/8.png,train,train/fractured/0014.png,0,True,True
+test,test/fractured/80-rotated1-rotated3-rotated1 - Copy.jpg,train,train/fractured/80-rotated1-rotated3-rotated1 (1).jpg,0,True,True
+test,test/fractured/80-rotated2-rotated1-rotated1.jpg,train,train/fractured/80-rotated2-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/80-rotated2-rotated2-rotated3 - Copy.jpg,train,train/fractured/80-rotated2-rotated2-rotated3 (1).jpg,0,True,True
+test,test/fractured/80-rotated3-rotated2-rotated1 - Copy.jpg,train,train/fractured/80-rotated3-rotated2-rotated1 (1).jpg,0,True,True
+test,test/fractured/80-rotated3-rotated3-rotated2.jpg,train,train/fractured/80-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/80-rotated3.jpg,train,train/fractured/80-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/81-rotated1-rotated1-rotated2 - Copy.jpg,train,train/fractured/81-rotated1-rotated1-rotated2 (1).jpg,0,True,True
+test,test/fractured/81-rotated1-rotated2-rotated3.jpg,train,train/fractured/81-rotated1-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/81-rotated2-rotated1.jpg,train,train/fractured/81-rotated1-rotated1-rotated1 (1).jpg,6,False,True
+test,test/fractured/81-rotated2-rotated2-rotated2 - Copy.jpg,train,train/fractured/81-rotated2-rotated2-rotated2 (1).jpg,0,True,True
+test,test/fractured/81-rotated2-rotated3-rotated3.jpg,train,train/fractured/81-rotated2-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/81-rotated3-rotated2 - Copy.jpg,train,train/fractured/81-rotated3-rotated2 (1).jpg,0,True,True
+test,test/fractured/81-rotated3-rotated3-rotated1.jpg,train,train/fractured/81-rotated3-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/82-rotated1-rotated1-rotated1 - Copy.jpg,train,train/fractured/82-rotated1-rotated1-rotated1 (1).jpg,0,True,True
+test,test/fractured/82-rotated1-rotated2-rotated2.jpg,train,train/fractured/82-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/82-rotated1-rotated3-rotated3.jpg,train,train/fractured/82-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/82-rotated2-rotated1-rotated3.jpg,train,train/fractured/82-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/82-rotated2-rotated3.jpg,train,train/fractured/82-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/82-rotated3-rotated1.jpg,train,train/fractured/82-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/82-rotated3-rotated2-rotated1.jpg,train,train/fractured/82-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/82-rotated3-rotated3-rotated2.jpg,train,train/fractured/82-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/83-rotated1-rotated1-rotated1.jpg,train,train/fractured/83-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/83-rotated1-rotated2-rotated2.jpg,train,train/fractured/83-rotated1-rotated2-rotated1 (1).jpg,0,True,True
+test,test/fractured/83-rotated1-rotated3-rotated3.jpg,train,train/fractured/83-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/83-rotated2-rotated1-rotated3.jpg,train,train/fractured/83-rotated2-rotated1-rotated2 (1).jpg,0,True,True
+test,test/fractured/83-rotated2-rotated3.jpg,train,train/fractured/83-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/83-rotated3-rotated1.jpg,train,train/fractured/83-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/83-rotated3-rotated2-rotated1.jpg,train,train/fractured/83-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/83-rotated3-rotated3-rotated2.jpg,train,train/fractured/83-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/84-rotated1-rotated1-rotated1.jpg,train,train/fractured/84-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/84-rotated1-rotated2-rotated2.jpg,train,train/fractured/84-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/84-rotated1-rotated3-rotated3.jpg,train,train/fractured/84-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/84-rotated2-rotated1-rotated3.jpg,train,train/fractured/84-rotated2-rotated1-rotated2 (1).jpg,0,True,True
+test,test/fractured/84-rotated2-rotated3.jpg,train,train/fractured/84-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/84-rotated3-rotated1.jpg,train,train/fractured/84-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/84-rotated3-rotated2-rotated1.jpg,train,train/fractured/84-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/84-rotated3-rotated3-rotated2.jpg,train,train/fractured/84-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/85-rotated1-rotated1-rotated1.jpg,train,train/fractured/85-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/85-rotated1-rotated2-rotated2.jpg,train,train/fractured/85-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/85-rotated1-rotated3-rotated3.jpg,train,train/fractured/85-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/85-rotated2-rotated1-rotated3.jpg,train,train/fractured/85-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/85-rotated2-rotated3.jpg,train,train/fractured/85-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/85-rotated3-rotated1.jpg,train,train/fractured/85-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/85-rotated3-rotated2-rotated1.jpg,train,train/fractured/85-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/85-rotated3-rotated3-rotated2.jpg,train,train/fractured/85-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/86-rotated1-rotated1-rotated1.jpg,train,train/fractured/86-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/86-rotated1-rotated2-rotated2.jpg,train,train/fractured/86-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/86-rotated1-rotated3-rotated3.jpg,train,train/fractured/86-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/86-rotated2-rotated1-rotated3.jpg,train,train/fractured/86-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/86-rotated2-rotated3.jpg,train,train/fractured/86-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/86-rotated3-rotated1.jpg,train,train/fractured/86-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/86-rotated3-rotated2-rotated1.jpg,train,train/fractured/86-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/86-rotated3-rotated3-rotated2.jpg,train,train/fractured/86-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/87-rotated1-rotated1-rotated1.jpg,train,train/fractured/87-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/87-rotated1-rotated2-rotated2.jpg,train,train/fractured/87-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/87-rotated1-rotated3-rotated3.jpg,train,train/fractured/87-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/87-rotated2-rotated1-rotated3.jpg,train,train/fractured/87-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/87-rotated2-rotated3.jpg,train,train/fractured/87-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/87-rotated3-rotated1.jpg,train,train/fractured/87-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/87-rotated3-rotated2-rotated1.jpg,train,train/fractured/87-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/87-rotated3-rotated3-rotated2.jpg,train,train/fractured/87-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/88-rotated1-rotated1-rotated1.jpg,train,train/fractured/88-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/88-rotated1-rotated2-rotated2.jpg,train,train/fractured/88-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/88-rotated1-rotated3-rotated3.jpg,train,train/fractured/88-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/88-rotated2-rotated1-rotated3.jpg,train,train/fractured/88-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/88-rotated2-rotated3.jpg,train,train/fractured/88-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/88-rotated3-rotated1.jpg,train,train/fractured/88-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/88-rotated3-rotated2-rotated1.jpg,train,train/fractured/88-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/88-rotated3-rotated3-rotated2.jpg,train,train/fractured/88-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/89-rotated1-rotated1-rotated1.jpg,train,train/fractured/89-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/89-rotated1-rotated2-rotated2.jpg,train,train/fractured/89-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/89-rotated1-rotated3-rotated3.jpg,train,train/fractured/89-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/89-rotated2-rotated1-rotated3.jpg,train,train/fractured/89-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/89-rotated2-rotated3.jpg,train,train/fractured/89-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/89-rotated3-rotated1.jpg,train,train/fractured/89-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/89-rotated3-rotated2-rotated1.jpg,train,train/fractured/89-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/89-rotated3-rotated3-rotated2.jpg,train,train/fractured/89-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/9-rotated1-rotated1-rotated2.jpg,train,train/fractured/9-rotated1-rotated1-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/9-rotated1-rotated3 - Copy.jpg,train,train/fractured/9-rotated1-rotated3 (1).jpg,0,True,True
+test,test/fractured/9-rotated2-rotated1.jpg,train,train/fractured/9-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/9-rotated2-rotated2-rotated2.jpg,train,train/fractured/9-rotated1-rotated3-rotated3 (1).jpg,9,False,True
+test,test/fractured/9-rotated3 - Copy.jpg,train,train/fractured/9-rotated3 (1).jpg,0,True,True
+test,test/fractured/9-rotated3-rotated2.jpg,train,train/fractured/9-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/9-rotated3-rotated3-rotated2 - Copy.jpg,train,train/fractured/9-rotated3-rotated3-rotated2 (1).jpg,0,True,True
+test,test/fractured/9.png,train,train/fractured/0014.png,0,True,True
+test,test/fractured/90-rotated1-rotated1-rotated1.jpg,train,train/fractured/90-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/90-rotated1-rotated2-rotated2.jpg,train,train/fractured/90-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/90-rotated1-rotated3-rotated3.jpg,train,train/fractured/90-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/90-rotated2-rotated1-rotated3.jpg,train,train/fractured/90-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/90-rotated2-rotated3.jpg,train,train/fractured/90-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/90-rotated3-rotated1.jpg,train,train/fractured/90-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/90-rotated3-rotated2-rotated1.jpg,train,train/fractured/90-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/90-rotated3-rotated3-rotated2.jpg,train,train/fractured/90-rotated3-rotated3-rotated1 (1).jpg,0,True,True
+test,test/fractured/91-rotated1-rotated1-rotated1.jpg,train,train/fractured/91-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/91-rotated1-rotated2-rotated2.jpg,train,train/fractured/91-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/91-rotated1-rotated3-rotated3.jpg,train,train/fractured/91-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/91-rotated2-rotated1-rotated3.jpg,train,train/fractured/91-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/91-rotated2-rotated3.jpg,train,train/fractured/91-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/91-rotated3-rotated1.jpg,train,train/fractured/91-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/91-rotated3-rotated2-rotated1.jpg,train,train/fractured/91-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/91-rotated3-rotated3-rotated2.jpg,train,train/fractured/91-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/92-rotated1-rotated1-rotated1.jpg,train,train/fractured/92-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/92-rotated1-rotated2-rotated2.jpg,train,train/fractured/92-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/92-rotated1-rotated3-rotated3.jpg,train,train/fractured/92-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/92-rotated2-rotated1-rotated3.jpg,train,train/fractured/92-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/92-rotated2-rotated3.jpg,train,train/fractured/92-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/92-rotated3-rotated1.jpg,train,train/fractured/92-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/92-rotated3-rotated2-rotated1.jpg,train,train/fractured/92-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/92-rotated3-rotated3-rotated2.jpg,train,train/fractured/92-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/93-rotated1-rotated1-rotated1.jpg,train,train/fractured/93-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/93-rotated1-rotated2-rotated2.jpg,train,train/fractured/93-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/93-rotated1-rotated3-rotated3.jpg,train,train/fractured/93-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/93-rotated2-rotated1-rotated3.jpg,train,train/fractured/93-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/93-rotated2-rotated3.jpg,train,train/fractured/93-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/93-rotated3-rotated1.jpg,train,train/fractured/93-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/93-rotated3-rotated2-rotated1.jpg,train,train/fractured/93-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/93-rotated3-rotated3-rotated2.jpg,train,train/fractured/93-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/94-rotated1-rotated1-rotated1.jpg,train,train/fractured/94-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/94-rotated1-rotated2-rotated2.jpg,train,train/fractured/94-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/94-rotated1-rotated3-rotated3.jpg,train,train/fractured/94-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/94-rotated2-rotated1-rotated3.jpg,train,train/fractured/94-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/94-rotated2-rotated3.jpg,train,train/fractured/94-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/94-rotated3-rotated1.jpg,train,train/fractured/94-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/94-rotated3-rotated2-rotated1.jpg,train,train/fractured/94-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/94-rotated3-rotated3-rotated2.jpg,train,train/fractured/94-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/95-rotated1-rotated1-rotated1.jpg,train,train/fractured/95-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/95-rotated1-rotated2-rotated2.jpg,train,train/fractured/95-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/95-rotated1-rotated3-rotated3.jpg,train,train/fractured/95-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/95-rotated2-rotated1-rotated3.jpg,train,train/fractured/95-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/95-rotated2-rotated3.jpg,train,train/fractured/95-rotated2-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/95-rotated3-rotated1.jpg,train,train/fractured/95-rotated3-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/95-rotated3-rotated2-rotated1.jpg,train,train/fractured/95-rotated3-rotated2-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/95-rotated3-rotated3-rotated2.jpg,train,train/fractured/95-rotated3-rotated3-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/96-rotated1-rotated1-rotated1.jpg,train,train/fractured/96-rotated1-rotated1-rotated1 - Copy (1).jpg,0,True,True
+test,test/fractured/96-rotated1-rotated2-rotated2.jpg,train,train/fractured/96-rotated1-rotated2-rotated2 - Copy (1).jpg,0,True,True
+test,test/fractured/96-rotated1-rotated3-rotated3.jpg,train,train/fractured/96-rotated1-rotated3-rotated3 - Copy (1).jpg,0,True,True
+test,test/fractured/96-rotated2-rotated1-rotated3.jpg,train,train/fractured/96-rotated2-rotated1-rotated3 - Copy (1).jpg,0,True,True
+test,test/not fractured/0.png,val,val/not fractured/0.png,0,True,True
+test,test/not fractured/001.png,val,val/not fractured/001.png,0,True,True
+test,test/not fractured/0013.png,val,val/not fractured/0013.png,0,True,True
+test,test/not fractured/004.png,val,val/not fractured/001.png,0,True,True
+test,test/not fractured/0047.png,val,val/not fractured/0047.png,0,True,True
+test,test/not fractured/00755.png,val,val/not fractured/00755.png,0,True,True
+test,test/not fractured/1-rotated1-rotated2-rotated3-rotated1.jpg,val,val/not fractured/1-rotated1-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/1-rotated2-rotated1-rotated1.jpg,val,val/not fractured/1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/1-rotated2-rotated2-rotated2-rotated1.jpg,val,val/not fractured/1-rotated2-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/1-rotated3-rotated2-rotated1-rotated1.jpg,val,val/not fractured/1-rotated3-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/1-rotated3-rotated3-rotated3.jpg,val,val/not fractured/1-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/1-rotated3.jpg,val,val/not fractured/1-rotated3.jpg,0,True,True
+test,test/not fractured/1.png,val,val/not fractured/1.png,0,True,True
+test,test/not fractured/10-rotated1-rotated2-rotated2.jpg,val,val/not fractured/10-rotated1-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/10-rotated2-rotated2.jpg,val,val/not fractured/10-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/10-rotated3-rotated3-rotated1.jpg,val,val/not fractured/10-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/10-rotated3.jpg,val,val/not fractured/10-rotated3.jpg,0,True,True
+test,test/not fractured/10.png,val,val/not fractured/1.png,0,True,True
+test,test/not fractured/11.png,val,val/not fractured/1.png,0,True,True
+test,test/not fractured/113.png,val,val/not fractured/001.png,0,True,True
+test,test/not fractured/12-rotated1-rotated2-rotated1.jpg,val,val/not fractured/12-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/12-rotated2-rotated1-rotated3.jpg,val,val/not fractured/12-rotated2-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/12-rotated3-rotated3-rotated2-rotated1.jpg,val,val/not fractured/12-rotated3-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/12-rotated3.jpg,val,val/not fractured/12-rotated3.jpg,0,True,True
+test,test/not fractured/13-rotated1-rotated1-rotated3-rotated1.jpg,val,val/not fractured/13-rotated1-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/13-rotated2-rotated1-rotated2.jpg,val,val/not fractured/13-rotated2-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/13-rotated2-rotated3-rotated2-rotated1.jpg,val,val/not fractured/13-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/13-rotated3-rotated3-rotated1.jpg,val,val/not fractured/13-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/14-rotated1-rotated2-rotated1.jpg,val,val/not fractured/14-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/14-rotated2-rotated1-rotated1-rotated1.jpg,val,val/not fractured/14-rotated2-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/14-rotated2-rotated3-rotated2.jpg,val,val/not fractured/14-rotated2-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/14-rotated3-rotated2-rotated3-rotated1.jpg,val,val/not fractured/14-rotated3-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/15-rotated1-rotated1-rotated3-rotated1.jpg,val,val/not fractured/15-rotated1-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/15-rotated2-rotated1-rotated2.jpg,val,val/not fractured/15-rotated2-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/15-rotated2-rotated3-rotated3.jpg,val,val/not fractured/15-rotated2-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/15-rotated3-rotated2-rotated3-rotated1.jpg,val,val/not fractured/15-rotated3-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/16-rotated1-rotated1-rotated3.jpg,val,val/not fractured/16-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/16-rotated2-rotated1-rotated1.jpg,val,val/not fractured/16-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/16-rotated2-rotated3-rotated2.jpg,val,val/not fractured/16-rotated2-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/16-rotated3-rotated2-rotated2-rotated1.jpg,val,val/not fractured/16-rotated3-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/17-rotated1-rotated2.jpg,val,val/not fractured/17-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/17-rotated2-rotated1.jpg,val,val/not fractured/17-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/17-rotated2-rotated3-rotated1-rotated1.jpg,val,val/not fractured/17-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/17-rotated3-rotated2-rotated2-rotated1.jpg,val,val/not fractured/17-rotated3-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/18-rotated1-rotated1-rotated2-rotated1.jpg,val,val/not fractured/18-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/18-rotated2-rotated3-rotated2.jpg,val,val/not fractured/18-rotated2-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/18-rotated2.jpg,val,val/not fractured/18-rotated2.jpg,0,True,True
+test,test/not fractured/18-rotated3-rotated2-rotated2-rotated1.jpg,val,val/not fractured/18-rotated3-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/19-rotated1-rotated1-rotated2-rotated1.jpg,val,val/not fractured/19-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/19-rotated2-rotated3-rotated1.jpg,val,val/not fractured/19-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/19-rotated2.jpg,val,val/not fractured/19-rotated2.jpg,0,True,True
+test,test/not fractured/19-rotated3-rotated2-rotated2.jpg,val,val/not fractured/19-rotated3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/2-rotated1-rotated1-rotated3-rotated1.jpg,val,val/not fractured/2-rotated1-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/2-rotated1-rotated3-rotated1-rotated1.jpg,val,val/not fractured/2-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/2-rotated2-rotated1-rotated2-rotated1.jpg,val,val/not fractured/2-rotated2-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/2-rotated2-rotated3.jpg,val,val/not fractured/2-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/2-rotated3-rotated1-rotated1-rotated1.jpg,val,val/not fractured/2-rotated3-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/2-rotated3-rotated2-rotated3.jpg,val,val/not fractured/2-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/2.png,val,val/not fractured/0.png,0,True,True
+test,test/not fractured/20-rotated1-rotated1-rotated3.jpg,val,val/not fractured/20-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/20-rotated2-rotated3-rotated3-rotated1.jpg,val,val/not fractured/20-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/20-rotated2.jpg,val,val/not fractured/20-rotated2.jpg,0,True,True
+test,test/not fractured/21-rotated2-rotated1-rotated1.jpg,val,val/not fractured/21-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/21-rotated3-rotated1-rotated2.jpg,val,val/not fractured/21-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/21.jpg,val,val/not fractured/21.jpg,0,True,True
+test,test/not fractured/22-rotated1-rotated2.jpg,val,val/not fractured/22-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/22-rotated2-rotated2-rotated1-rotated1.jpg,val,val/not fractured/22-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/22-rotated3-rotated2-rotated3.jpg,val,val/not fractured/22-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/23-rotated1-rotated2-rotated1-rotated1.jpg,val,val/not fractured/23-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/23-rotated2-rotated3-rotated2-rotated1.jpg,val,val/not fractured/23-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/23-rotated3-rotated3-rotated3.jpg,val,val/not fractured/23-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/24-rotated1-rotated3-rotated1-rotated1.jpg,val,val/not fractured/24-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/24-rotated2-rotated3-rotated3-rotated1.jpg,val,val/not fractured/24-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/25-rotated1-rotated1-rotated3.jpg,val,val/not fractured/25-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/25-rotated2-rotated2.jpg,val,val/not fractured/25-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/25-rotated3-rotated1-rotated3.jpg,val,val/not fractured/25-rotated3-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/26-rotated1-rotated2.jpg,val,val/not fractured/26-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/26-rotated2-rotated3-rotated1-rotated1.jpg,val,val/not fractured/26-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/26-rotated3-rotated3.jpg,val,val/not fractured/26-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/27-rotated1-rotated3-rotated1.jpg,val,val/not fractured/27-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/27-rotated2-rotated3-rotated2-rotated1.jpg,val,val/not fractured/27-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/28-rotated2-rotated1-rotated1-rotated1.jpg,val,val/not fractured/28-rotated2-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/28-rotated3-rotated1-rotated2.jpg,val,val/not fractured/28-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/28.jpg,val,val/not fractured/28.jpg,0,True,True
+test,test/not fractured/29-rotated1-rotated1-rotated3.jpg,val,val/not fractured/29-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/29-rotated2-rotated2-rotated1-rotated1.jpg,val,val/not fractured/29-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/29-rotated3-rotated2-rotated3.jpg,val,val/not fractured/29-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/3-rotated1-rotated2-rotated1-rotated1.jpg,val,val/not fractured/3-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/3-rotated1-rotated3-rotated3.jpg,val,val/not fractured/3-rotated1-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/3-rotated1.jpg,val,val/not fractured/3-rotated1.jpg,0,True,True
+test,test/not fractured/3-rotated2-rotated2.jpg,val,val/not fractured/3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/3-rotated2-rotated3-rotated2.jpg,val,val/not fractured/3-rotated2-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/3-rotated3-rotated1-rotated3.jpg,val,val/not fractured/3-rotated3-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/3-rotated3-rotated3-rotated1.jpg,val,val/not fractured/3-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/3.png,val,val/not fractured/3.png,0,True,True
+test,test/not fractured/30-rotated1-rotated2-rotated3-rotated1.jpg,val,val/not fractured/30-rotated1-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/30-rotated2-rotated3-rotated1-rotated1.jpg,val,val/not fractured/30-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/30-rotated3-rotated3-rotated3-rotated1.jpg,val,val/not fractured/30-rotated3-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/31-rotated2-rotated1.jpg,val,val/not fractured/31-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/31-rotated3-rotated1-rotated1.jpg,val,val/not fractured/31-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/32-rotated1-rotated1-rotated2-rotated1.jpg,val,val/not fractured/32-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/32-rotated2-rotated2.jpg,val,val/not fractured/32-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/32-rotated3-rotated2-rotated2.jpg,val,val/not fractured/32-rotated3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/33-rotated1-rotated2-rotated2-rotated1.jpg,val,val/not fractured/33-rotated1-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/33-rotated2-rotated2-rotated3.jpg,val,val/not fractured/33-rotated2-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/33-rotated3-rotated3-rotated2-rotated1.jpg,val,val/not fractured/33-rotated3-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/34-rotated1-rotated3-rotated3-rotated1.jpg,val,val/not fractured/34-rotated1-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/34-rotated3.jpg,val,val/not fractured/34-rotated3.jpg,0,True,True
+test,test/not fractured/35-rotated1-rotated1.jpg,val,val/not fractured/35-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/35-rotated2-rotated1-rotated3.jpg,val,val/not fractured/35-rotated2-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/35-rotated3-rotated2-rotated1-rotated1.jpg,val,val/not fractured/35-rotated3-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/36-rotated1-rotated2-rotated1-rotated1.jpg,val,val/not fractured/36-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/36-rotated2-rotated2-rotated2.jpg,val,val/not fractured/36-rotated2-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/36-rotated3-rotated3-rotated1-rotated1.jpg,val,val/not fractured/36-rotated3-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/37-rotated1-rotated3-rotated1-rotated1.jpg,val,val/not fractured/37-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/37-rotated2-rotated3-rotated3.jpg,val,val/not fractured/37-rotated2-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/38-rotated2-rotated1-rotated2.jpg,val,val/not fractured/38-rotated2-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/38-rotated3-rotated1-rotated3.jpg,val,val/not fractured/38-rotated3-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/38.jpg,val,val/not fractured/38.jpg,0,True,True
+test,test/not fractured/39-rotated1-rotated2.jpg,val,val/not fractured/39-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/39-rotated2-rotated2-rotated1.jpg,val,val/not fractured/39-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/39-rotated3-rotated3.jpg,val,val/not fractured/39-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/4-rotated1-rotated1-rotated1-rotated1.jpg,val,val/not fractured/4-rotated1-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/4-rotated1-rotated2-rotated3.jpg,val,val/not fractured/4-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/4-rotated2-rotated1.jpg,val,val/not fractured/4-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/4-rotated2-rotated2-rotated2.jpg,val,val/not fractured/4-rotated2-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/4-rotated3-rotated1-rotated1-rotated1.jpg,val,val/not fractured/4-rotated3-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/4-rotated3-rotated3-rotated2-rotated1.jpg,val,val/not fractured/4-rotated3-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/4.png,val,val/not fractured/0.png,0,True,True
+test,test/not fractured/40-rotated1-rotated3.jpg,val,val/not fractured/40-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/40-rotated2-rotated3-rotated2-rotated1.jpg,val,val/not fractured/40-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/40-rotated3-rotated3-rotated3.jpg,val,val/not fractured/40-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/41-rotated2-rotated1-rotated1.jpg,val,val/not fractured/41-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/41-rotated3-rotated1-rotated2.jpg,val,val/not fractured/41-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/42-rotated1-rotated1-rotated3.jpg,val,val/not fractured/42-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/42-rotated2-rotated1-rotated3-rotated1.jpg,val,val/not fractured/42-rotated2-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/42-rotated3-rotated2-rotated3.jpg,val,val/not fractured/42-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/43-rotated1-rotated2-rotated3.jpg,val,val/not fractured/43-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/43-rotated2-rotated3-rotated1-rotated1.jpg,val,val/not fractured/43-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/43-rotated3-rotated3-rotated2.jpg,val,val/not fractured/43-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/44-rotated2-rotated1.jpg,val,val/not fractured/44-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/44-rotated3-rotated1-rotated1.jpg,val,val/not fractured/44-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/45-rotated1-rotated1-rotated2.jpg,val,val/not fractured/45-rotated1-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/45-rotated2-rotated1-rotated3.jpg,val,val/not fractured/45-rotated2-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/45-rotated3-rotated2-rotated2.jpg,val,val/not fractured/45-rotated3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/46-rotated1-rotated2-rotated2.jpg,val,val/not fractured/46-rotated1-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/46-rotated2-rotated3.jpg,val,val/not fractured/46-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/46-rotated3-rotated2-rotated3.jpg,val,val/not fractured/46-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/47-rotated1-rotated3-rotated3-rotated1.jpg,val,val/not fractured/47-rotated1-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/47-rotated3-rotated3-rotated3.jpg,val,val/not fractured/47-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/47-rotated3.jpg,val,val/not fractured/47-rotated3.jpg,0,True,True
+test,test/not fractured/48-rotated2-rotated1.jpg,val,val/not fractured/48-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/48-rotated3-rotated2-rotated1.jpg,val,val/not fractured/48-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/49-rotated1-rotated2-rotated1-rotated1.jpg,val,val/not fractured/49-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/49-rotated2-rotated2.jpg,val,val/not fractured/49-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/49-rotated3-rotated2-rotated1.jpg,val,val/not fractured/49-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/5-rotated1-rotated3-rotated1.jpg,val,val/not fractured/5-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/5-rotated2-rotated2-rotated1-rotated1.jpg,val,val/not fractured/5-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/5-rotated3-rotated1-rotated1-rotated1.jpg,val,val/not fractured/5-rotated3-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/5.png,val,val/not fractured/1.png,0,True,True
+test,test/not fractured/50-rotated1-rotated3-rotated2-rotated1.jpg,val,val/not fractured/50-rotated1-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/50-rotated2-rotated3-rotated1-rotated1.jpg,val,val/not fractured/50-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/50-rotated3-rotated3-rotated2.jpg,val,val/not fractured/50-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/51-rotated1-rotated3-rotated2-rotated1.jpg,val,val/not fractured/51-rotated1-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/51-rotated3-rotated1-rotated1.jpg,val,val/not fractured/51-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/52-rotated1-rotated1-rotated2-rotated1.jpg,val,val/not fractured/52-rotated1-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/52-rotated2-rotated1-rotated3.jpg,val,val/not fractured/52-rotated2-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/52-rotated3-rotated1-rotated3-rotated1.jpg,val,val/not fractured/52-rotated3-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/53-rotated1-rotated2-rotated2-rotated1.jpg,val,val/not fractured/53-rotated1-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/53-rotated2-rotated2-rotated3.jpg,val,val/not fractured/53-rotated2-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/53-rotated3-rotated3-rotated1-rotated1.jpg,val,val/not fractured/53-rotated3-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/54-rotated1-rotated3-rotated1-rotated1.jpg,val,val/not fractured/54-rotated1-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/54-rotated3.jpg,val,val/not fractured/54-rotated3.jpg,0,True,True
+test,test/not fractured/55-rotated1-rotated1.jpg,val,val/not fractured/55-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/55-rotated2-rotated1-rotated2.jpg,val,val/not fractured/55-rotated2-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/55-rotated3-rotated1-rotated2-rotated1.jpg,val,val/not fractured/55-rotated3-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/56-rotated1-rotated2-rotated1-rotated1.jpg,val,val/not fractured/56-rotated1-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/56-rotated2-rotated2-rotated2.jpg,val,val/not fractured/56-rotated2-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/56-rotated3-rotated3.jpg,val,val/not fractured/56-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/57-rotated1-rotated3.jpg,val,val/not fractured/57-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/57-rotated2-rotated3-rotated3-rotated1.jpg,val,val/not fractured/57-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/58-rotated2-rotated1-rotated1.jpg,val,val/not fractured/58-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/58-rotated3-rotated1-rotated2.jpg,val,val/not fractured/58-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/58.jpg,val,val/not fractured/58.jpg,0,True,True
+test,test/not fractured/59-rotated1-rotated2.jpg,val,val/not fractured/59-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/59-rotated2-rotated2-rotated1.jpg,val,val/not fractured/59-rotated2-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/59-rotated3-rotated2-rotated3.jpg,val,val/not fractured/59-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/6-rotated1-rotated2-rotated3.jpg,val,val/not fractured/6-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/6-rotated2-rotated1-rotated3-rotated1.jpg,val,val/not fractured/6-rotated2-rotated1-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/6-rotated3-rotated1-rotated2.jpg,val,val/not fractured/6-rotated3-rotated1-rotated2.jpg,0,True,True
+test,test/not fractured/6-rotated3-rotated3-rotated3.jpg,val,val/not fractured/6-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/6.jpg,val,val/not fractured/6.jpg,0,True,True
+test,test/not fractured/6.png,val,val/not fractured/3.png,0,True,True
+test,test/not fractured/60-rotated1-rotated2-rotated3.jpg,val,val/not fractured/60-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/60-rotated2-rotated3-rotated2-rotated1.jpg,val,val/not fractured/60-rotated2-rotated3-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/60-rotated3-rotated3-rotated3.jpg,val,val/not fractured/60-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/not fractured/61-rotated2.jpg,val,val/not fractured/61-rotated2.jpg,0,True,True
+test,test/not fractured/61-rotated3-rotated1-rotated1.jpg,val,val/not fractured/61-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/62-rotated1-rotated1-rotated3.jpg,val,val/not fractured/62-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/not fractured/62-rotated2-rotated2.jpg,val,val/not fractured/62-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/62-rotated3-rotated2-rotated2.jpg,val,val/not fractured/62-rotated3-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/63-rotated1-rotated2-rotated2.jpg,val,val/not fractured/63-rotated1-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/63-rotated2-rotated3-rotated1-rotated1.jpg,val,val/not fractured/63-rotated2-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/7-rotated1-rotated2-rotated3.jpg,val,val/not fractured/7-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/not fractured/7-rotated2-rotated2-rotated1-rotated1.jpg,val,val/not fractured/7-rotated2-rotated2-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/7-rotated3-rotated1-rotated1.jpg,val,val/not fractured/7-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/7-rotated3-rotated3-rotated2.jpg,val,val/not fractured/7-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/7.png,val,val/not fractured/0.png,0,True,True
+test,test/not fractured/8-rotated1-rotated2-rotated3-rotated1.jpg,val,val/not fractured/8-rotated1-rotated2-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/8-rotated2-rotated2.jpg,val,val/not fractured/8-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/8-rotated3-rotated1-rotated1.jpg,val,val/not fractured/8-rotated3-rotated1-rotated1.jpg,0,True,True
+test,test/not fractured/8-rotated3-rotated3-rotated3-rotated1.jpg,val,val/not fractured/8-rotated3-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/8.png,val,val/not fractured/3.png,0,True,True
+test,test/not fractured/9-rotated1-rotated2-rotated2.jpg,val,val/not fractured/9-rotated1-rotated2-rotated2.jpg,0,True,True
+test,test/not fractured/9-rotated2-rotated1-rotated2-rotated1.jpg,val,val/not fractured/9-rotated2-rotated1-rotated2-rotated1.jpg,0,True,True
+test,test/not fractured/9-rotated2-rotated3-rotated3-rotated1.jpg,val,val/not fractured/9-rotated2-rotated3-rotated3-rotated1.jpg,0,True,True
+test,test/not fractured/9-rotated3-rotated3-rotated2.jpg,val,val/not fractured/9-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/not fractured/9.png,val,val/not fractured/3.png,0,True,True
+test,test/not fractured/IMG0000013.jpg,val,val/not fractured/IMG0000013.jpg,0,True,True
+test,test/not fractured/IMG0000014.jpg,val,val/not fractured/IMG0000014.jpg,0,True,True
+test,test/not fractured/IMG0000181.jpg,val,val/not fractured/IMG0000181.jpg,0,True,True
+test,test/not fractured/IMG0000182.jpg,val,val/not fractured/IMG0000182.jpg,0,True,True
+test,test/not fractured/IMG0000183.jpg,val,val/not fractured/IMG0000183.jpg,0,True,True
+test,test/not fractured/IMG0000184.jpg,val,val/not fractured/IMG0000184.jpg,0,True,True
+test,test/not fractured/IMG0000185.jpg,val,val/not fractured/IMG0000185.jpg,0,True,True
+test,test/not fractured/IMG0000186.jpg,val,val/not fractured/IMG0000186.jpg,0,True,True
+test,test/not fractured/IMG0000187.jpg,val,val/not fractured/IMG0000187.jpg,0,True,True
+test,test/not fractured/IMG0000191.jpg,val,val/not fractured/IMG0000191.jpg,0,True,True
+test,test/not fractured/IMG0000192.jpg,val,val/not fractured/IMG0000192.jpg,0,True,True
+test,test/not fractured/IMG0000193.jpg,val,val/not fractured/IMG0000193.jpg,0,True,True
+test,test/not fractured/IMG0000194.jpg,val,val/not fractured/IMG0000194.jpg,0,True,True
+test,test/not fractured/IMG0000195.jpg,val,val/not fractured/IMG0000195.jpg,0,True,True
+test,test/not fractured/IMG0000196.jpg,val,val/not fractured/IMG0000196.jpg,0,True,True
+test,test/not fractured/IMG0000208.jpg,val,val/not fractured/IMG0000208.jpg,0,True,True
+test,test/not fractured/IMG0000209.jpg,val,val/not fractured/IMG0000209.jpg,0,True,True
+test,test/not fractured/IMG0000210.jpg,val,val/not fractured/IMG0000210.jpg,0,True,True
+test,test/not fractured/IMG0000244.jpg,val,val/not fractured/IMG0000244.jpg,0,True,True
+test,test/not fractured/IMG0000245.jpg,val,val/not fractured/IMG0000245.jpg,0,True,True
+test,test/not fractured/IMG0000246.jpg,val,val/not fractured/IMG0000246.jpg,0,True,True
+test,test/not fractured/IMG0000247.jpg,val,val/not fractured/IMG0000247.jpg,0,True,True
+test,test/not fractured/IMG0000248.jpg,val,val/not fractured/IMG0000248.jpg,0,True,True
+test,test/not fractured/IMG0000249.jpg,val,val/not fractured/IMG0000249.jpg,0,True,True
+test,test/not fractured/IMG0000505.jpg,val,val/not fractured/IMG0000505.jpg,0,True,True
+test,test/not fractured/IMG0000507.jpg,val,val/not fractured/IMG0000507.jpg,0,True,True
+test,test/not fractured/IMG0000508.jpg,val,val/not fractured/IMG0000508.jpg,0,True,True
+test,test/not fractured/IMG0000517.jpg,val,val/not fractured/IMG0000517.jpg,0,True,True
+test,test/not fractured/IMG0000518.jpg,val,val/not fractured/IMG0000518.jpg,0,True,True
+test,test/not fractured/IMG0003889.jpg,val,val/not fractured/IMG0003889.jpg,0,True,True
+test,test/not fractured/IMG0003895.jpg,val,val/not fractured/IMG0003895.jpg,0,True,True
+test,test/not fractured/IMG0003941.jpg,val,val/not fractured/IMG0003941.jpg,0,True,True
+test,test/not fractured/IMG0004178.jpg,val,val/not fractured/IMG0004178.jpg,0,True,True
+test,test/not fractured/IMG0004179.jpg,val,val/not fractured/IMG0004179.jpg,0,True,True
+test,test/not fractured/IMG0004307.jpg,val,val/not fractured/IMG0004307.jpg,0,True,True
+test,test/not fractured/IMG0004310.jpg,val,val/not fractured/IMG0004310.jpg,0,True,True
+test,test/not fractured/IMG0004314.jpg,val,val/not fractured/IMG0004314.jpg,0,True,True
+test,test/not fractured/IMG0004341.jpg,val,val/not fractured/IMG0004314.jpg,0,True,True
+test,test/not fractured/IMG0004346.jpg,val,val/not fractured/IMG0004310.jpg,0,True,True
+test,test/not fractured/IMG0004371.jpg,val,val/not fractured/IMG0004371.jpg,0,True,True
+test,test/not fractured/IMG0004372.jpg,val,val/not fractured/IMG0004372.jpg,0,True,True
+test,test/not fractured/IMG0004383.jpg,val,val/not fractured/IMG0004383.jpg,0,True,True
+test,test/not fractured/IMG0004388.jpg,val,val/not fractured/IMG0004388.jpg,0,True,True
+test,test/not fractured/IMG0004389.jpg,val,val/not fractured/IMG0004389.jpg,0,True,True
+test,test/fractured/0.png,val,val/fractured/0.png,0,True,True
+test,test/fractured/00004541.png,val,val/fractured/00004541.png,0,True,True
+test,test/fractured/000151.png,val,val/fractured/00004541.png,0,True,True
+test,test/fractured/000151594.png,val,val/fractured/000151594.png,0,True,True
+test,test/fractured/0001517989.png,val,val/fractured/00004541.png,0,True,True
+test,test/fractured/000151898.png,val,val/fractured/000151594.png,0,True,True
+test,test/fractured/000151899789.png,val,val/fractured/000151594.png,0,True,True
+test,test/fractured/0005156.png,val,val/fractured/000151594.png,0,True,True
+test,test/fractured/0010.png,val,val/fractured/0010.png,0,True,True
+test,test/fractured/0012.png,val,val/fractured/0010.png,0,True,True
+test,test/fractured/0013.png,val,val/fractured/0013.png,0,True,True
+test,test/fractured/0014.png,val,val/fractured/0014.png,0,True,True
+test,test/fractured/0015.png,val,val/fractured/0014.png,0,True,True
+test,test/fractured/00156.png,val,val/fractured/0013.png,0,True,True
+test,test/fractured/00233.png,val,val/fractured/0014.png,0,True,True
+test,test/fractured/002555.png,val,val/fractured/0010.png,0,True,True
+test,test/fractured/0045.png,val,val/fractured/0014.png,0,True,True
+test,test/fractured/00655154.png,val,val/fractured/00004541.png,0,True,True
+test,test/fractured/007.png,val,val/fractured/0013.png,0,True,True
+test,test/fractured/0085.png,val,val/fractured/0010.png,0,True,True
+test,test/fractured/0089.png,val,val/fractured/0013.png,0,True,True
+test,test/fractured/1-rotated3-rotated1-rotated1.jpg,val,val/fractured/1-rotated1-rotated1-rotated3.jpg,11,False,True
+test,test/fractured/1-rotated3-rotated2-rotated3 - Copy.jpg,val,val/fractured/1-rotated3-rotated2-rotated3.jpg,0,True,True
+test,test/fractured/1.png,val,val/fractured/1.png,0,True,True
+test,test/fractured/10.png,val,val/fractured/0010.png,0,True,True
+test,test/fractured/11.png,val,val/fractured/0013.png,0,True,True
+test,test/fractured/2.png,val,val/fractured/1.png,0,True,True
+test,test/fractured/3-rotated1-rotated1-rotated3 - Copy.jpg,val,val/fractured/3-rotated1-rotated1-rotated3.jpg,0,True,True
+test,test/fractured/3.png,val,val/fractured/3.png,0,True,True
+test,test/fractured/4-rotated2-rotated1 - Copy.jpg,val,val/fractured/4-rotated2-rotated1.jpg,0,True,True
+test,test/fractured/4-rotated2-rotated3-rotated3 - Copy.jpg,val,val/fractured/4-rotated1-rotated1-rotated3.jpg,11,False,True
+test,test/fractured/4.png,val,val/fractured/3.png,0,True,True
+test,test/fractured/5-rotated2 - Copy.jpg,val,val/fractured/5.jpg,1,False,True
+test,test/fractured/5-rotated2-rotated3-rotated2 - Copy.jpg,val,val/fractured/5-rotated2-rotated3-rotated2.jpg,0,True,True
+test,test/fractured/5.png,val,val/fractured/0.png,0,True,True
+test,test/fractured/6-rotated2-rotated3-rotated1 - Copy.jpg,val,val/fractured/6-rotated2-rotated1-rotated1.jpg,9,False,True
+test,test/fractured/6.png,val,val/fractured/0014.png,0,True,True
+test,test/fractured/7.png,val,val/fractured/0013.png,0,True,True
+test,test/fractured/79-rotated3-rotated1.jpg,val,val/fractured/79-rotated3-rotated1-rotated1.jpg,6,False,True
+test,test/fractured/79-rotated3-rotated3-rotated3.jpg,val,val/fractured/79-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/fractured/8-rotated3-rotated2-rotated1.jpg,val,val/fractured/8-rotated3-rotated3.jpg,8,False,True
+test,test/fractured/8.png,val,val/fractured/0014.png,0,True,True
+test,test/fractured/81-rotated1-rotated2-rotated3.jpg,val,val/fractured/81-rotated1-rotated2-rotated3.jpg,0,True,True
+test,test/fractured/82-rotated3-rotated3-rotated2.jpg,val,val/fractured/82-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/fractured/83-rotated1-rotated1-rotated1.jpg,val,val/fractured/83-rotated1-rotated2-rotated3.jpg,7,False,True
+test,test/fractured/83-rotated2-rotated1-rotated3.jpg,val,val/fractured/83-rotated1-rotated2-rotated3.jpg,1,False,True
+test,test/fractured/85-rotated1-rotated2-rotated2.jpg,val,val/fractured/85-rotated1-rotated2-rotated3.jpg,9,False,True
+test,test/fractured/86-rotated1-rotated3-rotated3.jpg,val,val/fractured/86-rotated1.jpg,9,False,True
+test,test/fractured/86-rotated2-rotated3.jpg,val,val/fractured/86-rotated2-rotated3.jpg,0,True,True
+test,test/fractured/86-rotated3-rotated2-rotated1.jpg,val,val/fractured/86-rotated3-rotated2-rotated2.jpg,0,True,True
+test,test/fractured/87-rotated3-rotated3-rotated2.jpg,val,val/fractured/87-rotated3-rotated3-rotated2.jpg,0,True,True
+test,test/fractured/89-rotated1-rotated1-rotated1.jpg,val,val/fractured/89-rotated1-rotated1-rotated1.jpg,0,True,True
+test,test/fractured/9-rotated2-rotated1.jpg,val,val/fractured/9-rotated2-rotated1.jpg,0,True,True
+test,test/fractured/9.png,val,val/fractured/0014.png,0,True,True
+test,test/fractured/92-rotated3-rotated3-rotated2.jpg,val,val/fractured/92-rotated3-rotated3-rotated3.jpg,0,True,True
+test,test/fractured/95-rotated3-rotated3-rotated2.jpg,val,val/fractured/95-rotated3-rotated3-rotated3.jpg,11,False,True
