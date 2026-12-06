@@ -11,9 +11,13 @@ from ..models.timm_backbones import get_model_input_size, get_model_normalizatio
 
 
 def build_transforms(size=224, mean=IMAGENET_DEFAULT_MEAN, std=IMAGENET_DEFAULT_STD):
-    """Light augmentation for training; plain resize and normalization for evaluation."""
+    """Light augmentation for training; plain resize and normalization for evaluation.
+
+    Resizing uses pixel-area interpolation: some originals are over 5,000 px, and bilinear
+    downscaling to 224 px would alias their fine detail, fracture lines included.
+    """
     def resize():
-        return A.Resize(size, size)
+        return A.Resize(size, size, interpolation=cv2.INTER_AREA)
 
     def normalize():
         return A.Normalize(mean=mean, std=std)

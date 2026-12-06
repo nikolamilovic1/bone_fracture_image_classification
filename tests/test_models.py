@@ -6,12 +6,13 @@ from omegaconf import OmegaConf
 from src.explain.heatmaps import gradcam_overlay
 from src.models.factory import make_model
 
-# (model name, input size). DINOv2 at 518 px is too slow for CI; it shares the ViT code path.
+# (model name, input size). Every model is trained at 224 px; DINOv2 resizes its position embeddings to it.
 MODELS = [
     ("custom_baseline", 64),
     ("resnet50", 64),
     ("efficientnet_b0", 64),
     ("vit_small_patch16_224", 224),
+    ("vit_base_patch14_dinov2", 224),
 ]
 
 

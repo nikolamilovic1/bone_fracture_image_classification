@@ -3,7 +3,7 @@ import pytest
 import torch
 from timm.data import IMAGENET_DEFAULT_MEAN, IMAGENET_DEFAULT_STD
 
-from src.data.transforms import model_transforms
+from src.data.transforms import build_transforms, model_transforms
 from src.models.timm_backbones import get_model_normalization
 
 
@@ -27,3 +27,13 @@ def test_the_eval_transform_applies_the_model_normalization():
     expected = (1 - torch.tensor(IMAGENET_DEFAULT_MEAN)) / torch.tensor(IMAGENET_DEFAULT_STD)
     assert torch.allclose(x[:, 0, 0], expected.float(), atol=1e-5)
 
+
+def test_downscaling_large_images_does_not_alias():
+    # One-pixel stripes average to mid-gray. Bilinear downscaling from 2000 px leaves moire (std about 0.29).
+    stripes = ((np.arange(2000) % 2) * 255).astype(np.uint8)[None, :, None].repeat(2000, 0).repeat(3, 2)
+    for transform in build_transforms(224, mean=(0, 0, 0), std=(1, 1, 1)):
+        transform.set_random_seed(0)
+        x = transform(image=stripes)["image"]
+        center = x[:, 40:-40, 40:-40]  # away from any black border a random affine adds
+        assert float(center.mean()) == pytest.approx(0.5, abs=0.02)
+        assert float(center.std()) < 0.1
