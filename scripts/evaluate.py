@@ -4,6 +4,9 @@
     python scripts/evaluate.py checkpoint_path=checkpoints/x.ckpt
     python scripts/evaluate.py checkpoint_path=old.ckpt model=vit_s16   # old checkpoints without a stored config
     python scripts/evaluate.py log_to_wandb=false
+    python scripts/evaluate.py data.split_manifest=data/split_groups.csv   # the group-aware test split
+
+Writes the metrics and one prediction per test image to evaluation_results/ (set eval_output_dir to change it).
 """
 import json
 import logging
@@ -19,6 +22,7 @@ import pandas as pd
 import torch
 from hydra.utils import to_absolute_path
 from omegaconf import DictConfig, open_dict
+from torch.utils.data import Subset
 
 from src.data.datamodule import XrayDataModule
 from src.systems.checkpoint import find_best_checkpoint, load_classifier
@@ -52,11 +56,21 @@ def make_test_logger(cfg, checkpoint_path, enabled=True):
     return logger
 
 
-def save_results(results: dict, output_dir="evaluation_results"):
+def dataset_items(dataset):
+    """(path, label) per image in loader order, or None for datasets without files (fake data)."""
+    if isinstance(dataset, Subset):
+        items = dataset_items(dataset.dataset)
+        return None if items is None else [items[i] for i in dataset.indices]
+    return getattr(dataset, "items", None)
+
+
+def save_results(results: dict, output_dir="evaluation_results", predictions=None):
     out = Path(output_dir)
-    out.mkdir(exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     (out / "test_results.json").write_text(json.dumps(results, indent=2))
     pd.DataFrame([results]).to_csv(out / "test_metrics.csv", index=False)
+    if predictions is not None:
+        predictions.to_csv(out / "test_predictions.csv", index=False)
     log.info("Results saved to %s", out)
 
 
@@ -89,7 +103,26 @@ def main(cfg: DictConfig):
     for name in KEY_METRICS:
         if f"test/{name}" in results:
             log.info("%-12s %.4f", name, results[f"test/{name}"])
-    save_results(results)
+
+    # One probability per image, for confidence intervals and figures. Paths are relative to the
+    # dataset root, so predictions made on Kaggle match a local copy of the dataset.
+    predictions = None
+    items = dataset_items(dm.test)
+    if items is not None:
+        probs = torch.cat(trainer.predict(module, dm.test_dataloader())).cpu().numpy()
+        root = Path(to_absolute_path(cfg.data.data_dir))
+        predictions = pd.DataFrame({
+            "path": [Path(os.path.relpath(path, root)).as_posix() for path, _ in items],
+            "label": [label for _, label in items],
+            "prob": probs,
+        })
+    results.update({
+        "model": model_cfg.name,
+        "checkpoint": checkpoint_path.name,
+        "split_manifest": cfg.data.get("split_manifest"),
+        "test_images": len(dm.test),
+    })
+    save_results(results, cfg.get("eval_output_dir") or "evaluation_results", predictions)
 
     if test_logger:
         summary = {

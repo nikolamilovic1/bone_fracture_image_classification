@@ -13,4 +13,5 @@ seed: 42
 
 # Used by scripts/evaluate.py
 checkpoint_path: null # default: the best checkpoint in checkpoints/
+eval_output_dir: evaluation_results
 log_to_wandb: true

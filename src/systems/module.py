@@ -144,6 +144,11 @@ class ClassifierModule(L.LightningModule):
     def test_step(self, batch, _):
         return self._shared_step(batch, "test")
 
+    def predict_step(self, batch, _):
+        """Fracture probability per image; the labels in the batch are ignored."""
+        x = batch[0] if isinstance(batch, (list, tuple)) else batch
+        return torch.sigmoid(self(x).float())
+
     def on_train_epoch_end(self):
         m = {k: v.float() for k, v in self.train_metrics.compute().items()}
         self.log_dict(m, prog_bar=False)
