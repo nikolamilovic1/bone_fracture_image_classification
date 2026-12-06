@@ -61,12 +61,17 @@ class WandbCheckpointUploader(Callback):
         self._upload(trainer)
 
 
+def monitor_mode(metric: str) -> str:
+    """'min' when lower is better (a loss), else 'max' (val/auroc, val/f1, ...)."""
+    return "min" if "loss" in metric else "max"
+
+
 def train(cfg: DictConfig) -> L.Trainer:
     torch.set_float32_matmul_precision("medium")
     L.seed_everything(cfg.seed, workers=True)
 
     monitor = cfg.train.early_stop_metric
-    mode = "max" if "auc" in monitor else "min"
+    mode = monitor_mode(monitor)
     callbacks = [
         EarlyStopping(monitor=monitor, mode=mode, patience=cfg.train.get("early_stop_patience", 10)),
         ModelCheckpoint(
