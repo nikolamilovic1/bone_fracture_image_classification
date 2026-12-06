@@ -8,7 +8,8 @@ from lightning.fabric.utilities.seed import pl_worker_init_function
 from torch.utils.data import DataLoader, Subset, TensorDataset, get_worker_info
 
 from ..models.timm_backbones import get_model_input_size
-from .dataset import FolderBinaryDataset, ImageListDataset, load_blacklist, read_split_manifest
+from .dataset import (FolderBinaryDataset, ImageListDataset, dataset_items, load_blacklist, read_manifest_groups,
+                      read_split_manifest)
 from .transforms import build_transforms, model_transforms
 
 log = logging.getLogger(__name__)
@@ -51,6 +52,7 @@ class XrayDataModule(L.LightningDataModule):
         super().__init__()
         self.cfg = cfg
         self.train = self.val = self.test = None
+        self.groups = {}  # absolute path -> group (X-ray) id, from the split manifest
 
     def model_name(self):
         model = self.cfg.get("model")
@@ -84,6 +86,7 @@ class XrayDataModule(L.LightningDataModule):
             # Group-aware split (scripts/make_group_split.py) instead of the published folders
             manifest = Path(to_absolute_path(manifest))
             splits = read_split_manifest(manifest, root)
+            self.groups = read_manifest_groups(manifest, root)
             skip = load_blacklist(blacklist, root) if blacklist else set()
             splits = {name: [item for item in items if item[0] not in skip] for name, items in splits.items()}
             if not (splits["train"] and splits["val"]):
@@ -99,6 +102,17 @@ class XrayDataModule(L.LightningDataModule):
         test_dir = root / "test"
         if test_dir.is_dir():
             self.test = limit(FolderBinaryDataset(test_dir, t_val, blacklist), data.sample_limit, seed)
+
+    def groups_of(self, dataset):
+        """Group (X-ray) id of each image, in loader order. Without a manifest, each image is its own group."""
+        items = dataset_items(dataset)
+        if items is None or not self.groups:
+            return list(range(len(dataset)))
+        return [self.groups[path] for path, _ in items]
+
+    @property
+    def val_groups(self):
+        return None if self.val is None else self.groups_of(self.val)
 
     def _loader(self, dataset, shuffle):
         workers = self.cfg.data.num_workers

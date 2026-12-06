@@ -11,7 +11,8 @@ from .module import ClassifierModule
 
 log = logging.getLogger(__name__)
 
-_VAL_AUROC = re.compile(r"val_auroc=(\d+(?:\.\d+)?)")
+# val_auroc_xray (per X-ray, the default since the group-aware split) or val_auroc (per image, older runs)
+_VAL_AUROC = re.compile(r"val_auroc(?:_xray)?=(\d+(?:\.\d+)?)")
 
 
 def checkpoint_score(path):

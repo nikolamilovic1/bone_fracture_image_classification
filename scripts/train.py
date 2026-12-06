@@ -70,21 +70,23 @@ def train(cfg: DictConfig) -> L.Trainer:
     torch.set_float32_matmul_precision("medium")
     L.seed_everything(cfg.seed, workers=True)
 
-    monitor = cfg.train.early_stop_metric
+    monitor = cfg.train.early_stop_metric  # val/auroc_xray by default: AUROC over X-rays, not images
     mode = monitor_mode(monitor)
     callbacks = [
-        EarlyStopping(monitor=monitor, mode=mode, patience=cfg.train.get("early_stop_patience", 10)),
         ModelCheckpoint(
             dirpath=cfg.train.get("checkpoint_dir", "checkpoints"),
-            # e.g. resnet50-epoch=07-val_auroc=0.952.ckpt. The metric name contains "/", which would
+            # e.g. resnet50-epoch=07-val_auroc_xray=0.952.ckpt. The metric name contains "/", which would
             # create sub-folders if Lightning inserted it, hence auto_insert_metric_name=False.
-            filename=f"{cfg.model.name}-" + "epoch={epoch:02d}-val_auroc={val/auroc:.3f}",
+            filename=f"{cfg.model.name}-epoch={{epoch:02d}}-{monitor.replace('/', '_')}={{{monitor}:.3f}}",
             auto_insert_metric_name=False,
             monitor=monitor,
             mode=mode,
             save_top_k=1,
         ),
     ]
+    patience = cfg.train.get("early_stop_patience")
+    if patience is not None:  # off by default: the one-cycle schedule should run to its end
+        callbacks.append(EarlyStopping(monitor=monitor, mode=mode, patience=patience))
     if use_wandb(cfg):
         callbacks.append(WandbCheckpointUploader())
 

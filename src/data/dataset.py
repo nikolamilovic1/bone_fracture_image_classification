@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from PIL import Image
-from torch.utils.data import Dataset
+from torch.utils.data import Dataset, Subset
 
 log = logging.getLogger(__name__)
 
@@ -72,6 +72,23 @@ def read_split_manifest(manifest_csv, dataset_root: Path) -> dict:
                      {CLASS_DIRS[k][0]: int(v) for k, v in rows.label.value_counts().sort_index().items()},
                      Path(manifest_csv).name)
     return splits
+
+
+def read_manifest_groups(manifest_csv, dataset_root: Path) -> dict:
+    """Absolute path -> group (X-ray) id, for the files of a manifest read with read_split_manifest."""
+    df = pd.read_csv(manifest_csv)
+    if "group" not in df.columns:
+        raise ValueError(f"{manifest_csv} has no group column")
+    root = Path(dataset_root)
+    return {str(root / rel): int(group) for rel, group in zip(df.path, df.group)}
+
+
+def dataset_items(dataset):
+    """(path, label) per image in loader order, or None for datasets without files (fake data)."""
+    if isinstance(dataset, Subset):
+        items = dataset_items(dataset.dataset)
+        return None if items is None else [items[i] for i in dataset.indices]
+    return getattr(dataset, "items", None)
 
 
 class ImageListDataset(Dataset):

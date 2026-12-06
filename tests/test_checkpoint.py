@@ -4,7 +4,8 @@ from src.systems.checkpoint import checkpoint_score, find_best_checkpoint
 
 
 def test_checkpoint_score_is_read_from_the_file_name():
-    assert checkpoint_score("resnet50-epoch=07-val_auroc=0.952.ckpt") == 0.952
+    assert checkpoint_score("resnet50-epoch=07-val_auroc_xray=0.912.ckpt") == 0.912  # per X-ray (current)
+    assert checkpoint_score("resnet50-epoch=07-val_auroc=0.952.ckpt") == 0.952  # per image (older runs)
     assert checkpoint_score("last.ckpt") is None
 
 

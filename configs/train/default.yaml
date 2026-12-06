@@ -1,7 +1,7 @@
 max_epochs: 30
 amp: true # mixed precision, used only on a GPU
-early_stop_metric: val/auroc
-early_stop_patience: 10
+early_stop_metric: val/auroc_xray # picks the checkpoint: AUROC over X-rays (mean probability per group), not images
+early_stop_patience: null # no early stopping: the one-cycle LR schedule runs to its end; set a number to stop early
 checkpoint_dir: checkpoints
 # lr, weight_decay moved to optimizer config
 # scheduler moved to separate scheduler config

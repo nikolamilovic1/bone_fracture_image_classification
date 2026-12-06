@@ -22,9 +22,9 @@ import pandas as pd
 import torch
 from hydra.utils import to_absolute_path
 from omegaconf import DictConfig, open_dict
-from torch.utils.data import Subset
 
 from src.data.datamodule import XrayDataModule
+from src.data.dataset import dataset_items
 from src.systems.checkpoint import find_best_checkpoint, load_classifier
 
 log = logging.getLogger(__name__)
@@ -54,14 +54,6 @@ def make_test_logger(cfg, checkpoint_path, enabled=True):
         "original_run_name": cfg.logger.run_name,
     })
     return logger
-
-
-def dataset_items(dataset):
-    """(path, label) per image in loader order, or None for datasets without files (fake data)."""
-    if isinstance(dataset, Subset):
-        items = dataset_items(dataset.dataset)
-        return None if items is None else [items[i] for i in dataset.indices]
-    return getattr(dataset, "items", None)
 
 
 def save_results(results: dict, output_dir="evaluation_results", predictions=None):

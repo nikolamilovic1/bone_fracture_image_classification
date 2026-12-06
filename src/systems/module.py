@@ -4,9 +4,26 @@ import torch.nn.functional as F
 import lightning as L
 import torchmetrics as tm
 from omegaconf import OmegaConf
+from torchmetrics.functional.classification import binary_auroc
 from typing import Dict, Any
 
 # --------------------------- Helpers ---------------------------
+
+def xray_auroc(probs: torch.Tensor, labels: torch.Tensor, groups: torch.Tensor) -> torch.Tensor:
+    """AUROC over X-rays rather than images: an X-ray's score is the mean probability over its images.
+
+    Most images are augmented copies of a few X-rays, so the image-level AUROC is decided by
+    the handful of X-rays with hundreds of copies; here every X-ray counts once.
+    """
+    _, inverse = torch.unique(groups, return_inverse=True)
+    n = int(inverse.max()) + 1
+    counts = torch.zeros(n, device=probs.device).index_add_(0, inverse, torch.ones_like(probs, dtype=torch.float))
+    mean_prob = torch.zeros(n, device=probs.device).index_add_(0, inverse, probs.float()) / counts
+    mean_label = torch.zeros(n, device=probs.device).index_add_(0, inverse, labels.float()) / counts
+    if not torch.all((mean_label == 0) | (mean_label == 1)):
+        raise ValueError("an X-ray (group) has images with both labels")
+    return binary_auroc(mean_prob, mean_label.long())
+
 
 def to_plain_dict(cfg) -> dict:
     """Config as plain Python types, so checkpoints load with torch.load(weights_only=True)."""
@@ -109,6 +126,8 @@ class ClassifierModule(L.LightningModule):
         self.val_metrics = self.train_metrics.clone(prefix="val/")
         self.test_metrics = self.train_metrics.clone(prefix="test/")
         self.train_metrics = self.train_metrics.clone(prefix="train/")
+        # Validation probabilities in loader order, for the per-X-ray AUROC at the end of the epoch
+        self._val_probs, self._val_labels = [], []
 
     def forward(self, x):
         logits = self.model(x)
@@ -131,6 +150,8 @@ class ClassifierModule(L.LightningModule):
             self.log("train/loss", loss.float(), prog_bar=True, on_step=False, on_epoch=True)
         elif stage == "val":
             self.val_metrics.update(probs.detach(), y.detach().int())
+            self._val_probs.append(probs.detach())
+            self._val_labels.append(y.detach())
             self.log("val/loss", loss.float(), prog_bar=True, on_step=False, on_epoch=True)
         elif stage == "test":
             self.test_metrics.update(probs.detach(), y.detach().int())
@@ -156,10 +177,22 @@ class ClassifierModule(L.LightningModule):
         self.log_dict(m, prog_bar=False)
         self.train_metrics.reset()
 
+    def on_validation_epoch_start(self):
+        self._val_probs, self._val_labels = [], []
+
     def on_validation_epoch_end(self):
         m = {k: v.float() for k, v in self.val_metrics.compute().items()}
+        groups = getattr(getattr(self.trainer, "datamodule", None), "val_groups", None)
+        if groups is not None and self._val_probs:
+            probs = torch.cat(self._val_probs)
+            if len(probs) == len(groups):
+                groups = torch.as_tensor(groups, device=probs.device)
+                m["val/auroc_xray"] = xray_auroc(probs, torch.cat(self._val_labels), groups).float()
+            elif not self.trainer.sanity_checking:  # the sanity check sees only a few batches
+                raise RuntimeError(f"{len(probs)} validation predictions for {len(groups)} images")
         self.log_dict(m, prog_bar=True)
         self.val_metrics.reset()
+        self._val_probs, self._val_labels = [], []
     
     def on_test_epoch_end(self):
         m = {k: v.float() for k, v in self.test_metrics.compute().items()}
