@@ -119,7 +119,9 @@ class ClassifierModule(L.LightningModule):
     def _shared_step(self, batch, stage: str):
         x, y = batch
         y = y.float()  # BCE expects float targets
-        logits = self(x)
+        # float32: under mixed precision the logits are float16, whose sigmoid rounds every logit
+        # above about 8.3 to exactly 1.0, so confident predictions would tie in the AUROC
+        logits = self(x).float()
         loss = self.loss_fn(logits, y)
 
         probs = torch.sigmoid(logits)

@@ -4,11 +4,12 @@ from pathlib import Path
 import lightning as L
 import torch
 from hydra.utils import to_absolute_path
-from torch.utils.data import DataLoader, Subset, TensorDataset
+from lightning.fabric.utilities.seed import pl_worker_init_function
+from torch.utils.data import DataLoader, Subset, TensorDataset, get_worker_info
 
 from ..models.timm_backbones import get_model_input_size
 from .dataset import FolderBinaryDataset, ImageListDataset, load_blacklist, read_split_manifest
-from .transforms import build_transforms
+from .transforms import build_transforms, model_transforms
 
 log = logging.getLogger(__name__)
 
@@ -28,17 +29,36 @@ def limit(dataset, n, seed):
     return Subset(dataset, idx.tolist())
 
 
+def seed_worker(worker_id):
+    """Seed a DataLoader worker, its augmentations included.
+
+    albumentations keeps its own random generators, which Lightning's worker seeding doesn't
+    touch. Forked workers would all start from the same copy, so every worker would apply the
+    same sequence of random augmentations, and two runs with the same seed would differ.
+    """
+    pl_worker_init_function(worker_id)  # torch, numpy and random, as Lightning does by default
+    info = get_worker_info()
+    dataset = info.dataset
+    while isinstance(dataset, Subset):
+        dataset = dataset.dataset
+    transform = getattr(dataset, "transform", None)
+    if hasattr(transform, "set_random_seed"):
+        transform.set_random_seed(info.seed % 2**32)  # differs per worker; reproducible from the global seed
+
+
 class XrayDataModule(L.LightningDataModule):
     def __init__(self, cfg):
         super().__init__()
         self.cfg = cfg
         self.train = self.val = self.test = None
 
-    def input_size(self) -> int:
+    def model_name(self):
         model = self.cfg.get("model")
-        if model is not None and model.get("name"):
-            return get_model_input_size(model.name)
-        return self.cfg.data.img_size
+        return model.name if model is not None and model.get("name") else None
+
+    def input_size(self) -> int:
+        name = self.model_name()
+        return get_model_input_size(name) if name else self.cfg.data.img_size
 
     def setup(self, stage=None):
         size = self.input_size()
@@ -50,17 +70,20 @@ class XrayDataModule(L.LightningDataModule):
             self.train, self.val, self.test = fake_split(n, size), fake_split(n // 4, size), fake_split(n // 8, size)
             return
 
-        t_train, t_val = build_transforms(size)
+        seed = self.cfg.get("seed", 42)
+        name = self.model_name()
+        t_train, t_val = model_transforms(name) if name else build_transforms(size)
+        t_train.set_random_seed(seed)  # reproducible augmentation without workers; workers reseed in seed_worker
         root = Path(to_absolute_path(data.data_dir))
         blacklist = BLACKLIST_CSV if BLACKLIST_CSV.exists() else None
         if blacklist is None:
             log.warning("No corrupted-image blacklist; create one with: python scripts/find_corrupted_images.py")
-        seed = self.cfg.get("seed", 42)
 
         manifest = data.get("split_manifest")
         if manifest:
             # Group-aware split (scripts/make_group_split.py) instead of the published folders
-            splits = read_split_manifest(Path(to_absolute_path(manifest)), root)
+            manifest = Path(to_absolute_path(manifest))
+            splits = read_split_manifest(manifest, root)
             skip = load_blacklist(blacklist, root) if blacklist else set()
             splits = {name: [item for item in items if item[0] not in skip] for name, items in splits.items()}
             if not (splits["train"] and splits["val"]):
@@ -86,6 +109,7 @@ class XrayDataModule(L.LightningDataModule):
             num_workers=workers,
             pin_memory=torch.cuda.is_available(),
             persistent_workers=workers > 0,
+            worker_init_fn=seed_worker if workers > 0 else None,
         )
 
     def train_dataloader(self):

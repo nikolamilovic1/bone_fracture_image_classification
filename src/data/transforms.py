@@ -5,12 +5,21 @@ os.environ.setdefault("NO_ALBUMENTATIONS_UPDATE", "1")  # no version check over 
 import albumentations as A
 import cv2
 from albumentations.pytorch.transforms import ToTensorV2
+from timm.data import IMAGENET_DEFAULT_MEAN, IMAGENET_DEFAULT_STD
+
+from ..models.timm_backbones import get_model_input_size, get_model_normalization
 
 
-def build_transforms(size=224):
-    """Light augmentation for training; plain resize and ImageNet normalization for evaluation."""
+def build_transforms(size=224, mean=IMAGENET_DEFAULT_MEAN, std=IMAGENET_DEFAULT_STD):
+    """Light augmentation for training; plain resize and normalization for evaluation."""
+    def resize():
+        return A.Resize(size, size)
+
+    def normalize():
+        return A.Normalize(mean=mean, std=std)
+
     t_train = A.Compose([
-        A.Resize(size, size),
+        resize(),
         A.HorizontalFlip(p=0.5),
         A.Affine(
             translate_percent=(-0.02, 0.02),
@@ -20,8 +29,13 @@ def build_transforms(size=224):
             p=0.5,
         ),
         A.RandomBrightnessContrast(brightness_limit=0.05, contrast_limit=0.05, p=0.3),
-        A.Normalize(),
+        normalize(),
         ToTensorV2(),
     ])
-    t_val = A.Compose([A.Resize(size, size), A.Normalize(), ToTensorV2()])
+    t_val = A.Compose([resize(), normalize(), ToTensorV2()])
     return t_train, t_val
+
+
+def model_transforms(model_name):
+    """(train, eval) transforms with the input size and normalization the model expects."""
+    return build_transforms(get_model_input_size(model_name), *get_model_normalization(model_name))

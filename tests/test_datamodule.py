@@ -97,3 +97,26 @@ def test_an_unknown_split_name_is_an_error(dataset_root, tmp_path):
     with pytest.raises(ValueError, match="unknown split"):
         XrayDataModule(make_cfg(dataset_root, manifest)).setup()
 
+
+
+def test_dataloader_workers_get_different_augmentations_and_runs_repeat(tmp_path):
+    # albumentations' generators are copied into every worker; seed_worker gives each its own seed
+    import lightning as L
+    import torch
+
+    from src.data.dataset import ImageListDataset
+    from src.data.transforms import build_transforms
+
+    path = tmp_path / "img.png"
+    Image.fromarray((np.indices((48, 48)).sum(0) * 5 % 256).astype(np.uint8)).save(path)
+    cfg = OmegaConf.create({"seed": 0, "data": {"batch_size": 1, "num_workers": 2}})
+
+    def run():
+        L.seed_everything(0, workers=True, verbose=False)
+        dataset = ImageListDataset([(str(path), 1)] * 16, build_transforms(32)[0])  # the same image 16 times
+        return [x for x, _ in XrayDataModule(cfg)._loader(dataset, shuffle=False)]
+
+    first, second = run(), run()
+    assert all(torch.equal(a, b) for a, b in zip(first, second))  # reproducible from the seed
+    differ = [not torch.equal(a, b) for a, b in zip(first[0::2], first[1::2])]  # worker 0 vs worker 1
+    assert sum(differ) >= 4

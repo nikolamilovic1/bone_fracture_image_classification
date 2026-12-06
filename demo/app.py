@@ -23,9 +23,8 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))  # makes `src` importable without installing
 
 from src.data.dataset import FolderBinaryDataset
-from src.data.transforms import build_transforms
+from src.data.transforms import model_transforms
 from src.explain.heatmaps import gradcam_overlay
-from src.models.timm_backbones import get_model_input_size
 from src.systems.checkpoint import find_best_checkpoint, load_classifier
 
 log = logging.getLogger("demo")
@@ -79,7 +78,7 @@ class FractureClassifier:
         module, model_cfg = load_classifier(checkpoint, fallback_model_name=fallback_model)
         self.model = module.model.to(self.device).eval()
         self.model_name = model_cfg.name
-        _, self.transform = build_transforms(get_model_input_size(self.model_name))
+        _, self.transform = model_transforms(self.model_name)
         log.info("Loaded %s (%s) on %s", Path(checkpoint).name, self.model_name, self.device)
 
     def predict(self, image):

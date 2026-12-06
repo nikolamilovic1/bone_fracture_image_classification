@@ -1,4 +1,6 @@
-import timm, torch.nn as nn
+import timm
+import torch.nn as nn
+from timm.data import IMAGENET_DEFAULT_MEAN, IMAGENET_DEFAULT_STD
 
 def get_model_input_size(name: str) -> int:
     """Get the expected input size for a model"""
@@ -15,6 +17,19 @@ def get_model_input_size(name: str) -> int:
     else:
         # Default fallback
         return 224
+
+def get_model_normalization(name: str):
+    """(mean, std) the pretrained weights were trained with; ImageNet statistics for the custom CNN.
+
+    Most timm weights use ImageNet statistics, but not all: the default ViT-S/16 weights
+    (augreg_in21k_ft_in1k) expect mean = std = 0.5.
+    """
+    if name != "custom_baseline":
+        cfg = timm.models.get_pretrained_cfg(name)  # the weights timm.create_model(name, pretrained=True) loads
+        if cfg is not None and cfg.mean and cfg.std:
+            return tuple(cfg.mean), tuple(cfg.std)
+    return tuple(IMAGENET_DEFAULT_MEAN), tuple(IMAGENET_DEFAULT_STD)
+
 
 def make_timm_model(name: str, num_classes: int = 1, pretrained: bool = True) -> nn.Module:
     # Works for ResNet, EfficientNet, ViT, and DINOv2 variants available in timm
