@@ -12,6 +12,7 @@ IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff"}
 
 # Label -> accepted folder names. The Kaggle dataset names the negative class "not fractured" (with a space).
 CLASS_DIRS = {0: ("not fractured", "not_fractured"), 1: ("fractured",)}
+SPLITS = ("train", "val", "test")
 
 
 def find_class_dir(split_dir: Path, names) -> Path:
@@ -32,17 +33,73 @@ def load_blacklist(blacklist_csv, dataset_root: Path) -> set:
     return paths
 
 
-class FolderBinaryDataset(Dataset):
+def read_split_manifest(manifest_csv, dataset_root: Path) -> dict:
+    """Split -> [(absolute path, label)] from a manifest CSV with columns path, label, split (and optionally group).
+
+    Paths in the manifest are relative to the dataset root, so the same file works locally and on Kaggle.
+    Fails loudly on files that are missing under the root and on groups that span more than one split.
+    """
+    df = pd.read_csv(manifest_csv)
+    missing_cols = {"path", "label", "split"} - set(df.columns)
+    if missing_cols:
+        raise ValueError(f"{manifest_csv} lacks the column(s): {', '.join(sorted(missing_cols))}")
+    unknown = set(df.split) - set(SPLITS)
+    if unknown:
+        raise ValueError(f"{manifest_csv} has unknown split names: {', '.join(sorted(map(str, unknown)))}")
+    if not set(df.label) <= {0, 1}:
+        raise ValueError(f"{manifest_csv}: labels must be 0 (not fractured) or 1 (fractured)")
+    if df.path.duplicated().any():
+        raise ValueError(f"{manifest_csv} lists a file more than once, e.g. {df.path[df.path.duplicated()].iloc[0]}")
+    if "group" in df.columns:
+        leaking = df.groupby("group").split.nunique()
+        leaking = leaking[leaking > 1]
+        if len(leaking):
+            raise ValueError(f"{manifest_csv}: {len(leaking)} group(s) span more than one split, e.g. {leaking.index[0]}")
+
+    root = Path(dataset_root)
+    missing = [rel for rel in df.path if not (root / rel).is_file()]
+    if missing:
+        raise FileNotFoundError(
+            f"{len(missing)} of {len(df)} files in {manifest_csv} are missing under {root}, e.g. {missing[0]}. "
+            "Is data.data_dir the folder that holds train/, val/ and test/?"
+        )
+    splits = {}
+    for split in SPLITS:
+        rows = df[df.split == split]
+        splits[split] = [(str(root / rel), int(label)) for rel, label in zip(rows.path, rows.label)]
+        if len(rows):
+            log.info("%s: %d images %s (from %s)", split, len(rows),
+                     {CLASS_DIRS[k][0]: int(v) for k, v in rows.label.value_counts().sort_index().items()},
+                     Path(manifest_csv).name)
+    return splits
+
+
+class ImageListDataset(Dataset):
+    """Images given as (path, label) pairs."""
+
+    def __init__(self, items, transform):
+        self.items = list(items)
+        self.transform = transform
+
+    def __len__(self):
+        return len(self.items)
+
+    def __getitem__(self, i):
+        path, label = self.items[i]
+        image = np.array(Image.open(path).convert("RGB"))
+        return self.transform(image=image)["image"], float(label)
+
+
+class FolderBinaryDataset(ImageListDataset):
     """Images from <split>/fractured (label 1) and <split>/not fractured (label 0), minus blacklisted files."""
 
     def __init__(self, root, transform, blacklist_csv=None):
-        self.transform = transform
         split_dir = Path(root)
         blacklist = set()
         if blacklist_csv and Path(blacklist_csv).exists():
             blacklist = load_blacklist(blacklist_csv, split_dir.parent)
 
-        self.items = []
+        items = []
         counts = {}
         for label, names in CLASS_DIRS.items():
             class_dir = find_class_dir(split_dir, names)
@@ -56,13 +113,6 @@ class FolderBinaryDataset(Dataset):
             if not found:
                 raise ValueError(f"No images found in {class_dir}")
             counts[class_dir.name] = len(found)
-            self.items.extend(found)
-        log.info("%s: %d images %s", split_dir.name, len(self.items), counts)
-
-    def __len__(self):
-        return len(self.items)
-
-    def __getitem__(self, i):
-        path, label = self.items[i]
-        image = np.array(Image.open(path).convert("RGB"))
-        return self.transform(image=image)["image"], float(label)
+            items.extend(found)
+        log.info("%s: %d images %s", split_dir.name, len(items), counts)
+        super().__init__(items, transform)

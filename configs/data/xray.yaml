@@ -1,4 +1,5 @@
 data_dir: data/Bone_Fracture_Binary_Classification/Bone_Fracture_Binary_Classification # point to your Kaggle dataset root
+split_manifest: null # e.g. data/split_groups.csv: a group-aware split instead of the published train/val/test folders
 use_fake: false # set true for smoke runs
 img_size: 224 # Fallback - models will use their specific input sizes automatically
 batch_size: 8

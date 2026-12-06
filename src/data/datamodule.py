@@ -7,7 +7,7 @@ from hydra.utils import to_absolute_path
 from torch.utils.data import DataLoader, Subset, TensorDataset
 
 from ..models.timm_backbones import get_model_input_size
-from .dataset import FolderBinaryDataset
+from .dataset import FolderBinaryDataset, ImageListDataset, load_blacklist, read_split_manifest
 from .transforms import build_transforms
 
 log = logging.getLogger(__name__)
@@ -56,6 +56,21 @@ class XrayDataModule(L.LightningDataModule):
         if blacklist is None:
             log.warning("No corrupted-image blacklist; create one with: python scripts/find_corrupted_images.py")
         seed = self.cfg.get("seed", 42)
+
+        manifest = data.get("split_manifest")
+        if manifest:
+            # Group-aware split (scripts/make_group_split.py) instead of the published folders
+            splits = read_split_manifest(Path(to_absolute_path(manifest)), root)
+            skip = load_blacklist(blacklist, root) if blacklist else set()
+            splits = {name: [item for item in items if item[0] not in skip] for name, items in splits.items()}
+            if not (splits["train"] and splits["val"]):
+                raise ValueError(f"{manifest} needs images in both the train and the val split")
+            self.train = limit(ImageListDataset(splits["train"], t_train), data.sample_limit, seed)
+            self.val = limit(ImageListDataset(splits["val"], t_val), data.sample_limit, seed)
+            if splits["test"]:
+                self.test = limit(ImageListDataset(splits["test"], t_val), data.sample_limit, seed)
+            return
+
         self.train = limit(FolderBinaryDataset(root / "train", t_train, blacklist), data.sample_limit, seed)
         self.val = limit(FolderBinaryDataset(root / "val", t_val, blacklist), data.sample_limit, seed)
         test_dir = root / "test"
