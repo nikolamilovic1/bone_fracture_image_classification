@@ -86,7 +86,8 @@ def summarize(run_dir, manifest, n_bootstrap):
         if logged is not None and abs(logged - computed[name]) > 2e-3 and not (name == "mcc" and one_class):
             raise ValueError(f"{run_dir.name}: {name} from predictions ({computed[name]:.4f}) "
                              f"differs from the logged value ({logged:.4f})")
-        row[name] = logged if logged is not None else computed[name]
+        # Torchmetrics returns a tiny nonzero MCC when every prediction is one class; MCC is then 0 by convention
+        row[name] = computed[name] if logged is None or (name == "mcc" and one_class) else logged
 
     if result.get("split_manifest") and manifest is not None:
         groups = pred.path.map(manifest.set_index("path").group)

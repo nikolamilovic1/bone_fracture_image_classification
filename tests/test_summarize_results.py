@@ -31,3 +31,21 @@ def test_the_bootstrap_resamples_whole_groups():
     # Resampling groups gives only these AUROCs; resampling single images would give others, e.g. 2/3
     assert set(np.round(boot.auroc, 6)) <= {0.0, 0.5, 0.75, 1.0}
     assert boot.auroc.min() < 1.0 == boot.auroc.max()
+
+
+def test_mcc_is_zero_when_every_prediction_is_one_class(tmp_path):
+    # Torchmetrics then returns a tiny nonzero MCC; the table must show the conventional 0
+    import json
+
+    import pandas as pd
+
+    from scripts.summarize_results import summarize
+
+    run = tmp_path / "run"
+    run.mkdir()
+    pd.DataFrame({"path": list("abcd"), "label": [0, 1, 0, 1], "prob": [0.9, 0.8, 0.7, 0.95]}).to_csv(
+        run / "test_predictions.csv", index=False)
+    (run / "test_results.json").write_text(json.dumps({"test/mcc": 0.0244, "test/recall": 1.0}))
+    row = summarize(run, manifest=None, n_bootstrap=10)
+    assert row["mcc"] == 0
+    assert row["recall"] == 1.0
