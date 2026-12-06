@@ -3,9 +3,14 @@
 
     python scripts/find_duplicates.py      # writes data/duplicates.csv
     python scripts/make_figures.py --checkpoint path/to/model.ckpt [--model vit_base_patch14_dinov2]
+    python scripts/make_figures.py --checkpoint model.ckpt --split-manifest data/split_groups.csv \
+        [--predictions results/<run>/test_predictions.csv]
 
 Writes docs/dataset_samples.png, docs/data_leakage.png, docs/duplicate_pairs.png and
-docs/gradcam_examples.png. Test-set predictions are cached in evaluation_results/.
+docs/gradcam_examples.png. The Grad-CAM examples come from the published test folder, or with
+--split-manifest from that split's test images, which a model trained on it has never seen.
+--predictions reuses the probabilities scripts/evaluate.py saved; otherwise test-set predictions
+are computed and cached in evaluation_results/.
 """
 import argparse
 import logging
@@ -24,10 +29,9 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # makes `src` importable without installing
 
-from src.data.dataset import FolderBinaryDataset
-from src.data.transforms import build_transforms
+from src.data.dataset import FolderBinaryDataset, read_split_manifest
+from src.data.transforms import model_transforms
 from src.explain.heatmaps import gradcam_overlay
-from src.models.timm_backbones import get_model_input_size
 from src.systems.checkpoint import load_classifier
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -155,9 +159,11 @@ def gradcam_examples(model, model_name, preds, transform, device, out, seed=11):
     preds = preds.assign(pred=(preds.prob >= 0.5).astype(int))
     correct = preds[preds.pred == preds.label]
     wrong = preds[preds.pred != preds.label]
+    confident_fracture = correct[(correct.label == 1) & (correct.prob > 0.9)]
+    confident_normal = correct[(correct.label == 0) & (correct.prob < 0.1)]
     picks = pd.concat([
-        correct[(correct.label == 1) & (correct.prob > 0.9)].sample(3, random_state=seed),
-        correct[(correct.label == 0) & (correct.prob < 0.1)].sample(2, random_state=seed),
+        confident_fracture.sample(min(3, len(confident_fracture)), random_state=seed),
+        confident_normal.sample(min(2, len(confident_normal)), random_state=seed),
         wrong.assign(conf=(wrong.prob - 0.5).abs()).nlargest(1, "conf"),
     ]).head(6)
 
@@ -187,6 +193,8 @@ def main():
     parser.add_argument("--checkpoint", required=True)
     parser.add_argument("--model", help="model name for checkpoints that don't store it")
     parser.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
+    parser.add_argument("--split-manifest", type=Path, help="take the Grad-CAM test images from this split")
+    parser.add_argument("--predictions", type=Path, help="test_predictions.csv from scripts/evaluate.py")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     DOCS.mkdir(exist_ok=True)
@@ -204,9 +212,19 @@ def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     module, model_cfg = load_classifier(args.checkpoint, fallback_model_name=args.model)
     model = module.model.to(device).eval()
-    _, transform = build_transforms(get_model_input_size(model_cfg.name))
-    cache = REPO_ROOT / "evaluation_results" / f"test_predictions_{Path(args.checkpoint).stem}.csv"
-    preds = predict(model, test_items, transform, device, cache)
+    _, transform = model_transforms(model_cfg.name)
+    if args.split_manifest:
+        test_items = read_split_manifest(args.split_manifest, args.data_dir)["test"]
+    if args.predictions:  # probabilities saved by scripts/evaluate.py, paths relative to the dataset root
+        preds = pd.read_csv(args.predictions)
+        preds["path"] = [str(args.data_dir / rel) for rel in preds.path]
+        unknown = set(preds.path) - {path for path, _ in test_items}
+        if unknown:
+            raise ValueError(f"{len(unknown)} predicted images are not in the test split, e.g. {sorted(unknown)[0]}")
+    else:
+        split = f"_{args.split_manifest.stem}" if args.split_manifest else ""
+        cache = REPO_ROOT / "evaluation_results" / f"test_predictions_{Path(args.checkpoint).stem}{split}.csv"
+        preds = predict(model, test_items, transform, device, cache)
     gradcam_examples(model, model_cfg.name, preds, transform, device, DOCS / "gradcam_examples.png")
     log.info("Figures written to %s", DOCS)
     return 0
