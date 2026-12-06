@@ -108,7 +108,7 @@ python scripts/train.py loss=focal optimizer=sgd train.max_epochs=50
 python scripts/train.py data.split_manifest=data/split_groups.csv   # the group-aware split
 ```
 
-To train all five models on free Kaggle GPUs, run [`notebooks/kaggle_train.ipynb`](notebooks/kaggle_train.ipynb) (steps in [notebooks/README.md](notebooks/README.md)). Each run saves its best checkpoint as `checkpoints/<model>-epoch=NN-val_auroc=0.xxx.ckpt`, together with the config it was trained with. Metrics go to W&B when `WANDB_API_KEY` is set, and to CSV files in `logs/` otherwise.
+To train all five models on a free GPU, open [`notebooks/train_all_models.ipynb`](notebooks/train_all_models.ipynb) in [Colab](https://colab.research.google.com/github/nikolamilovic1/bone_fracture_image_classification/blob/main/notebooks/train_all_models.ipynb) or on Kaggle (steps in [notebooks/README.md](notebooks/README.md)). Each run saves its best checkpoint as `checkpoints/<model>-epoch=NN-val_auroc=0.xxx.ckpt`, together with the config it was trained with. Metrics go to W&B when `WANDB_API_KEY` is set, and to CSV files in `logs/` otherwise.
 
 ## Evaluate on the test set
 
@@ -158,6 +158,6 @@ scripts/     training, evaluation, data checks, group-aware split, results table
 data/        split manifest, duplicate report, corrupted-image blacklist
 demo/        Gradio app
 docs/        figures used in this README
-notebooks/   Kaggle training, exploratory data analysis
+notebooks/   training on Colab or Kaggle, exploratory data analysis
 tests/       pytest suite
 ```

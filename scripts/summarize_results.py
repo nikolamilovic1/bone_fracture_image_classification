@@ -4,7 +4,7 @@
     python scripts/summarize_results.py path/to/results [--manifest data/split_groups.csv]
 
 Expects one folder per run, each with test_results.json and test_predictions.csv (what
-notebooks/kaggle_train.ipynb produces). Most test images are augmented copies of a few dozen
+notebooks/train_all_models.ipynb produces). Most test images are augmented copies of a few dozen
 X-rays, so images are not independent samples: the 95% intervals come from a bootstrap that
 resamples whole groups (distinct X-rays) from the split manifest, not single images.
 Also reports AUROC per X-ray: the mean probability over a group's images, one score per group.
