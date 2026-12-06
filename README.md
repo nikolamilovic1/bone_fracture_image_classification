@@ -8,8 +8,9 @@ A binary classifier (fracture / no fracture) for X-rays of several body regions.
 
 ```mermaid
 flowchart LR
-    D["Kaggle X-rays<br/>train / val / test"] --> B["Skip 18 corrupted<br/>images"]
-    B --> A["Resize and light<br/>augmentation"]
+    D["Kaggle X-rays<br/>10,581 files"] --> B["Skip 18 corrupted<br/>images"]
+    B --> S["Group each X-ray with its copies<br/>610 groups, split 80/10/10"]
+    S --> A["Resize and light<br/>augmentation"]
     A --> M{"Model<br/>(Hydra config)"}
     M --> M1["Custom CNN"]
     M --> M2["ResNet50<br/>EfficientNet-B0"]
@@ -25,7 +26,7 @@ flowchart LR
 - **Five models behind one config switch:** a custom depthwise-separable CNN, ResNet50, EfficientNet-B0, ViT-S/16 and DINOv2 ViT-B/14 (via timm).
 - **Training:** PyTorch Lightning with Hydra configs for model, loss, optimizer and scheduler, plus early stopping and checkpointing on validation AUROC.
 - **Metrics for a medical task:** AUROC, AUPRC, MCC, recall (sensitivity) and specificity, besides accuracy and F1.
-- **Data audit:** the published validation and test splits turned out to be almost entirely copies of training images (see [Data quality](#data-quality-the-published-split-leaks)). A scan also found 18 truncated images, which the loader skips.
+- **Data audit and a leak-free split:** the published validation and test splits turned out to be almost entirely copies of training images, and the 10,563 readable files come from only about 610 distinct X-rays. A [group-aware split](#a-group-aware-split) keeps each X-ray and all its copies in one split (see [Data quality](#data-quality-the-published-split-leaks)). A scan also found 18 truncated images, which the loader skips.
 - **Explainability:** Grad-CAM heatmaps for every model family, including the transformers (see [Explainability](#explainability)).
 - **Tooling:** a Gradio demo, optional Weights & Biases tracking, a Dockerfile, and tests that run in CI on a CPU.
 
@@ -66,7 +67,29 @@ Before trusting any score, I checked whether the splits overlap (`python scripts
 
 ![Test images next to their copies in the training set](docs/duplicate_pairs.png)
 
-So any score on this split mostly measures memorization. That explains the validation AUROC of 0.997–0.999 that earlier runs reached within about ten epochs. The next step is a group-aware split, in which an image and all its copies fall into the same split, and retraining on it. Results will be reported on that split.
+So any score on this split mostly measures memorization. That explains the validation AUROC of 0.997–0.999 that earlier runs reached within about ten epochs. A group-aware split, in which an image and all its copies fall into the same split, fixes this ([next section](#a-group-aware-split)), and results are reported on it.
+
+## A group-aware split
+
+The copies go deeper than identical files. Most file names look like `12-rotated1-rotated3.jpg`: the dataset was built by rotating and cropping X-rays over and over. About 100 X-rays account for 91% of the files, with roughly 80 augmented copies each. `python scripts/make_group_split.py` puts every image into one group with all its copies. Two images are linked when any of these checks says they are copies:
+
+| Images are linked if they are | Groups |
+| --- | ---: |
+| (each readable file on its own) | 10,563 |
+| identical files (MD5) | 3,883 |
+| + flipped or rotated copies (perceptual hash, confirmed by pixel correlation) | 3,227 |
+| + in the same augmentation chain (`12-rotated…` files of one class) | 648 |
+| + copies under different names (DINOv2 nearest neighbours, confirmed by SIFT keypoint matching and pixel correlation after alignment) | 610 |
+
+The last check found, for example, that the chains `29-rotated…` and `46-rotated…` show the same X-ray. Whole groups are then assigned to train, validation and test, 80/10/10 for each class, balancing both the images and the number of groups:
+
+| Split | Images | Fractured | Not fractured | Groups (distinct X-rays) |
+| --- | ---: | ---: | ---: | ---: |
+| train | 8,447 | 4,167 | 4,280 | 486 |
+| val | 1,084 | 515 | 569 | 61 |
+| test | 1,032 | 499 | 533 | 63 |
+
+No linked pair crosses a split, and the audit above finds no copies between them. The split is in [`data/split_groups.csv`](data/split_groups.csv) (columns `path`, `label`, `group`, `split`), and `data.split_manifest=data/split_groups.csv` trains and evaluates on it. The default config still reads the published folders. The test split has only 63 distinct X-rays, so test metrics are reported with confidence intervals from a bootstrap over X-rays, not over images. The dataset has no patient IDs, so two different X-rays of one patient, such as the left and the right hand, can still land in different splits.
 
 ## Explainability
 
@@ -82,18 +105,20 @@ To regenerate all figures: `python scripts/make_figures.py --checkpoint <file>.c
 python scripts/train.py                     # ResNet50, the default
 python scripts/train.py model=vit_s16       # also: custom_baseline, efficientnet_b0, dinov2_b14
 python scripts/train.py loss=focal optimizer=sgd train.max_epochs=50
+python scripts/train.py data.split_manifest=data/split_groups.csv   # the group-aware split
 ```
 
-Each run saves its best checkpoint as `checkpoints/<model>-epoch=NN-val_auroc=0.xxx.ckpt`, together with the config it was trained with. Metrics go to W&B when `WANDB_API_KEY` is set, and to CSV files in `logs/` otherwise.
+To train all five models on free Kaggle GPUs, run [`notebooks/kaggle_train.ipynb`](notebooks/kaggle_train.ipynb) (steps in [notebooks/README.md](notebooks/README.md)). Each run saves its best checkpoint as `checkpoints/<model>-epoch=NN-val_auroc=0.xxx.ckpt`, together with the config it was trained with. Metrics go to W&B when `WANDB_API_KEY` is set, and to CSV files in `logs/` otherwise.
 
 ## Evaluate on the test set
 
 ```bash
-python scripts/evaluate.py                                     # best checkpoint in checkpoints/
-python scripts/evaluate.py checkpoint_path=checkpoints/<file>.ckpt
+python scripts/evaluate.py                                                 # best checkpoint in checkpoints/
+python scripts/evaluate.py "checkpoint_path='checkpoints/<file>.ckpt'"     # quoted for Hydra: the name contains "="
+python scripts/evaluate.py data.split_manifest=data/split_groups.csv       # test split of the group-aware split
 ```
 
-Results are saved to `evaluation_results/`. With W&B on, they also go to a separate run tagged `test_evaluation`. Run the evaluation once, after choosing the model on the validation set, so that no decision depends on the test set. Until the group-aware split exists, scores on the published test split say little (see [Data quality](#data-quality-the-published-split-leaks)).
+The metrics and one prediction per test image are saved to `evaluation_results/`. With W&B on, they also go to a separate run tagged `test_evaluation`. Run the evaluation once, after choosing the model on the validation set, so that no decision depends on the test set. Scores on the published test split say little (see [Data quality](#data-quality-the-published-split-leaks)). `python scripts/summarize_results.py <folder>` turns the outputs of several runs into a table with confidence intervals.
 
 ## Demo
 
@@ -109,7 +134,7 @@ Upload an X-ray to get the fracture probability and a Grad-CAM heatmap. See [dem
 pip install -r requirements-dev.txt && pytest
 ```
 
-The tests cover the data loader, checkpoint selection, every model family with Grad-CAM, and a short end-to-end training run that saves a checkpoint and loads it back. They run on a CPU in a few seconds.
+The tests cover the data loader and the split manifest, the copy detection and the group split, checkpoint selection, every model family with Grad-CAM, the metrics behind the results table, and short end-to-end runs that train, save, reload and evaluate a model. They run on a CPU in a few seconds.
 
 ## Docker
 
@@ -129,9 +154,10 @@ src/
   models/    custom CNN and timm backbones
   systems/   LightningModule (loss, metrics, optimizers) and checkpoint loading
   explain/   Grad-CAM
-scripts/     training, evaluation, data checks, figures
+scripts/     training, evaluation, data checks, group-aware split, results table, figures
+data/        split manifest, duplicate report, corrupted-image blacklist
 demo/        Gradio app
 docs/        figures used in this README
-notebooks/   exploratory data analysis
+notebooks/   Kaggle training, exploratory data analysis
 tests/       pytest suite
 ```
