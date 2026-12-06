@@ -13,7 +13,7 @@
 3. Choose *Runtime → Run all*. When asked, allow the notebook to use your Google Drive.
 4. Keep the tab open. The dataset is downloaded from Kaggle without an account, so no Kaggle login is needed.
 
-The cheapest models run first, and DINOv2 runs last, because at its 518 px input it is the slowest by far (6 epochs, several minutes each). Everything takes about 2–3 hours on one T4.
+The cheapest models run first, and DINOv2 ViT-B, the slowest, runs last. Everything takes about 3 hours on one T4.
 
 Results and checkpoints are saved to `MyDrive/bone_fracture_results` as each model finishes. Free Colab can disconnect when idle or when its GPU quota runs out. In that case, reconnect and run all cells again: finished models are skipped. A model that was cut off starts over. To train everything again, for example after a change to the training code, first rename or delete `MyDrive/bone_fracture_results`.
 

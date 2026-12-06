@@ -15,7 +15,7 @@ flowchart LR
     M --> M1["Custom CNN"]
     M --> M2["ResNet50<br/>EfficientNet-B0"]
     M --> M3["ViT-S/16<br/>DINOv2"]
-    M1 & M2 & M3 --> T["Lightning training<br/>early stopping on val AUROC"]
+    M1 & M2 & M3 --> T["Lightning training<br/>best epoch by val AUROC per X-ray"]
     T --> C["Best checkpoint<br/>with its config"]
     C --> E["Test metrics<br/>AUROC, AUPRC, recall,<br/>specificity, MCC"]
     C --> G["Grad-CAM heatmaps<br/>and Gradio demo"]
@@ -24,7 +24,7 @@ flowchart LR
 ## What's inside
 
 - **Five models behind one config switch:** a custom depthwise-separable CNN, ResNet50, EfficientNet-B0, ViT-S/16 and DINOv2 ViT-B/14 (via timm).
-- **Training:** PyTorch Lightning with Hydra configs for model, loss, optimizer and scheduler, plus early stopping and checkpointing on validation AUROC.
+- **Training:** PyTorch Lightning with Hydra configs for model, loss, optimizer and scheduler. All models see 224 px input with the normalization of their pretrained weights. The kept checkpoint is the epoch with the best validation AUROC per X-ray (one score per X-ray: the mean probability over its copies).
 - **Metrics for a medical task:** AUROC, AUPRC, MCC, recall (sensitivity) and specificity, besides accuracy and F1.
 - **Data audit and a leak-free split:** the published validation and test splits turned out to be almost entirely copies of training images, and the 10,563 readable files come from only about 610 distinct X-rays. A [group-aware split](#a-group-aware-split) keeps each X-ray and all its copies in one split (see [Data quality](#data-quality-the-published-split-leaks)). A scan also found 18 truncated images, which the loader skips.
 - **Explainability:** Grad-CAM heatmaps for every model family, including the transformers (see [Explainability](#explainability)).
