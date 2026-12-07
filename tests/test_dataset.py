@@ -2,7 +2,7 @@ import numpy as np
 import pytest
 from PIL import Image
 
-from src.data.dataset import FolderBinaryDataset
+from src.data.dataset import FolderBinaryDataset, least_augmented_per_group
 from src.data.transforms import build_transforms
 
 
@@ -43,3 +43,14 @@ def test_blacklisted_images_are_skipped(tmp_path, transform):
     ds = FolderBinaryDataset(tmp_path / "train", transform, blacklist_csv=blacklist)
     assert len(ds) == 4
     assert str(tmp_path / "train" / "fractured" / "img0.png") not in {path for path, _ in ds.items}
+
+
+def test_one_image_per_xray_the_closest_to_the_original():
+    items = [("test/fractured/6-rotated1 - Copy.jpg", 1), ("test/fractured/6 (2).jpg", 1), ("test/fractured/6.jpg", 1),
+             ("test/fractured/6-rotated1.jpg", 1),
+             ("test/fractured/4-rotated1-rotated2.jpg", 1), ("test/fractured/4-rotated2.jpg", 1),  # no original left
+             ("test/not fractured/9.jpg", 0)]  # not in the manifest: an X-ray of its own
+    groups = {path: 16 for path, _ in items[:4]} | {path: 14 for path, _ in items[4:6]}
+    picked = least_augmented_per_group(items, groups)
+    assert sorted(picked) == [("test/fractured/4-rotated2.jpg", 1), ("test/fractured/6.jpg", 1),
+                              ("test/not fractured/9.jpg", 0)]

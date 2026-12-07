@@ -8,7 +8,8 @@
 
 Writes docs/dataset_samples.png, docs/data_leakage.png, docs/duplicate_pairs.png and
 docs/gradcam_examples.png. The Grad-CAM examples come from the published test folder, or with
---split-manifest from that split's test images, which a model trained on it has never seen.
+--split-manifest from that split's test images, which a model trained on it has never seen, one
+image per X-ray.
 --predictions reuses the probabilities scripts/evaluate.py saved; otherwise test-set predictions
 are computed and cached in evaluation_results/.
 """
@@ -29,7 +30,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # makes `src` importable without installing
 
-from src.data.dataset import FolderBinaryDataset, read_split_manifest
+from src.data.dataset import FolderBinaryDataset, least_augmented_per_group, read_manifest_groups, read_split_manifest
 from src.data.transforms import model_transforms
 from src.explain.heatmaps import gradcam_overlay
 from src.systems.checkpoint import load_classifier
@@ -225,6 +226,9 @@ def main():
         split = f"_{args.split_manifest.stem}" if args.split_manifest else ""
         cache = REPO_ROOT / "evaluation_results" / f"test_predictions_{Path(args.checkpoint).stem}{split}.csv"
         preds = predict(model, test_items, transform, device, cache)
+    if args.split_manifest:  # one image per X-ray: augmentation chains repeat a few X-rays hundreds of times
+        groups = read_manifest_groups(args.split_manifest, args.data_dir)
+        preds = preds[preds.path.isin({path for path, _ in least_augmented_per_group(test_items, groups)})]
     gradcam_examples(model, model_cfg.name, preds, transform, device, DOCS / "gradcam_examples.png")
     log.info("Figures written to %s", DOCS)
     return 0

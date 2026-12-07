@@ -83,6 +83,25 @@ def read_manifest_groups(manifest_csv, dataset_root: Path) -> dict:
     return {str(root / rel): int(group) for rel, group in zip(df.path, df.group)}
 
 
+def least_augmented_per_group(items, groups) -> list:
+    """One (path, label) per X-ray: the one closest to the original image.
+
+    The dataset's augmentation chains name each copy after its source ("6-rotated1-rotated2 - Copy.jpg"),
+    so fewer "rotated" and "copy" steps in the name mean closer to the original. Some chains no
+    longer contain the original. Images missing from groups count as X-rays of their own.
+    """
+    def steps(path):
+        name = Path(path).name.lower()
+        return name.count("rotated"), name.count("copy"), len(name), name
+
+    best = {}
+    for path, label in items:
+        group = groups.get(path, path)
+        if group not in best or steps(path) < steps(best[group][0]):
+            best[group] = (path, label)
+    return list(best.values())
+
+
 def dataset_items(dataset):
     """(path, label) per image in loader order, or None for datasets without files (fake data)."""
     if isinstance(dataset, Subset):

@@ -22,7 +22,7 @@ from PIL import Image
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))  # makes `src` importable without installing
 
-from src.data.dataset import FolderBinaryDataset
+from src.data.dataset import FolderBinaryDataset, least_augmented_per_group, read_manifest_groups, read_split_manifest
 from src.data.transforms import model_transforms
 from src.explain.heatmaps import gradcam_overlay
 from src.systems.checkpoint import find_best_checkpoint, load_classifier
@@ -30,6 +30,7 @@ from src.systems.checkpoint import find_best_checkpoint, load_classifier
 log = logging.getLogger("demo")
 
 DEFAULT_DATA_DIR = REPO_ROOT / "data" / "Bone_Fracture_Binary_Classification" / "Bone_Fracture_Binary_Classification"
+DEFAULT_MANIFEST = REPO_ROOT / "data" / "split_groups.csv"
 
 
 def download_best_wandb_checkpoint(project, dest=REPO_ROOT / "wandb_models"):
@@ -60,15 +61,25 @@ def resolve_checkpoint(project):
         return download_best_wandb_checkpoint(project)
 
 
-def example_images(data_dir, n_normal=2, n_fractured=3, seed=42):
-    """A few validation images to click on; empty when the dataset isn't downloaded."""
+def example_images(data_dir, manifest=DEFAULT_MANIFEST, n_normal=2, n_fractured=3, seed=42):
+    """A few test images to click on, each from a different X-ray; empty when the dataset isn't downloaded.
+
+    With the split manifest they come from its test split, which a model trained on that split has
+    never seen. The published folders share copies of the same X-rays across train, val and test.
+    """
+    data_dir = Path(data_dir)
     try:
-        items = FolderBinaryDataset(Path(data_dir) / "val", transform=None).items
+        if Path(manifest).exists():
+            items = read_split_manifest(manifest, data_dir)["test"]
+            groups = read_manifest_groups(manifest, data_dir)
+        else:
+            items, groups = FolderBinaryDataset(data_dir / "test", transform=None).items, {}
     except (FileNotFoundError, ValueError):
         return []
+    one_per_xray = least_augmented_per_group(items, groups)
     rng = random.Random(seed)
-    normal = [path for path, label in items if label == 0]
-    fractured = [path for path, label in items if label == 1]
+    normal = [path for path, label in one_per_xray if label == 0]
+    fractured = [path for path, label in one_per_xray if label == 1]
     return rng.sample(normal, min(n_normal, len(normal))) + rng.sample(fractured, min(n_fractured, len(fractured)))
 
 
